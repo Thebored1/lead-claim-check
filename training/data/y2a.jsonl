@@ -1,0 +1,80 @@
+{"lead":"m12","label":"true","text":"As the person heading sales at Marlowe, you are presumably the one who gets blamed when a list turns out to be half fiction.","fields":["title"]}
+{"lead":"m12","label":"true","text":"Four months into the job, which is roughly when the inherited spreadsheets start confessing their sins, how is the data looking to you?","fields":["months_in_role"]}
+{"lead":"m12","label":"true","text":"A sales team of 153 is a lot of people to keep supplied with phone numbers that actually ring somewhere.","fields":["sales_team"]}
+{"lead":"m12","label":"true","text":"With somewhere around 770 people at Marlowe, I imagine that at least three of them maintain their own private version of the truth about accounts.","fields":["employees"]}
+{"lead":"m12","label":"true","text":"Headcount slipped by about 4% over the past year, so I suspect nobody is volunteering spare afternoons for data hygiene.","fields":["company_growth_1y_pct"]}
+{"lead":"m12","label":"true","text":"Lisbon strikes me as a rather pleasant place from which to worry about bounce rates, if one absolutely must worry about them somewhere.","fields":["location"]}
+{"lead":"m12","label":"true","text":"Insurance brokerage, where so much hinges on knowing when somebody's renewal falls due, seems an unforgiving field for stale contact data.","fields":["industry"]}
+{"lead":"m12","label":"true","text":"I like that you started as an SDR and worked your way up, since you will know exactly how a bad list feels at nine on a Monday.","fields":["summary"]}
+{"lead":"m12","label":"true","text":"Does the engineering training ever tempt you to take the CRM apart and rebuild it properly?","fields":["summary"]}
+{"lead":"m12","label":"true","text":"An engineer by training who ended up running sales is, I would guess, not easily fobbed off with a vague accuracy figure.","fields":["summary","title"]}
+{"lead":"m12","label":"true","text":"Head of Sales, four months in: presumably still being asked questions that nobody has managed to answer since before you took the role.","fields":["title","months_in_role"]}
+{"lead":"m12","label":"true","text":"When a brokerage has 153 people selling, even a small share of wrong numbers adds up to a surprising quantity of muttering.","fields":["industry","sales_team"]}
+{"lead":"m12","label":"true","text":"Has the slight dip in headcount at Marlowe over the last year changed what you ask of the reps who remain?","fields":["company_growth_1y_pct"]}
+{"lead":"m12","label":"true","text":"Working up from SDR is, to my mind, the best possible preparation for distrusting any list that arrives looking suspiciously tidy.","fields":["summary"]}
+{"lead":"m12","label":"true","text":"Hassan, you head up sales at a firm of several hundred people, so I will assume your inbox is already crowded and keep this short.","fields":["title","employees"]}
+{"lead":"m12","label":"true","text":"How does outreach from Lisbon feel these days?","fields":["location"]}
+{"lead":"m12","label":"true","text":"Marlowe brokers insurance, and I imagine your reps would rather spend their hours on clients than on working out who left which firm.","fields":["industry"]}
+{"lead":"m12","label":"true","text":"Around 150 salespeople answer to your function, which, unless you enjoy chaos, probably makes duplicate records a standing concern.","fields":["sales_team"]}
+{"lead":"m12","label":"contradicted","text":"Two years into the job, you have probably made your peace with whichever spreadsheets you inherited, or at least stopped opening them.","fields":["months_in_role"]}
+{"lead":"m12","label":"contradicted","text":"A sales team of about forty is small enough that one rotten list can quietly spoil everybody's week.","fields":["sales_team"]}
+{"lead":"m12","label":"contradicted","text":"Watching Marlowe's headcount climb over the past year, I wondered whether the data had managed to keep up with the new arrivals.","fields":["company_growth_1y_pct"]}
+{"lead":"m12","label":"contradicted","text":"Porto strikes me as a rather pleasant place from which to run a sales floor, assuming the coffee is as good as reported.","fields":["location"]}
+{"lead":"m12","label":"contradicted","text":"I like that you came up through marketing before taking on sales, because you will have seen where the leads go to die.","fields":["summary"]}
+{"lead":"m12","label":"contradicted","text":"With fewer than a hundred people in the whole company, Marlowe probably cannot spare anyone to scrub contact records by hand.","fields":["employees"]}
+{"lead":"m12","label":"contradicted","text":"In commercial banking, which is your corner of the world, a wrong job title can cost you the whole conversation.","fields":["industry"]}
+{"lead":"m12","label":"invented","text":"Congratulations on Marlowe being named broker of the year, which I imagine made for a more cheerful December than most.","fields":[]}
+{"lead":"m12","label":"invented","text":"I enjoyed your talk on forecasting, particularly the part where you declined to pretend that anyone is actually good at it.","fields":[]}
+{"lead":"m12","label":"invented","text":"Since your team moved over to Salesforce, I expect the duplicates have been surfacing with some enthusiasm.","fields":[]}
+{"lead":"m12","label":"invented","text":"You mentioned when we last spoke that renewal dates were the thing keeping you up, so I have been thinking about that.","fields":[]}
+{"lead":"m12","label":"invented","text":"The dip in headcount after the merger must have left some accounts without an obvious owner.","fields":[]}
+{"lead":"m12","label":"invented","text":"As you are planning to expand into Spain next year, clean company records there may be worth sorting out before anyone starts dialling.","fields":[]}
+{"lead":"m12","label":"invented","text":"Hiring a new RevOps manager was a shrewd move, though I doubt they expected quite so much tidying.","fields":[]}
+{"lead":"m12","label":"no_claim","text":"Contact data has the unfortunate habit of going off quietly, rather like something forgotten at the back of the fridge.","fields":[]}
+{"lead":"m12","label":"no_claim","text":"Most sales leaders I write to would rather discuss almost anything than deduplication, and I can hardly blame them.","fields":[]}
+{"lead":"m12","label":"no_claim","text":"Late December is a strange time to send email, given that half the recipients are asleep and the other half are pretending to work.","fields":[]}
+{"lead":"m12","label":"no_claim","text":"We clean and enrich contact lists, which is dull work that somebody ought to do well.","fields":[]}
+{"lead":"m12","label":"no_claim","text":"Would a fifteen-minute call in the second week of January suit you?","fields":[]}
+{"lead":"m12","label":"no_claim","text":"Buyers have become remarkably good at ignoring messages that were plainly meant for somebody else.","fields":[]}
+{"lead":"m12","label":"no_claim","text":"If it helps, send me a few hundred records and I will show you what we would change, with no solemn commitment attached.","fields":[]}
+{"lead":"m12","label":"no_claim","text":"Outbound, for all the clever tooling around it, still rests on whether the number is right.","fields":[]}
+{"lead":"m13","label":"true","text":"As VP Sales at Nimbyte, you presumably get the final word on which lists are worth anyone's time and which belong in the bin.","fields":["title"]}
+{"lead":"m13","label":"true","text":"Eighteen months in, you have had ample opportunity to discover which of the inherited contacts are still alive, professionally speaking.","fields":["months_in_role"]}
+{"lead":"m13","label":"true","text":"You are well past the newcomer stage, so I will skip the welcome and go straight to the grumbling about data.","fields":["new_in_role","months_in_role"]}
+{"lead":"m13","label":"true","text":"A sales team of three leaves precious little slack for anyone to spend an afternoon verifying email addresses.","fields":["sales_team"]}
+{"lead":"m13","label":"true","text":"With fewer than sixty people at Nimbyte, I imagine everyone knows precisely who is to blame for the state of the CRM.","fields":["employees"]}
+{"lead":"m13","label":"true","text":"Headcount is down about 14% on the year, which I suspect means the people who remain are each wearing a hat or two extra.","fields":["company_growth_1y_pct"]}
+{"lead":"m13","label":"true","text":"How does a Stockholm winter treat your appetite for cold calling?","fields":["location"]}
+{"lead":"m13","label":"true","text":"Textile manufacturing strikes me as a trade where relationships run long, although the people in them do eventually change jobs without telling anybody.","fields":["industry"]}
+{"lead":"m13","label":"true","text":"A company going since 2009 has probably accumulated contact records of a certain archaeological interest.","fields":["company_description"]}
+{"lead":"m13","label":"true","text":"I noticed that Nimbyte opened an office in Leeds last year, and I wondered whether the British contact lists are behaving themselves.","fields":["company_description"]}
+{"lead":"m13","label":"true","text":"Running sales for a textile manufacturer with a team you could seat round a café table must call for some ruthless prioritising.","fields":["title","industry","sales_team"]}
+{"lead":"m13","label":"true","text":"Stefan, a year and a half as VP Sales is long enough, I should think, to have developed firm opinions about bought lists.","fields":["months_in_role","title"]}
+{"lead":"m13","label":"true","text":"The Leeds office is a nice touch for a Stockholm firm, if only because it gives someone an excuse to visit Yorkshire.","fields":["company_description","location"]}
+{"lead":"m13","label":"true","text":"When there are only three of you selling, one person losing a morning to dead numbers is a loss you can hardly disguise.","fields":["sales_team"]}
+{"lead":"m13","label":"true","text":"Has a smaller headcount than a year ago changed how choosy you need to be about accounts?","fields":["company_growth_1y_pct"]}
+{"lead":"m13","label":"true","text":"Nimbyte has been around since 2009, which in contact-data years is several geological eras.","fields":["company_description"]}
+{"lead":"m13","label":"true","text":"You lead sales, and at a firm of Nimbyte's modest size I would guess that means you still pick up the phone yourself.","fields":["title","employees"]}
+{"lead":"m13","label":"true","text":"Textiles from Stockholm: how is the market treating you?","fields":["industry","location"]}
+{"lead":"m13","label":"contradicted","text":"Barely three months into the VP role, you are probably still discovering where your predecessor hid the good contacts.","fields":["months_in_role"]}
+{"lead":"m13","label":"contradicted","text":"A sales team of thirty generates enough duplicate records to keep a patient person occupied until spring.","fields":["sales_team"]}
+{"lead":"m13","label":"contradicted","text":"With headcount up over the past year, I imagine there are new colleagues at Nimbyte asking where the decent leads are kept.","fields":["company_growth_1y_pct"]}
+{"lead":"m13","label":"contradicted","text":"I noticed that Nimbyte opened an office in Manchester last year, and I wondered how you are building lists for it.","fields":["company_description"]}
+{"lead":"m13","label":"contradicted","text":"Founded in the 1990s, Nimbyte has had plenty of time to collect contacts who have since retired to somewhere warm.","fields":["company_description"]}
+{"lead":"m13","label":"contradicted","text":"At around 500 employees, Nimbyte is the sort of size where nobody is quite sure who owns the database.","fields":["employees"]}
+{"lead":"m13","label":"contradicted","text":"Selling software, as Nimbyte does, means your buyers change jobs with a restlessness that no spreadsheet can follow.","fields":["industry"]}
+{"lead":"m13","label":"invented","text":"Your recent interview in the trade press about sustainable fabrics was refreshingly free of slogans.","fields":[]}
+{"lead":"m13","label":"invented","text":"I gather the drop in headcount came from automating part of the mill, which presumably leaves sales with more capacity to fill.","fields":[]}
+{"lead":"m13","label":"invented","text":"Landing that furniture chain as a customer was no small thing, and I expect you would like a few more like it.","fields":[]}
+{"lead":"m13","label":"invented","text":"Seeing that you run your pipeline in HubSpot, our enrichment would slot in with rather little fuss.","fields":[]}
+{"lead":"m13","label":"invented","text":"Since you intend to open in Germany next, you may want those prospect lists checked before anyone books a flight.","fields":[]}
+{"lead":"m13","label":"invented","text":"You wrote recently that trade fairs have stopped paying their way, a view I found bracing.","fields":[]}
+{"lead":"m13","label":"invented","text":"Congratulations on the sustainability award, which I trust is now gathering dust somewhere prominent.","fields":[]}
+{"lead":"m13","label":"no_claim","text":"Nobody goes into sales out of a burning desire to check whether an email address still works.","fields":[]}
+{"lead":"m13","label":"no_claim","text":"People who buy lists tend to discover, usually around the third bounce, that the word verified is doing heroic work.","fields":[]}
+{"lead":"m13","label":"no_claim","text":"January has a way of making everyone look at their pipeline with fresh and slightly alarmed eyes.","fields":[]}
+{"lead":"m13","label":"no_claim","text":"Our service tidies the records you already have and fills in the gaps that matter.","fields":[]}
+{"lead":"m13","label":"no_claim","text":"Shall I send over a short sample?","fields":[]}
+{"lead":"m13","label":"no_claim","text":"Most small teams lose more time to bad data than they would care to admit, chiefly because nobody is counting.","fields":[]}
+{"lead":"m13","label":"no_claim","text":"If Thursday is hopeless, name a better day and I shall rearrange my entirely glamorous schedule.","fields":[]}
+{"lead":"m13","label":"no_claim","text":"A good list is one of those things, like plumbing, that only gets discussed when it fails.","fields":[]}

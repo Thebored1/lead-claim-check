@@ -1,0 +1,80 @@
+{"lead":"t0","label":"true","text":"Noor, you've been Chief Commercial Officer for a year and a half now, so the honeymoon is surely over.","fields":["title","months_in_role"]}
+{"lead":"t0","label":"true","text":"With just under 1,750 people at Glasspoint, contact records can pile up fast.","fields":["employees"]}
+{"lead":"t0","label":"true","text":"Growing by half in six months is no small thing.","fields":["company_growth_6m_pct"]}
+{"lead":"t0","label":"true","text":"I see Glasspoint bought Ravelin in 2025, which usually means two sets of records to reconcile.","fields":["company_description"]}
+{"lead":"t0","label":"true","text":"Am I right that you built the partner programme from nothing?","fields":["summary"]}
+{"lead":"t0","label":"true","text":"As a former teacher, you may appreciate a short, clear explanation, so here it is.","fields":["summary"]}
+{"lead":"t0","label":"true","text":"Fleet leasing from a Warsaw base is a space I find interesting.","fields":["industry","location"]}
+{"lead":"t0","label":"true","text":"A workforce of well over a thousand makes list upkeep a real job.","fields":["employees"]}
+{"lead":"t0","label":"true","text":"Your company is noticeably bigger than it was six months ago.","fields":["company_growth_6m_pct"]}
+{"lead":"t0","label":"true","text":"You're past the one-year mark as CCO, so I'll assume you know where the data gaps are.","fields":["title","months_in_role"]}
+{"lead":"t0","label":"contradicted","text":"Noor, you've been Chief Commercial Officer for half a year now, so the honeymoon is surely over.","fields":["months_in_role"]}
+{"lead":"t0","label":"contradicted","text":"With just under 750 people at Glasspoint, contact records can pile up fast.","fields":["employees"]}
+{"lead":"t0","label":"contradicted","text":"Shrinking by half in six months is no small thing.","fields":["company_growth_6m_pct"]}
+{"lead":"t0","label":"contradicted","text":"I see Ravelin bought Glasspoint in 2025, which usually means two sets of records to reconcile.","fields":["company_description"]}
+{"lead":"t0","label":"contradicted","text":"Am I right that you inherited a partner programme someone else had built?","fields":["summary"]}
+{"lead":"t0","label":"contradicted","text":"As a former lawyer, you may appreciate a short, clear explanation, so here it is.","fields":["summary"]}
+{"lead":"t0","label":"contradicted","text":"Congrats on being so new in the chief commercial seat.","fields":["months_in_role","new_in_role"]}
+{"lead":"t0","label":"contradicted","text":"How is life in Krakow treating the Glasspoint commercial team?","fields":["location"]}
+{"lead":"t0","label":"contradicted","text":"Since freight forwarding runs on relationships, I thought clean contacts might matter to Glasspoint.","fields":["industry"]}
+{"lead":"t0","label":"contradicted","text":"As Chief Marketing Officer, you probably get pitched constantly, so I'll be brief.","fields":["title"]}
+{"lead":"t0","label":"contradicted","text":"Running commercial for a team of barely two hundred people must feel close-knit.","fields":["employees"]}
+{"lead":"t0","label":"invented","text":"How is the Salesforce migration going at Glasspoint?","fields":[]}
+{"lead":"t0","label":"invented","text":"I enjoyed your talk in Berlin on partner-led growth.","fields":[]}
+{"lead":"t0","label":"invented","text":"Before you onboard the new account executives, it might be worth tidying the CRM.","fields":[]}
+{"lead":"t0","label":"invented","text":"Since your Series C closed, I imagine the targets have gone up.","fields":[]}
+{"lead":"t0","label":"invented","text":"Your colleague Marek mentioned that bounce rates have been bothering the team.","fields":[]}
+{"lead":"t0","label":"invented","text":"Now that the Prague office is open, you'll be prospecting a whole new set of companies.","fields":[]}
+{"lead":"t0","label":"invented","text":"Congratulations on the industry award Glasspoint picked up this autumn.","fields":[]}
+{"lead":"t0","label":"invented","text":"When you moved your outreach over to HubSpot, did the duplicates come along?","fields":[]}
+{"lead":"t0","label":"invented","text":"I noticed your recent post about forecasting headaches and thought of our service.","fields":[]}
+{"lead":"t0","label":"no_claim","text":"We clean and enrich sales contact lists, and nothing more exotic than that.","fields":[]}
+{"lead":"t0","label":"no_claim","text":"Send me fifty rows and I'll return them checked, free of charge.","fields":[]}
+{"lead":"t0","label":"no_claim","text":"Contact data goes stale quickly; people change jobs all the time.","fields":[]}
+{"lead":"t0","label":"no_claim","text":"Would fifteen minutes next Tuesday suit you, or is there a quieter day later in the month when I could show you how the cleaning works without taking much of your time?","fields":[]}
+{"lead":"t0","label":"no_claim","text":"If this isn't relevant, just say so and I won't write again.","fields":[]}
+{"lead":"t0","label":"no_claim","text":"I imagine duplicate records are a nuisance, though I may be wrong.","fields":[]}
+{"lead":"t0","label":"no_claim","text":"Should you ever open a new market, we can build the starting list.","fields":[]}
+{"lead":"t0","label":"no_claim","text":"Who on your side looks after contact data?","fields":[]}
+{"lead":"t0","label":"no_claim","text":"Most teams we talk to would rather sell than fix spreadsheets.","fields":[]}
+{"lead":"t0","label":"no_claim","text":"Hope all is well.","fields":[]}
+{"lead":"t1","label":"true","text":"Henrik, managing inside sales across six markets sounds like plenty to juggle.","fields":["title","summary"]}
+{"lead":"t1","label":"true","text":"A sales team of nearly 160 generates a lot of records.","fields":["sales_team"]}
+{"lead":"t1","label":"true","text":"I gather Wrenly has a little over a thousand employees.","fields":["employees"]}
+{"lead":"t1","label":"true","text":"Wrenly has shrunk by about a seventh over the past six months, so I expect every rep's time counts.","fields":["company_growth_6m_pct"]}
+{"lead":"t1","label":"true","text":"You host a podcast on outbound sales, so bad phone numbers probably aren't news to you.","fields":["summary"]}
+{"lead":"t1","label":"true","text":"Just over a year into the manager's job, you've likely seen a full cycle of list decay.","fields":["months_in_role","title"]}
+{"lead":"t1","label":"true","text":"Selling dental equipment out of Porto, your reps need the right person at each clinic.","fields":["industry","location"]}
+{"lead":"t1","label":"true","text":"Wrenly is a bit smaller than it was half a year ago.","fields":["company_growth_6m_pct"]}
+{"lead":"t1","label":"true","text":"Is it fair to say you've had the inside sales role for fourteen months?","fields":["months_in_role","title"]}
+{"lead":"t1","label":"true","text":"Greetings to Portugal, where I understand you lead a team spanning half a dozen markets.","fields":["location","summary"]}
+{"lead":"t1","label":"contradicted","text":"Henrik, managing inside sales across sixteen markets sounds like plenty to juggle.","fields":["summary"]}
+{"lead":"t1","label":"contradicted","text":"A sales team of nearly 60 generates a lot of records.","fields":["sales_team"]}
+{"lead":"t1","label":"contradicted","text":"I gather Wrenly has a little over five thousand employees.","fields":["employees"]}
+{"lead":"t1","label":"contradicted","text":"Wrenly has grown by about a seventh over the past six months, so I expect every rep's time counts.","fields":["company_growth_6m_pct"]}
+{"lead":"t1","label":"contradicted","text":"You host a podcast on field marketing, so bad phone numbers probably aren't news to you.","fields":["summary"]}
+{"lead":"t1","label":"contradicted","text":"Just over three years into the manager's job, you've likely seen plenty of list decay.","fields":["months_in_role"]}
+{"lead":"t1","label":"contradicted","text":"Selling veterinary supplies out of Porto, your reps need the right person at each clinic.","fields":["industry"]}
+{"lead":"t1","label":"contradicted","text":"How are things in Lisbon, where you're based?","fields":["location"]}
+{"lead":"t1","label":"contradicted","text":"As Wrenly's field sales director, you'll care about who your reps are visiting.","fields":["title"]}
+{"lead":"t1","label":"contradicted","text":"Being brand new to the job, you may still be working out which lists to trust.","fields":["new_in_role","months_in_role"]}
+{"lead":"t1","label":"contradicted","text":"With Wrenly on such a growth spurt lately, fresh leads must be in demand.","fields":["company_growth_6m_pct"]}
+{"lead":"t1","label":"invented","text":"Your latest episode with the guest from Gong was a good listen.","fields":[]}
+{"lead":"t1","label":"invented","text":"How are the reps finding the new dialler?","fields":[]}
+{"lead":"t1","label":"invented","text":"Since Wrenly launched its intraoral scanner, your team must be chasing a new kind of buyer.","fields":[]}
+{"lead":"t1","label":"invented","text":"Before you finalise next year's territory split and hand every rep their new patch for January, it might be worth letting us scrub the account list so nobody starts with stale names.","fields":[]}
+{"lead":"t1","label":"invented","text":"I saw you're hiring two SDRs for the German market.","fields":[]}
+{"lead":"t1","label":"invented","text":"When your current data vendor comes up for renewal, I'd like to be considered.","fields":[]}
+{"lead":"t1","label":"invented","text":"Great to see Wrenly exhibiting at the Cologne dental show.","fields":[]}
+{"lead":"t1","label":"invented","text":"Your team's struggle with bounced emails is something we can fix.","fields":[]}
+{"lead":"t1","label":"invented","text":"Now that you report to a new sales director, a quick data win could help.","fields":[]}
+{"lead":"t1","label":"no_claim","text":"What we do is simple: you send a contact list, we fill in missing job titles, emails and phone numbers, mark anything we could not confirm, and send it back ready to load.","fields":[]}
+{"lead":"t1","label":"no_claim","text":"A list of 500 contacts usually takes us two working days.","fields":[]}
+{"lead":"t1","label":"no_claim","text":"Outbound is hard enough without dialling people who left last spring.","fields":[]}
+{"lead":"t1","label":"no_claim","text":"Could I send over a short sample report?","fields":[]}
+{"lead":"t1","label":"no_claim","text":"Reply \"stop\" and that's the last you'll hear from me.","fields":[]}
+{"lead":"t1","label":"no_claim","text":"My guess is that keeping lists current isn't anyone's favourite chore.","fields":[]}
+{"lead":"t1","label":"no_claim","text":"If you were starting a podcast episode on data hygiene, I'd happily suggest questions.","fields":[]}
+{"lead":"t1","label":"no_claim","text":"How do you currently check whether a contact is still in post?","fields":[]}
+{"lead":"t1","label":"no_claim","text":"Thanks for reading this.","fields":[]}
+{"lead":"t1","label":"no_claim","text":"Some industry estimates put yearly contact decay near thirty percent.","fields":[]}

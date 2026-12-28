@@ -1,0 +1,80 @@
+{"lead":"m18","label":"true","text":"Running marketing as VP, you've gotta be picky about who lands on those lists, right?","fields":["title"]}
+{"lead":"m18","label":"true","text":"Eight months in — honeymoon's over, I bet.","fields":["months_in_role"]}
+{"lead":"m18","label":"true","text":"You're hardly the new face anymore, so I'll skip the welcome-aboard stuff.","fields":["new_in_role"]}
+{"lead":"m18","label":"true","text":"Forty-two folks in sales is a lot of mouths to feed with leads. How's that going?","fields":["sales_team"]}
+{"lead":"m18","label":"true","text":"With just under three hundred people at Stillwater, I imagine data cleanup falls through the cracks now and then.","fields":["employees"]}
+{"lead":"m18","label":"true","text":"Six percent growth in half a year? Nice, steady climb.","fields":["company_growth_6m_pct"]}
+{"lead":"m18","label":"true","text":"Textile manufacturing isn't the flashiest corner of the world, but I kinda love it.","fields":["industry"]}
+{"lead":"m18","label":"true","text":"Building the partner programme from the ground up — that's no small feat, hats off.","fields":["summary"]}
+{"lead":"m18","label":"true","text":"Bet your teaching days come in handy when you're getting sales to actually follow a process.","fields":["summary"]}
+{"lead":"m18","label":"true","text":"Chiara, as the marketing VP you probably get the side-eye whenever a list bounces.","fields":["title"]}
+{"lead":"m18","label":"true","text":"Ex-teacher turned marketing lead? Love a plot twist.","fields":["summary","title"]}
+{"lead":"m18","label":"true","text":"Stillwater has grown a bit over the last six months, so your contact data likely has some catching up to do.","fields":["company_growth_6m_pct"]}
+{"lead":"m18","label":"true","text":"A sales org of 40-plus can burn through a list in no time.","fields":["sales_team"]}
+{"lead":"m18","label":"true","text":"Past the half-year mark now, you've likely figured out where the bodies are buried in the CRM.","fields":["months_in_role"]}
+{"lead":"m18","label":"true","text":"Making fabric is a serious business, and I'd guess your buyer list is pretty niche.","fields":["industry"]}
+{"lead":"m18","label":"true","text":"Quick one: with around 280 employees, who ends up owning list hygiene over there?","fields":["employees"]}
+{"lead":"m18","label":"true","text":"That partner programme you stood up from zero must've taught you a thing or two about messy contacts.","fields":["summary"]}
+{"lead":"m18","label":"true","text":"Not every VP of Marketing can say they've run a classroom. Respect.","fields":["title","summary"]}
+{"lead":"m18","label":"contradicted","text":"Running marketing as a coordinator, you've gotta be picky about who lands on those lists, right?","fields":["title"]}
+{"lead":"m18","label":"contradicted","text":"Barely three weeks in — how's the deep end treating you?","fields":["months_in_role","new_in_role"]}
+{"lead":"m18","label":"contradicted","text":"A tight crew of six in sales probably means everyone's wearing two hats.","fields":["sales_team"]}
+{"lead":"m18","label":"contradicted","text":"With north of two thousand people at Stillwater, I imagine data cleanup falls through the cracks now and then.","fields":["employees"]}
+{"lead":"m18","label":"contradicted","text":"Headcount sliding over the past six months can't be fun — hang in there.","fields":["company_growth_6m_pct"]}
+{"lead":"m18","label":"contradicted","text":"Software publishing moves at warp speed, so I'd guess your contact list goes stale fast.","fields":["industry"]}
+{"lead":"m18","label":"contradicted","text":"Bet your years as a nurse come in handy when sales needs some TLC.","fields":["summary"]}
+{"lead":"m18","label":"invented","text":"Saw Stillwater picked up a sustainability award — well earned, Chiara.","fields":[]}
+{"lead":"m18","label":"invented","text":"Your keynote on partner marketing had me nodding the whole way through.","fields":[]}
+{"lead":"m18","label":"invented","text":"Since you're all on HubSpot, plugging in clean data should be a breeze.","fields":[]}
+{"lead":"m18","label":"invented","text":"Six percent growth off the back of that new Portugal mill, huh?","fields":[]}
+{"lead":"m18","label":"invented","text":"Last time we chatted, you said bounce rates were driving you up the wall.","fields":[]}
+{"lead":"m18","label":"invented","text":"Congrats on bringing in a fresh demand gen manager to back you up.","fields":[]}
+{"lead":"m18","label":"invented","text":"Heard you're gearing up to push into the US next spring, which is a big swing.","fields":[]}
+{"lead":"m18","label":"no_claim","text":"Year-end is when stale contacts really come back to bite.","fields":[]}
+{"lead":"m18","label":"no_claim","text":"Most marketing teams I talk to are sitting on a pile of duplicates they'd rather not discuss.","fields":[]}
+{"lead":"m18","label":"no_claim","text":"Got fifteen minutes Thursday?","fields":[]}
+{"lead":"m18","label":"no_claim","text":"We scrub, dedupe and fill in the blanks so your reps aren't playing detective.","fields":[]}
+{"lead":"m18","label":"no_claim","text":"Outbound's a different animal these days — buyers can smell a bad list a mile off.","fields":[]}
+{"lead":"m18","label":"no_claim","text":"Happy to run a free sample on a couple hundred records, no strings.","fields":[]}
+{"lead":"m18","label":"no_claim","text":"People switch jobs all the time, and databases rarely keep up.","fields":[]}
+{"lead":"m18","label":"no_claim","text":"If now's a bad time, just say the word and I'll circle back in January.","fields":[]}
+{"lead":"m19","label":"true","text":"Heading up partnerships, you're probably juggling a whole lot of contacts that aren't quite prospects and aren't quite customers.","fields":["title"]}
+{"lead":"m19","label":"true","text":"Four-plus years in the seat — you've seen a list or two go sour, I'd wager.","fields":["months_in_role"]}
+{"lead":"m19","label":"true","text":"You're an old hand in the role by now, so you know the drill.","fields":["new_in_role","months_in_role"]}
+{"lead":"m19","label":"true","text":"A two-person sales team! Every hour counts, huh?","fields":["sales_team"]}
+{"lead":"m19","label":"true","text":"Thirteen people total is scrappy in the best way.","fields":["employees"]}
+{"lead":"m19","label":"true","text":"Seventeen percent up on the year, not too shabby.","fields":["company_growth_1y_pct"]}
+{"lead":"m19","label":"true","text":"Looks like Trellis has been on the up over the last six months too. Feeling the stretch yet?","fields":["company_growth_6m_pct"]}
+{"lead":"m19","label":"true","text":"How's Ottawa treating you this time of year? I imagine it's parka weather.","fields":["location"]}
+{"lead":"m19","label":"true","text":"Payroll software is one of those things nobody thinks about until it breaks.","fields":["industry"]}
+{"lead":"m19","label":"true","text":"As the partnerships lead, do you pull your own lists or lean on sales for that?","fields":["title"]}
+{"lead":"m19","label":"true","text":"With only a couple of sellers, I'd guess nobody has a spare afternoon to fix job titles by hand.","fields":["sales_team"]}
+{"lead":"m19","label":"true","text":"Small shop, around a dozen heads — you likely wear more hats than your title lets on.","fields":["employees","title"]}
+{"lead":"m19","label":"true","text":"Fifty-two months is a solid run.","fields":["months_in_role"]}
+{"lead":"m19","label":"true","text":"Growing close to a fifth in twelve months is the kind of problem I'd love to have.","fields":["company_growth_1y_pct"]}
+{"lead":"m19","label":"true","text":"Selling payroll tools out of Ottawa — bet tax season gets spicy.","fields":["industry","location"]}
+{"lead":"m19","label":"true","text":"Rosa, running partnerships at a firm that size must mean you're close to every deal.","fields":["title","employees"]}
+{"lead":"m19","label":"true","text":"Eight percent in six months? Keep that rolling.","fields":["company_growth_6m_pct"]}
+{"lead":"m19","label":"true","text":"Nobody would call you a rookie in that job, and your contact book probably shows it.","fields":["new_in_role"]}
+{"lead":"m19","label":"contradicted","text":"Heading up finance, you're probably juggling a whole lot of invoices and not much patience for bad data.","fields":["title"]}
+{"lead":"m19","label":"contradicted","text":"Still finding your feet after a couple of months? Totally normal.","fields":["months_in_role","new_in_role"]}
+{"lead":"m19","label":"contradicted","text":"A twenty-strong sales team! Every hour counts, huh?","fields":["sales_team"]}
+{"lead":"m19","label":"contradicted","text":"Three hundred people total means a lot of cooks in the CRM kitchen.","fields":["employees"]}
+{"lead":"m19","label":"contradicted","text":"Rough year with numbers down at Trellis, I'd imagine — been there.","fields":["company_growth_1y_pct"]}
+{"lead":"m19","label":"contradicted","text":"How's Vancouver treating you this time of year? Soggy, I imagine.","fields":["location"]}
+{"lead":"m19","label":"contradicted","text":"Logistics software is one of those things nobody thinks about until a truck goes missing.","fields":["industry"]}
+{"lead":"m19","label":"invented","text":"Loved the write-up on Trellis in the Ottawa Business Journal.","fields":[]}
+{"lead":"m19","label":"invented","text":"That new tie-up with a big accounting firm has to be keeping you busy.","fields":[]}
+{"lead":"m19","label":"invented","text":"Seventeen percent growth, mostly from your Quebec launch — sweet.","fields":[]}
+{"lead":"m19","label":"invented","text":"Since you run everything through Salesforce, syncing would take about a day.","fields":[]}
+{"lead":"m19","label":"invented","text":"You mentioned on that podcast how much you hate cold lists, so I'll keep this short.","fields":[]}
+{"lead":"m19","label":"invented","text":"Word is you're hiring a channel manager in Q1.","fields":[]}
+{"lead":"m19","label":"invented","text":"Congrats on making the fastest-growing fintech list!","fields":[]}
+{"lead":"m19","label":"no_claim","text":"Partner lists have a sneaky way of rotting while everyone's looking at pipeline.","fields":[]}
+{"lead":"m19","label":"no_claim","text":"Mind if I send over a two-minute rundown?","fields":[]}
+{"lead":"m19","label":"no_claim","text":"Nobody gets into this line of work to fix phone numbers in a spreadsheet.","fields":[]}
+{"lead":"m19","label":"no_claim","text":"January's right around the corner — good time for a clean slate.","fields":[]}
+{"lead":"m19","label":"no_claim","text":"Teams our clients' size usually find a chunk of their records are out of date.","fields":[]}
+{"lead":"m19","label":"no_claim","text":"We do the grunt work; you get the replies.","fields":[]}
+{"lead":"m19","label":"no_claim","text":"Would Tuesday morning or Wednesday after lunch work better?","fields":[]}
+{"lead":"m19","label":"no_claim","text":"Buyers tune out fast when you get their name wrong.","fields":[]}

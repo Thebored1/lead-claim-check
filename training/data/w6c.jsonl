@@ -1,0 +1,80 @@
+{"lead":"t40","label":"true","text":"Dear Greta, as Director of Growth at Reed & Moss you are certainly the right person for this question.","fields":["title"]}
+{"lead":"t40","label":"true","text":"Your company has more than seven hundred employees, so the databases must be considerable.","fields":["employees"]}
+{"lead":"t40","label":"true","text":"A sales organisation of over seventy people depends heavily on correct contacts.","fields":["sales_team"]}
+{"lead":"t40","label":"true","text":"Reed & Moss grew by a third within the last year, my compliments.","fields":["company_growth_1y_pct"]}
+{"lead":"t40","label":"true","text":"Growth continued in the past six months also, at around eight percent.","fields":["company_growth_6m_pct"]}
+{"lead":"t40","label":"true","text":"I read that you serve roughly nine hundred customers across two countries.","fields":["company_description"]}
+{"lead":"t40","label":"true","text":"Insurance brokers in Austin and elsewhere live from their relationships, and you are no exception.","fields":["location","industry"]}
+{"lead":"t40","label":"true","text":"Am I correct that about one in ten of your colleagues works in sales?","fields":["sales_team","employees"]}
+{"lead":"t40","label":"true","text":"Being a brokerage in the insurance field, you handle sensitive information every day.","fields":["industry"]}
+{"lead":"t40","label":"true","text":"Texas is home for you, I believe, although your customers are in two countries.","fields":["location","company_description"]}
+{"lead":"t40","label":"contradicted","text":"Your company has more than seven thousand employees, so the databases must be considerable.","fields":["employees"]}
+{"lead":"t40","label":"contradicted","text":"A sales organisation of barely twenty people depends heavily on correct contacts.","fields":["sales_team"]}
+{"lead":"t40","label":"contradicted","text":"Reed & Moss shrank by a third within the last year, I am sorry to see.","fields":["company_growth_1y_pct"]}
+{"lead":"t40","label":"contradicted","text":"I read that you serve roughly nine thousand customers across two countries.","fields":["company_description"]}
+{"lead":"t40","label":"contradicted","text":"Dear Greta, as Director of Operations at Reed & Moss you are certainly the right person for this question.","fields":["title"]}
+{"lead":"t40","label":"contradicted","text":"Insurance brokers in Denver live from their relationships, and your head office there surely does too.","fields":["location"]}
+{"lead":"t40","label":"contradicted","text":"Looking after clients in a dozen countries, you must struggle with many different phone formats.","fields":["company_description"]}
+{"lead":"t40","label":"contradicted","text":"The past half year brought a decline for your firm, so I thought the timing could be good.","fields":["company_growth_6m_pct"]}
+{"lead":"t40","label":"contradicted","text":"How do you find prospects for a retail bank of your size?","fields":["industry"]}
+{"lead":"t40","label":"contradicted","text":"Is it true that your headcount of roughly three hundred still keeps one shared contact list?","fields":["employees"]}
+{"lead":"t40","label":"contradicted","text":"Doubling in size over twelve months, as you did, puts any CRM under stress.","fields":["company_growth_1y_pct"]}
+{"lead":"t40","label":"invented","text":"After three years as Director of Growth, you surely know every weakness of the data.","fields":[]}
+{"lead":"t40","label":"invented","text":"I believe your years at a consulting firm taught you to love clean numbers.","fields":[]}
+{"lead":"t40","label":"invented","text":"How is the migration to Microsoft Dynamics progressing?","fields":[]}
+{"lead":"t40","label":"invented","text":"Since the acquisition of that small agency in Ontario, two databases need to become one.","fields":[]}
+{"lead":"t40","label":"invented","text":"Your remarks at the brokers' summit about cross-selling were very well put.","fields":[]}
+{"lead":"t40","label":"invented","text":"Now that your Series B money has arrived, growth plans will be ambitious.","fields":[]}
+{"lead":"t40","label":"invented","text":"Before you launch cyber insurance next quarter, let us prepare the target list.","fields":[]}
+{"lead":"t40","label":"invented","text":"I hear your reps complain that half of the renewal contacts are out of date.","fields":[]}
+{"lead":"t40","label":"invented","text":"Please give my regards to the new VP of Sales who started under you.","fields":[]}
+{"lead":"t40","label":"no_claim","text":"May I show you what we would do with a sample of seventy-five entries?","fields":[]}
+{"lead":"t40","label":"no_claim","text":"We charge per verified record, so you pay nothing for the dead ones.","fields":[]}
+{"lead":"t40","label":"no_claim","text":"Large sales teams frequently end up with three versions of the same contact.","fields":[]}
+{"lead":"t40","label":"no_claim","text":"It would be my pleasure to hear your opinion.","fields":[]}
+{"lead":"t40","label":"no_claim","text":"Should you acquire another firm in future, merging the lists is something we can do.","fields":[]}
+{"lead":"t40","label":"no_claim","text":"I suspect that data hygiene is not the most glamorous topic on your desk.","fields":[]}
+{"lead":"t40","label":"no_claim","text":"Are twenty minutes in the second week of January realistic?","fields":[]}
+{"lead":"t40","label":"no_claim","text":"One hundred wrong emails can already damage the reputation of a sending domain.","fields":[]}
+{"lead":"t40","label":"no_claim","text":"Just tell me to stop and I shall stop.","fields":[]}
+{"lead":"t40","label":"no_claim","text":"Warm regards from my side, and happy holidays.","fields":[]}
+{"lead":"t41","label":"true","text":"Dear Imani, you took up the role of Head of Customer Success at Foxmoor about four months ago.","fields":["title","months_in_role"]}
+{"lead":"t41","label":"true","text":"Foxmoor has grown three quarters in a year, that is quite something.","fields":["company_growth_1y_pct"]}
+{"lead":"t41","label":"true","text":"Around one hundred and thirty people work at your company, if I am not mistaken.","fields":["employees"]}
+{"lead":"t41","label":"true","text":"Nine colleagues in sales are presumably handing you new accounts all the time.","fields":["sales_team"]}
+{"lead":"t41","label":"true","text":"Greetings to Manchester, and to everybody there who builds software for construction.","fields":["location","industry"]}
+{"lead":"t41","label":"true","text":"Your past as a teacher must help enormously when customers need patience.","fields":["summary"]}
+{"lead":"t41","label":"true","text":"Having created the partner programme from zero, you know how messy partner records can get.","fields":["summary"]}
+{"lead":"t41","label":"true","text":"The Series A raised in 2026 gives Foxmoor some room to invest, I suppose.","fields":["company_description"]}
+{"lead":"t41","label":"true","text":"Most of what Foxmoor sells passes through resellers, which adds a layer to customer data.","fields":["company_description"]}
+{"lead":"t41","label":"true","text":"It is still less than half a year that you hold this position, so perhaps you are reviewing many things.","fields":["months_in_role"]}
+{"lead":"t41","label":"contradicted","text":"Dear Imani, you took up the role of Head of Customer Success at Foxmoor about four years ago.","fields":["months_in_role"]}
+{"lead":"t41","label":"contradicted","text":"Foxmoor has grown only seven percent in a year, a calm and healthy rhythm.","fields":["company_growth_1y_pct"]}
+{"lead":"t41","label":"contradicted","text":"Around one thousand three hundred people work at your company, if I am not mistaken.","fields":["employees"]}
+{"lead":"t41","label":"contradicted","text":"Greetings to Liverpool, and to everybody there who builds software for construction.","fields":["location"]}
+{"lead":"t41","label":"contradicted","text":"Your past as a journalist must help enormously when customers need patience.","fields":["summary"]}
+{"lead":"t41","label":"contradicted","text":"The Series A raised in 2023 gave Foxmoor some room to invest, I suppose.","fields":["company_description"]}
+{"lead":"t41","label":"contradicted","text":"As Head of Customer Support, you see the complaints before anybody else.","fields":["title"]}
+{"lead":"t41","label":"contradicted","text":"Software for hospitals is a demanding field, and Foxmoor seems to manage it well.","fields":["industry"]}
+{"lead":"t41","label":"contradicted","text":"Supporting a sales team of forty must bring your department a flood of onboarding.","fields":["sales_team"]}
+{"lead":"t41","label":"contradicted","text":"I know you inherited a ready-made partner programme, which is a comfortable start.","fields":["summary"]}
+{"lead":"t41","label":"contradicted","text":"Since your firm is getting smaller year on year, keeping existing customers is vital.","fields":["company_growth_1y_pct"]}
+{"lead":"t41","label":"invented","text":"Has the switch to Gainsight made renewals easier to follow?","fields":[]}
+{"lead":"t41","label":"invented","text":"Before you hire two more success managers, it may be wise to tidy the account list.","fields":[]}
+{"lead":"t41","label":"invented","text":"I was impressed by your interview about reducing churn in the trade press.","fields":[]}
+{"lead":"t41","label":"invented","text":"Now that Foxmoor serves builders in Australia, time zones must complicate your days.","fields":[]}
+{"lead":"t41","label":"invented","text":"Congratulations to your team for the customer service prize you received.","fields":[]}
+{"lead":"t41","label":"invented","text":"Your previous employer, a property firm, probably showed you the customer's side.","fields":[]}
+{"lead":"t41","label":"invented","text":"How are clients reacting to the mobile app released in October?","fields":[]}
+{"lead":"t41","label":"invented","text":"Since churn went up last quarter, reaching the right site managers is urgent.","fields":[]}
+{"lead":"t41","label":"invented","text":"Daniel from your reseller desk told me that the account owners are often missing.","fields":[]}
+{"lead":"t41","label":"no_claim","text":"Our work is to find the gaps in contact data and to fill them.","fields":[]}
+{"lead":"t41","label":"no_claim","text":"Would you be open to receiving a short example by email?","fields":[]}
+{"lead":"t41","label":"no_claim","text":"Customer success teams often suffer when the sales handover is incomplete.","fields":[]}
+{"lead":"t41","label":"no_claim","text":"I apologise in case this has reached the wrong inbox.","fields":[]}
+{"lead":"t41","label":"no_claim","text":"If a reorganisation should ever happen, updated records will save you trouble.","fields":[]}
+{"lead":"t41","label":"no_claim","text":"Maybe January is busy for you, and then February is also fine.","fields":[]}
+{"lead":"t41","label":"no_claim","text":"We have processed lists from five rows up to fifty thousand.","fields":[]}
+{"lead":"t41","label":"no_claim","text":"Do contact details ever cause you difficulties at renewal time?","fields":[]}
+{"lead":"t41","label":"no_claim","text":"Imagine opening a spreadsheet and trusting every single line of it.","fields":[]}
+{"lead":"t41","label":"no_claim","text":"Looking forward to your reply, whenever convenient.","fields":[]}

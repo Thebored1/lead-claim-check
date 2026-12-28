@@ -1,0 +1,80 @@
+{"lead":"n12","label":"true","text":"Aldgate has grown by roughly a tenth over the past six months, which, in my experience, is precisely when contact data starts to fray.","fields":["company_growth_6m_pct"]}
+{"lead":"n12","label":"true","text":"I gather the company is a touch bigger than it was half a year ago.","fields":["company_growth_6m_pct"]}
+{"lead":"n12","label":"true","text":"Modest but genuine growth since the summer (or thereabouts, counting back six months) is a pleasant problem to have.","fields":["company_growth_6m_pct"]}
+{"lead":"n12","label":"true","text":"With headcount edging upward over the last two quarters, I imagine your systems are being asked to carry a little more than before.","fields":["company_growth_6m_pct"]}
+{"lead":"n12","label":"true","text":"A handful of sellers, each presumably with little time to spare for tidying records, is exactly the sort of team we enjoy supporting.","fields":["sales_team"]}
+{"lead":"n12","label":"true","text":"At around fifty people, Aldgate is large enough to accumulate duplicates yet, quite possibly, not large enough to employ someone to chase them.","fields":["employees"]}
+{"lead":"n12","label":"true","text":"Having held the role for getting on for two years, you will know better than most where the data tends to go astray.","fields":["months_in_role"]}
+{"lead":"n12","label":"true","text":"For a business based in northern Germany, accurate contact records are, I suspect, rather more than a nicety.","fields":["location"]}
+{"lead":"n12","label":"true","text":"Greetings to you in the great Hanseatic port on the Elbe.","fields":["location"]}
+{"lead":"n12","label":"true","text":"As the person who leads RevOps, you are presumably the one who hears about it when a list turns out to be stale.","fields":["title"]}
+{"lead":"n12","label":"true","text":"Firms that build payroll tools, yours among them, sell to buyers who change jobs just as often as anyone else.","fields":["industry"]}
+{"lead":"n12","label":"true","text":"Since you host a show on outbound selling, I suspect the subject of list quality has come up more than once.","fields":["summary"]}
+{"lead":"n12","label":"contradicted","text":"As the senior voice on marketing operations at Aldgate, you no doubt have firm views on how campaign lists ought to be built.","fields":["title"]}
+{"lead":"n12","label":"contradicted","text":"Your remit as VP of People Operations, broad as it surely is, caught my attention this morning.","fields":["title"]}
+{"lead":"n12","label":"contradicted","text":"I am writing to you, as Aldgate's head of customer success, about the state of your account records.","fields":["title"]}
+{"lead":"n12","label":"contradicted","text":"Given that the company has been shrinking of late, I appreciate that every hour your people spend on admin now counts double.","fields":["company_growth_6m_pct"]}
+{"lead":"n12","label":"contradicted","text":"Doubling in size in just six months, as Aldgate has, is the sort of thing that leaves a CRM gasping.","fields":["company_growth_6m_pct"]}
+{"lead":"n12","label":"contradicted","text":"Headcount seems to have held entirely steady these past six months, which makes this a calm moment for some housekeeping.","fields":["company_growth_6m_pct"]}
+{"lead":"n12","label":"contradicted","text":"With a sales force numbering in the hundreds, even small errors in your data must multiply at an alarming rate.","fields":["sales_team"]}
+{"lead":"n12","label":"contradicted","text":"An enterprise of many thousands, such as yours, rarely has a single tidy source of truth.","fields":["employees"]}
+{"lead":"n12","label":"contradicted","text":"I understand that Aldgate, operating out of Madrid as it does, serves a rather demanding set of customers.","fields":["location"]}
+{"lead":"n12","label":"contradicted","text":"In the world of medical devices, where you operate, a wrong contact can prove an expensive mistake.","fields":["industry"]}
+{"lead":"n12","label":"contradicted","text":"Now that you are just a few weeks into the job, it seemed a sensible time to introduce myself.","fields":["months_in_role","new_in_role"]}
+{"lead":"n12","label":"invented","text":"As VP Revenue Operations in Hamburg, you are no doubt deep in the migration to a new CRM.","fields":[]}
+{"lead":"n12","label":"invented","text":"The ten percent growth over six months, fuelled by your recent funding round, must be keeping everyone on their toes.","fields":[]}
+{"lead":"n12","label":"invented","text":"I enjoyed the latest episode of your outbound sales podcast, particularly the segment on cold calling in French.","fields":[]}
+{"lead":"n12","label":"invented","text":"Having just signed a reseller agreement in Austria, your five-strong sales team will presumably need fresh lists.","fields":[]}
+{"lead":"n12","label":"invented","text":"You lead a team spanning three markets, the newest of which, Denmark, strikes me as especially promising.","fields":[]}
+{"lead":"n12","label":"invented","text":"Because your board has made data quality this year's priority, a VP of RevOps such as yourself may welcome some help.","fields":[]}
+{"lead":"n12","label":"invented","text":"Payroll software is a crowded field, and Aldgate's focus on restaurant chains sets it apart.","fields":[]}
+{"lead":"n12","label":"invented","text":"Your fifty colleagues, most of whom work remotely, surely rely on records they can trust.","fields":[]}
+{"lead":"n12","label":"invented","text":"Before your twenty-three months in this post you ran finance, so you will appreciate a clear return on spend.","fields":[]}
+{"lead":"n12","label":"no_claim","text":"Listwright takes a Sales Navigator search, exports it and tidies the results, so that nobody has to (which, frankly, nobody enjoys).","fields":[]}
+{"lead":"n12","label":"no_claim","text":"We designed Pruno to spare people the thankless business of scrubbing a CSV by hand.","fields":[]}
+{"lead":"n12","label":"no_claim","text":"Should HubSpot be your system of record, Quillbase can enrich entries in place without disturbing your existing fields.","fields":[]}
+{"lead":"n12","label":"no_claim","text":"Our tool, Sievely, accepts an Excel sheet of names and returns verified addresses, usually before your coffee has cooled.","fields":[]}
+{"lead":"n12","label":"no_claim","text":"A brief thought on keeping contact lists honest","fields":[]}
+{"lead":"n12","label":"no_claim","text":"Data, much like a garden, has an unfortunate habit of running wild when left to its own devices.","fields":[]}
+{"lead":"n12","label":"no_claim","text":"Would a short sample, prepared at no cost and with no obligation whatsoever, be of interest?","fields":[]}
+{"lead":"n12","label":"no_claim","text":"With warm regards, and thanks for reading this far.","fields":[]}
+{"lead":"n13","label":"true","text":"Corvina is, by my reckoning, about a third smaller than it was a year ago, and those who remain are doubtless stretched.","fields":["company_growth_1y_pct"]}
+{"lead":"n13","label":"true","text":"I appreciate that the past twelve months have left the company considerably leaner.","fields":["company_growth_1y_pct"]}
+{"lead":"n13","label":"true","text":"A sharp contraction over the year, never an easy thing to live through, tends to leave a great many records without an owner.","fields":["company_growth_1y_pct"]}
+{"lead":"n13","label":"true","text":"Headcount is well down on this time last year.","fields":["company_growth_1y_pct"]}
+{"lead":"n13","label":"true","text":"With something like a dozen or so people in sales, every bounced message is felt rather keenly.","fields":["sales_team"]}
+{"lead":"n13","label":"true","text":"A company of just under two hundred can, I find, still fix its data habits without convening a committee.","fields":["employees"]}
+{"lead":"n13","label":"true","text":"Across a workforce of nearly 200, it is remarkably easy for three versions of the same contact to coexist.","fields":["employees"]}
+{"lead":"n13","label":"true","text":"Being based in the Netherlands, you will be well acquainted with the care that European contact data demands.","fields":["location"]}
+{"lead":"n13","label":"true","text":"I trust this finds you well in the Dutch city famed for its enormous harbour.","fields":["location"]}
+{"lead":"n13","label":"true","text":"You look after marketing ops, so I suspect the unglamorous plumbing behind every campaign ultimately lands on your desk.","fields":["title"]}
+{"lead":"n13","label":"true","text":"In an industry such as video games, partnerships and contacts can shift with bewildering speed.","fields":["industry"]}
+{"lead":"n13","label":"true","text":"Your earlier life in the classroom presumably taught you patience, though messy spreadsheets may test even that.","fields":["summary"]}
+{"lead":"n13","label":"contradicted","text":"As the person in charge of sales operations, you are surely the first to hear complaints about poor leads.","fields":["title"]}
+{"lead":"n13","label":"contradicted","text":"Your work heading product marketing, with all the positioning it entails, strikes me as demanding.","fields":["title"]}
+{"lead":"n13","label":"contradicted","text":"I am keen to hear how you, as Head of Revenue Operations, keep the pipeline figures trustworthy.","fields":["title"]}
+{"lead":"n13","label":"contradicted","text":"Congratulations on a year of brisk expansion, which I imagine has brought plenty of new faces through the door.","fields":["company_growth_1y_pct"]}
+{"lead":"n13","label":"contradicted","text":"Corvina's numbers appear to have stayed much the same over the past year, a rare kind of stability in your line of work.","fields":["company_growth_1y_pct"]}
+{"lead":"n13","label":"contradicted","text":"A very slight dip in headcount this year, barely worth mentioning, need not disturb your plans.","fields":["company_growth_1y_pct"]}
+{"lead":"n13","label":"contradicted","text":"In a tiny outfit like yours, where everyone can fit around one table, data chores fall to whoever is nearest.","fields":["employees"]}
+{"lead":"n13","label":"contradicted","text":"Keeping a vast army of salespeople supplied with accurate names is, I accept, no small undertaking.","fields":["sales_team"]}
+{"lead":"n13","label":"contradicted","text":"Few places rival Belgium, your home base, for the sheer number of languages a contact list must accommodate.","fields":["location"]}
+{"lead":"n13","label":"contradicted","text":"Selling insurance, as Corvina does, depends heavily on knowing precisely whom to call.","fields":["industry"]}
+{"lead":"n13","label":"contradicted","text":"Your sales team of two, gallant as they are, can hardly be expected to verify every address themselves.","fields":["sales_team"]}
+{"lead":"n13","label":"invented","text":"Having built the partner programme from scratch, and now preparing to launch it in Japan, you must be juggling a fair number of contacts.","fields":[]}
+{"lead":"n13","label":"invented","text":"As a former teacher who spent a decade lecturing in mathematics, you will doubtless enjoy a tidy dataset.","fields":[]}
+{"lead":"n13","label":"invented","text":"The 35% reduction over the year, following the cancellation of your flagship title, cannot have been easy.","fields":[]}
+{"lead":"n13","label":"invented","text":"Your new chief executive is, I hear, keen for the Rotterdam office to double down on direct outreach.","fields":[]}
+{"lead":"n13","label":"invented","text":"Video games companies like Corvina, with its devoted mobile audience, face a particular challenge in reaching business buyers.","fields":[]}
+{"lead":"n13","label":"invented","text":"Since you moved your campaigns to Marketo last spring, I imagine the Head of Marketing Operations has had a full inbox.","fields":[]}
+{"lead":"n13","label":"invented","text":"With 189 employees and a marketing budget under fresh scrutiny, thrift is presumably the order of the day.","fields":[]}
+{"lead":"n13","label":"invented","text":"I saw your conference talk in Utrecht about the partner programme you built.","fields":[]}
+{"lead":"n13","label":"invented","text":"Thirteen people in sales, several of them hired only last month, will need reliable lists to find their feet.","fields":[]}
+{"lead":"n13","label":"no_claim","text":"Tidemark, our humble creation, reads the CSV you already have and flags every entry that has quietly gone out of date.","fields":[]}
+{"lead":"n13","label":"no_claim","text":"Think of Burnisher as a diligent assistant (one that never tires) for cleaning LinkedIn exports.","fields":[]}
+{"lead":"n13","label":"no_claim","text":"Gleanly fills in the missing job titles and company sizes, then hands everything back to Excel.","fields":[]}
+{"lead":"n13","label":"no_claim","text":"We created Hollin so that records arriving in HubSpot are clean from the very outset.","fields":[]}
+{"lead":"n13","label":"no_claim","text":"Quick question about list building","fields":[]}
+{"lead":"n13","label":"no_claim","text":"It is often the smallest errors that, left unattended, prove the most costly.","fields":[]}
+{"lead":"n13","label":"no_claim","text":"If it would help, I am happy to clean a hundred rows for you as a demonstration.","fields":[]}
+{"lead":"n13","label":"no_claim","text":"Kindest regards, and do enjoy the rest of your week.","fields":[]}

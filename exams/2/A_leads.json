@@ -1,0 +1,31 @@
+{
+ "G1": {
+  "id": "41",
+  "first_name": "Oluwaseun",
+  "company": "Ferrymead",
+  "title": "Head of Merchant Sales",
+  "employees": 270,
+  "sales_team": 31,
+  "company_growth_6m_pct": 13,
+  "company_growth_1y_pct": 38,
+  "months_in_role": 21,
+  "new_in_role": false,
+  "location": "Lagos",
+  "industry": "payment terminals",
+  "summary": "Oluwaseun spent four years at a phone network before Ferrymead. He mentors at a coding school.",
+  "company_description": "Ferrymead rents card machines to market traders and small shops across Nigeria and Ghana."
+ },
+ "G2": {
+  "id": "42",
+  "first_name": "Petra",
+  "company": "Zlatna Optics",
+  "title": "Export Sales Manager",
+  "employees": 88,
+  "sales_team": 6,
+  "company_growth_1y_pct": -11,
+  "months_in_role": 59,
+  "new_in_role": false,
+  "location": "Brno",
+  "industry": "camera lenses"
+ }
+}

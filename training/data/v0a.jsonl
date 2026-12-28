@@ -1,0 +1,80 @@
+{"lead":"v0","label":"true","text":"Two hundred people sell for Almanor, which is a lot of contact records to keep straight.","fields":["sales_team"]}
+{"lead":"v0","label":"true","text":"You literally wrote a guide on discovery calls, so I'll try not to fumble my opening question.","fields":["summary"]}
+{"lead":"v0","label":"true","text":"Almanor has grown 6% over the last six months.","fields":["company_growth_6m_pct"]}
+{"lead":"v0","label":"true","text":"Seven percent bigger than twelve months ago, and most of that arrived in the latest two quarters. Nice curve for Almanor.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"v0","label":"true","text":"Does managing SDRs from Frankfurt leave you any time for list cleanup?","fields":["title","location"]}
+{"lead":"v0","label":"true","text":"Almanor is about a thousand strong these days.","fields":["employees"]}
+{"lead":"v0","label":"true","text":"Roughly one in five people at Almanor works in sales, if my arithmetic holds.","fields":["employees","sales_team"]}
+{"lead":"v0","label":"true","text":"Treating water is Almanor's trade; treating messy contact data is ours.","fields":["industry"]}
+{"lead":"v0","label":"true","text":"Not the giants, not the corner shops: the companies in between are where you put your effort.","fields":["summary"]}
+{"lead":"v0","label":"true","text":"How do you keep numbers current for a 200-strong sales force at a water treatment company?","fields":["sales_team","industry"]}
+{"lead":"v0","label":"true","text":"The sales development reps at Almanor answer to you, so I figured call lists might be a topic you care about.","fields":["title"]}
+{"lead":"v0","label":"true","text":"Mid-market is your patch, you've put your thinking on discovery calls into writing, and you manage SDRs. Three reasons this landed in your inbox and nobody else's.","fields":["summary","title"]}
+{"lead":"v0","label":"true","text":"Greetings to Frankfurt, Leon.","fields":["location"]}
+{"lead":"v0","label":"true","text":"A thousand-odd colleagues, a couple of hundred of them selling, and a year that ended slightly larger than it began: Almanor looks steady from here.","fields":["employees","sales_team","company_growth_1y_pct"]}
+{"lead":"v0","label":"contradicted","text":"Since you only go after the very largest enterprises, one dead phone number at a key account must sting.","fields":["summary"]}
+{"lead":"v0","label":"contradicted","text":"With a thousand salespeople at Almanor, even a small error rate in the CRM multiplies quickly.","fields":["sales_team"]}
+{"lead":"v0","label":"contradicted","text":"Shame you've never put your thoughts on discovery calls down in writing, I'd have read them.","fields":["summary"]}
+{"lead":"v0","label":"contradicted","text":"You're an SDR yourself rather than the person managing them, so you'd be the one hitting the dead lines.","fields":["title"]}
+{"lead":"v0","label":"contradicted","text":"Hope Hamburg is treating you well, it must be lovely working so near the harbour.","fields":["location"]}
+{"lead":"v0","label":"contradicted","text":"Almanor is a business of 200 people all told, so I imagine everyone knows everyone.","fields":["employees"]}
+{"lead":"v0","label":"contradicted","text":"Swimming pool construction is a seasonal game, so Almanor probably does its prospecting in winter.","fields":["industry"]}
+{"lead":"v0","label":"contradicted","text":"It can't be easy keeping spirits up when Almanor has been getting smaller for the past year.","fields":["company_growth_1y_pct"]}
+{"lead":"v0","label":"contradicted","text":"Almanor grew by a quarter in the last six months, which usually leaves the contact database gasping for air.","fields":["company_growth_6m_pct"]}
+{"lead":"v0","label":"invented","text":"Thanks for downloading our data hygiene checklist on Tuesday, Leon.","fields":[]}
+{"lead":"v0","label":"invented","text":"Good luck with the Frankfurt marathon, I saw you're running it for the third time.","fields":[]}
+{"lead":"v0","label":"invented","text":"Your SDRs lose six hours a week to wrong numbers.","fields":[]}
+{"lead":"v0","label":"invented","text":"Missing the meetings target last quarter by 12% wasn't down to effort, it was down to the list.","fields":[]}
+{"lead":"v0","label":"invented","text":"Your colleague Katrin in marketing told me the bounce rate has become a running joke at Almanor.","fields":[]}
+{"lead":"v0","label":"invented","text":"I know Almanor buys its contact data from ZoomInfo, so think of this as a second opinion.","fields":[]}
+{"lead":"v0","label":"invented","text":"Your talk at the Berlin SDR summit in October was the best twenty minutes of the day.","fields":[]}
+{"lead":"v0","label":"invented","text":"Before you open that second SDR team in Vienna this spring, it's worth getting the Austrian contacts checked.","fields":[]}
+{"lead":"v0","label":"invented","text":"The discovery call guide you wrote has been downloaded more than ten thousand times.","fields":[]}
+{"lead":"v0","label":"no_claim","text":"Most teams lose hours every week to emails that bounce.","fields":[]}
+{"lead":"v0","label":"no_claim","text":"A wrong number costs a rep two minutes and a bit of enthusiasm.","fields":[]}
+{"lead":"v0","label":"no_claim","text":"We take a contact list, remove what's dead, and fill in what's missing.","fields":[]}
+{"lead":"v0","label":"no_claim","text":"Worth a quick chat on Thursday?","fields":[]}
+{"lead":"v0","label":"no_claim","text":"If you send me fifty contacts, I'll send them back corrected within a day, no charge.","fields":[]}
+{"lead":"v0","label":"no_claim","text":"People change jobs, phone systems get replaced, and a list that was spotless in January is patchy by summer.","fields":[]}
+{"lead":"v0","label":"no_claim","text":"Who would be the right person to ask about CRM data quality?","fields":[]}
+{"lead":"v0","label":"no_claim","text":"Nobody becomes an SDR because they dream of listening to disconnected-line tones all afternoon.","fields":[]}
+{"lead":"v1","label":"true","text":"You've been running sales development at Bridgewell for the better part of two years.","fields":["months_in_role","title"]}
+{"lead":"v1","label":"true","text":"Bridgewell brings wine in from abroad, and I'd guess the customs forms are the least romantic part.","fields":["industry"]}
+{"lead":"v1","label":"true","text":"229 sellers. That's a lot of people to feed with good contacts.","fields":["sales_team"]}
+{"lead":"v1","label":"true","text":"Up a tenth in twelve months: Bridgewell is clearly doing something right.","fields":["company_growth_1y_pct"]}
+{"lead":"v1","label":"true","text":"I noticed the company added another 4% in the last half-year.","fields":["company_growth_6m_pct"]}
+{"lead":"v1","label":"true","text":"Twenty-three months into the job, what would you still change about your contact data?","fields":["months_in_role"]}
+{"lead":"v1","label":"true","text":"Well over two hundred people sell for a wine importer? I had to read that twice.","fields":["sales_team","industry"]}
+{"lead":"v1","label":"true","text":"You're no newcomer to the VP chair, so I'll skip the congratulations and get to the point.","fields":["new_in_role","title"]}
+{"lead":"v1","label":"true","text":"Next month or so makes it two years in your current role, Henrik.","fields":["months_in_role"]}
+{"lead":"v1","label":"true","text":"Of the 10% Bridgewell put on over the past year, less than half came in the most recent six months.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"v1","label":"true","text":"Is Hanover a good base for leading sales development?","fields":["location","title"]}
+{"lead":"v1","label":"true","text":"Foreign vineyards at one end, German weather at the other, and Bridgewell importing the wine with 229 salespeople on the books.","fields":["industry","sales_team"]}
+{"lead":"v1","label":"true","text":"Sales development at Bridgewell is yours to lead, which is why I'm writing to you and not to a general inbox.","fields":["title"]}
+{"lead":"v1","label":"true","text":"Two winters in the same post, a company that's a tenth larger than last year, and a desk in Hanover. Have I got the right Henrik?","fields":["months_in_role","company_growth_1y_pct","location"]}
+{"lead":"v1","label":"contradicted","text":"Because Bridgewell grows its own grapes instead of importing, I assume harvest season eats up everyone's calendar.","fields":["industry"]}
+{"lead":"v1","label":"contradicted","text":"Congratulations on the new job, the first few weeks as a VP are always a blur.","fields":["months_in_role","new_in_role"]}
+{"lead":"v1","label":"contradicted","text":"A sales team of 23 can still keep its contacts in a shared spreadsheet, just about.","fields":["sales_team"]}
+{"lead":"v1","label":"contradicted","text":"Bridgewell grew 10% in the past six months alone, didn't it?","fields":["company_growth_6m_pct"]}
+{"lead":"v1","label":"contradicted","text":"Growth of only 4% across the full year suggests new business has been hard to come by.","fields":["company_growth_1y_pct"]}
+{"lead":"v1","label":"contradicted","text":"I know you report to the VP of Sales Development, so feel free to pass this up the chain.","fields":["title"]}
+{"lead":"v1","label":"contradicted","text":"After five years in the same seat, you've probably seen every data vendor there is.","fields":["months_in_role"]}
+{"lead":"v1","label":"contradicted","text":"How's the weather up in Bremen? I hear working there comes with a lot of rain.","fields":["location"]}
+{"lead":"v1","label":"contradicted","text":"Beer importers like Bridgewell tend to sell to bars whose managers change every few months.","fields":["industry"]}
+{"lead":"v1","label":"invented","text":"It was good speaking to you on the phone last Wednesday, even if the line kept dropping.","fields":[]}
+{"lead":"v1","label":"invented","text":"As a father of twins, you'll appreciate anything that saves an evening.","fields":[]}
+{"lead":"v1","label":"invented","text":"Bridgewell reps make about eighty dials a day and reach nine people.","fields":[]}
+{"lead":"v1","label":"invented","text":"Hats off for beating the Q3 pipeline goal by a fifth.","fields":[]}
+{"lead":"v1","label":"invented","text":"Your CFO mentioned that contact data is the budget line she would most like to cut.","fields":[]}
+{"lead":"v1","label":"invented","text":"The move from HubSpot to Salesforce left you with thousands of duplicate records.","fields":[]}
+{"lead":"v1","label":"invented","text":"I spotted the Bridgewell stand at ProWein, and the queue for the Rioja was impressive.","fields":[]}
+{"lead":"v1","label":"invented","text":"You're planning to hire forty more SDRs by the summer.","fields":[]}
+{"lead":"v1","label":"invented","text":"You've led sales development for nearly two years, having been promoted from account executive before that.","fields":[]}
+{"lead":"v1","label":"no_claim","text":"Bad data makes good reps look lazy.","fields":[]}
+{"lead":"v1","label":"no_claim","text":"In most sales teams, the last hour of the day goes to fixing records nobody trusts.","fields":[]}
+{"lead":"v1","label":"no_claim","text":"Should I send over a one-page example, or is this not a priority right now?","fields":[]}
+{"lead":"v1","label":"no_claim","text":"Our checks catch three things: numbers that no longer ring, addresses that bounce, and people who have moved on.","fields":[]}
+{"lead":"v1","label":"no_claim","text":"Every bounced email chips away at a domain's reputation, and it takes weeks to earn it back.","fields":[]}
+{"lead":"v1","label":"no_claim","text":"No contract, no setup, just a cleaner file.","fields":[]}
+{"lead":"v1","label":"no_claim","text":"Tired reps skip the hard calls first, and wrong numbers are what tire them out.","fields":[]}
+{"lead":"v1","label":"no_claim","text":"I'm free Monday or Friday morning if fifteen minutes would be useful.","fields":[]}

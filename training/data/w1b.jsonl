@@ -1,0 +1,80 @@
+{"lead":"t8","label":"true","text":"Farid, running inside sales at Inkubo, you're just the chap I was hoping to catch.","fields":["title"]}
+{"lead":"t8","label":"true","text":"A sales team of two means there's precious little time for tidying records.","fields":["sales_team"]}
+{"lead":"t8","label":"true","text":"Four months in the hot seat already, and I expect the old lists have shown their true colours.","fields":["months_in_role"]}
+{"lead":"t8","label":"true","text":"How's life treating you over in Porto?","fields":["location"]}
+{"lead":"t8","label":"true","text":"Insurance broking is all about ringing the right person, isn't it, which is rather my thing.","fields":["industry"]}
+{"lead":"t8","label":"true","text":"Inkubo has crept up by around six per cent over the past year, which I'd call a decent shift.","fields":["company_growth_1y_pct"]}
+{"lead":"t8","label":"true","text":"About a third of a year into managing inside sales, you've probably got a view on the data.","fields":["months_in_role","title"]}
+{"lead":"t8","label":"true","text":"I see the brokerage is a little larger than it was twelve months ago, so good on you all.","fields":["company_growth_1y_pct","industry"]}
+{"lead":"t8","label":"true","text":"Just a pair of you on sales, based in Portugal, so I shan't waste your morning.","fields":["sales_team","location"]}
+{"lead":"t8","label":"true","text":"Under half a year as Inside Sales Manager and you're still smiling, I trust?","fields":["months_in_role","title"]}
+{"lead":"t8","label":"contradicted","text":"Farid, running field sales at Inkubo, you're just the chap I was hoping to catch.","fields":["title"]}
+{"lead":"t8","label":"contradicted","text":"A sales team of twelve means there's precious little time for tidying records.","fields":["sales_team"]}
+{"lead":"t8","label":"contradicted","text":"Four years in the hot seat already, and I expect the old lists have shown their true colours.","fields":["months_in_role"]}
+{"lead":"t8","label":"contradicted","text":"How's life treating you over in Madrid?","fields":["location"]}
+{"lead":"t8","label":"contradicted","text":"Estate agency is all about ringing the right person, isn't it, which is rather my thing.","fields":["industry"]}
+{"lead":"t8","label":"contradicted","text":"Inkubo has shot up by around sixty per cent over the past year, which I'd call a monster shift.","fields":["company_growth_1y_pct"]}
+{"lead":"t8","label":"contradicted","text":"I see the brokerage is a little smaller than it was twelve months ago, so chin up.","fields":["company_growth_1y_pct"]}
+{"lead":"t8","label":"contradicted","text":"Fresh through the door this week, you might not have had a nose round the database yet.","fields":["months_in_role","new_in_role"]}
+{"lead":"t8","label":"contradicted","text":"As Inkubo's Head of Human Resources, you'll care about where your team's hours go.","fields":["title"]}
+{"lead":"t8","label":"contradicted","text":"Loads of sunshine down in Faro, I hope, while you're busy selling policies.","fields":["location"]}
+{"lead":"t8","label":"contradicted","text":"With a sales floor of thirty-odd, one duff list can cause havoc.","fields":["sales_team"]}
+{"lead":"t8","label":"invented","text":"With eighty-odd staff at Inkubo, someone must be drowning in contact updates.","fields":[]}
+{"lead":"t8","label":"invented","text":"Your move over from claims handling must give you a handy perspective.","fields":[]}
+{"lead":"t8","label":"invented","text":"How are you getting on with Pipedrive these days?","fields":[]}
+{"lead":"t8","label":"invented","text":"Since your tie-up with that big Lisbon underwriter, I bet enquiries have been flying in.","fields":[]}
+{"lead":"t8","label":"invented","text":"I enjoyed your chat on the broker podcast about cold calling.","fields":[]}
+{"lead":"t8","label":"invented","text":"When you bring the third salesperson on board in March, clean data will help them settle.","fields":[]}
+{"lead":"t8","label":"invented","text":"Heard the renewal reminders have been bouncing left, right and centre.","fields":[]}
+{"lead":"t8","label":"invented","text":"Before you launch the marine cover line, let's sort your prospects out.","fields":[]}
+{"lead":"t8","label":"invented","text":"Nice new premises near the Boavista roundabout, by the looks of it!","fields":[]}
+{"lead":"t8","label":"no_claim","text":"I'm not here to flog you the moon, just a tidier contact list.","fields":[]}
+{"lead":"t8","label":"no_claim","text":"Chuck us thirty names and see what comes back.","fields":[]}
+{"lead":"t8","label":"no_claim","text":"Wrong numbers are the bane of a phone-based job, aren't they?","fields":[]}
+{"lead":"t8","label":"no_claim","text":"I'd hazard a guess that admin isn't your favourite part of the week.","fields":[]}
+{"lead":"t8","label":"no_claim","text":"Does a short call on the 7th suit, or shall I pop over an example instead?","fields":[]}
+{"lead":"t8","label":"no_claim","text":"Small teams often feel the pain of bad data the most.","fields":[]}
+{"lead":"t8","label":"no_claim","text":"If you ever fancied chasing business further afield, we could build you a fresh list.","fields":[]}
+{"lead":"t8","label":"no_claim","text":"No hard feelings whatsoever if the answer's a polite no.","fields":[]}
+{"lead":"t8","label":"no_claim","text":"We charge per record, so you only pay for what we actually fix.","fields":[]}
+{"lead":"t8","label":"no_claim","text":"Happy New Year when it comes, and go easy on the mince pies.","fields":[]}
+{"lead":"t9","label":"true","text":"Kirsten, more than six years of managing SDRs is some going.","fields":["months_in_role","title"]}
+{"lead":"t9","label":"true","text":"A tight crew of nine in sales probably can't afford to chase ghosts.","fields":["sales_team"]}
+{"lead":"t9","label":"true","text":"Brennick's been at it since 1974, so I dare say the address book has a few antiques in it.","fields":["company_description"]}
+{"lead":"t9","label":"true","text":"Up by a third on the year yet slightly down over six months: a proper mixed bag.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"t9","label":"true","text":"I hear you can sell in Spanish and Dutch, which puts my schoolboy French to shame.","fields":["summary"]}
+{"lead":"t9","label":"true","text":"Before Brennick you were leading sales at Wrenly, weren't you?","fields":["summary"]}
+{"lead":"t9","label":"true","text":"The new Krakow office, opened only last year, must have brought a fresh pile of prospects.","fields":["company_description"]}
+{"lead":"t9","label":"true","text":"Just under fifty colleagues and a car parts catalogue to shift from Bergen, lovely stuff.","fields":["employees","industry","location"]}
+{"lead":"t9","label":"true","text":"Things have dipped by about five per cent since the summer, so every call counts.","fields":["company_growth_6m_pct"]}
+{"lead":"t9","label":"true","text":"Roughly one in five people at your firm works in sales, which is a healthy slice.","fields":["sales_team","employees"]}
+{"lead":"t9","label":"contradicted","text":"Kirsten, barely six months of managing SDRs and you're clearly in the thick of it.","fields":["months_in_role"]}
+{"lead":"t9","label":"contradicted","text":"A tight crew of nineteen in sales probably can't afford to chase ghosts.","fields":["sales_team"]}
+{"lead":"t9","label":"contradicted","text":"Brennick's been at it since 2004, so I dare say the address book has grown up fast.","fields":["company_description"]}
+{"lead":"t9","label":"contradicted","text":"I hear you can sell in Italian and German, which puts my schoolboy French to shame.","fields":["summary"]}
+{"lead":"t9","label":"contradicted","text":"Before Brennick you were leading marketing at Wrenly, weren't you?","fields":["summary"]}
+{"lead":"t9","label":"contradicted","text":"The new Prague office, opened only last year, must have brought a fresh pile of prospects.","fields":["company_description"]}
+{"lead":"t9","label":"contradicted","text":"Just under five hundred colleagues and a car parts catalogue to shift, crikey.","fields":["employees"]}
+{"lead":"t9","label":"contradicted","text":"Shrinking by a third over the past twelve months can't have been a laugh.","fields":["company_growth_1y_pct"]}
+{"lead":"t9","label":"contradicted","text":"On the back of a strong six months of growth, you must be chuffed to bits.","fields":["company_growth_6m_pct"]}
+{"lead":"t9","label":"contradicted","text":"Furniture wholesale from Bergen must keep your SDRs on their toes.","fields":["industry"]}
+{"lead":"t9","label":"contradicted","text":"Oslo in December is a chilly spot to be running outreach from!","fields":["location"]}
+{"lead":"t9","label":"invented","text":"How did the team take to Outreach when you rolled it out?","fields":[]}
+{"lead":"t9","label":"invented","text":"Your webinar on coaching junior reps was a belter.","fields":[]}
+{"lead":"t9","label":"invented","text":"Now that two of your SDRs have moved up to account management, you'll be training newcomers.","fields":[]}
+{"lead":"t9","label":"invented","text":"I gather the garages you supply are a nightmare to get hold of.","fields":[]}
+{"lead":"t9","label":"invented","text":"Congratulations on landing that Volvo dealership contract!","fields":[]}
+{"lead":"t9","label":"invented","text":"Since your warehouse move, has anyone had a chance to update the customer records?","fields":[]}
+{"lead":"t9","label":"invented","text":"Someone at Wrenly told me you're a stickler for tidy data.","fields":[]}
+{"lead":"t9","label":"invented","text":"Before your January sales kick-off, fancy giving the list a spring clean?","fields":[]}
+{"lead":"t9","label":"invented","text":"Those electric vehicle components you've started stocking sound promising.","fields":[]}
+{"lead":"t9","label":"no_claim","text":"Hiya, hope you don't mind me barging into your Monday.","fields":[]}
+{"lead":"t9","label":"no_claim","text":"Our checks catch job changes, dead inboxes and doubled-up entries.","fields":[]}
+{"lead":"t9","label":"no_claim","text":"An SDR with a duff list is like a chef with a blunt knife.","fields":[]}
+{"lead":"t9","label":"no_claim","text":"Might nine in the morning work, or are you more of an afternoon sort?","fields":[]}
+{"lead":"t9","label":"no_claim","text":"Say the word and I'll send a sample of twenty cleaned contacts.","fields":[]}
+{"lead":"t9","label":"no_claim","text":"Founded or acquired, big or small, everyone's CRM gathers cobwebs.","fields":[]}
+{"lead":"t9","label":"no_claim","text":"I could be barking up the wrong tree here.","fields":[]}
+{"lead":"t9","label":"no_claim","text":"Were your team ever to target Sweden, we'd gladly dig out the right names.","fields":[]}
+{"lead":"t9","label":"no_claim","text":"Feel free to bin this if the timing's pants.","fields":[]}
+{"lead":"t9","label":"no_claim","text":"Toodle-oo for now, and best wishes from all of us.","fields":[]}

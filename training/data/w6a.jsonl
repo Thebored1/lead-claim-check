@@ -1,0 +1,80 @@
+{"lead":"t36","label":"true","text":"Dear Giulia, I understand that you have been Sales Manager at Kestane for a little more than four years.","fields":["title","months_in_role"]}
+{"lead":"t36","label":"true","text":"With just under fifty people at Kestane, every hour of manual list work is surely felt.","fields":["employees"]}
+{"lead":"t36","label":"true","text":"Am I right that your sales team is only two people?","fields":["sales_team"]}
+{"lead":"t36","label":"true","text":"Kestane has grown by around a sixth over the past year, which is very nice to see.","fields":["company_growth_1y_pct"]}
+{"lead":"t36","label":"true","text":"I noticed that the last six months went slightly backwards, by about five percent, so I will be brief.","fields":["company_growth_6m_pct"]}
+{"lead":"t36","label":"true","text":"As someone who was once a teacher, you will perhaps appreciate a clear and short explanation.","fields":["summary"]}
+{"lead":"t36","label":"true","text":"You built the partner programme from nothing, if I have understood correctly.","fields":["summary"]}
+{"lead":"t36","label":"true","text":"Since Kestane sells mainly via resellers and is based in Toronto, clean partner contacts must matter a lot.","fields":["company_description","location"]}
+{"lead":"t36","label":"true","text":"Congratulations on the Series A which Kestane raised in 2026.","fields":["company_description"]}
+{"lead":"t36","label":"true","text":"For a company making tools for e-commerce, good contact data is half of the battle, isn't it?","fields":["industry"]}
+{"lead":"t36","label":"contradicted","text":"Dear Giulia, I understand that you have been Sales Manager at Kestane for a little more than one year.","fields":["months_in_role"]}
+{"lead":"t36","label":"contradicted","text":"With just under five hundred people at Kestane, every hour of manual list work is surely felt.","fields":["employees"]}
+{"lead":"t36","label":"contradicted","text":"Am I right that your sales team is twelve people?","fields":["sales_team"]}
+{"lead":"t36","label":"contradicted","text":"Kestane has shrunk by around a sixth over the past year, which cannot have been easy.","fields":["company_growth_1y_pct"]}
+{"lead":"t36","label":"contradicted","text":"You joined the partner programme after somebody else had built it, if I have understood correctly.","fields":["summary"]}
+{"lead":"t36","label":"contradicted","text":"Since Kestane sells mainly via resellers and is based in Montreal, clean partner contacts must matter a lot.","fields":["location"]}
+{"lead":"t36","label":"contradicted","text":"As a former nurse, you surely know the value of careful records.","fields":["summary"]}
+{"lead":"t36","label":"contradicted","text":"How are you finding your first weeks as Sales Manager, Giulia?","fields":["months_in_role","new_in_role"]}
+{"lead":"t36","label":"contradicted","text":"Kestane going direct to every customer, without resellers in between, makes your own database very precious.","fields":["company_description"]}
+{"lead":"t36","label":"contradicted","text":"Your strong growth of the last six months, on top of everything else, must keep the two of you very busy.","fields":["company_growth_6m_pct"]}
+{"lead":"t36","label":"contradicted","text":"I am writing to you as Marketing Director of Kestane, with one small proposal.","fields":["title"]}
+{"lead":"t36","label":"invented","text":"Before you move the whole team onto HubSpot, may I suggest cleaning the records first?","fields":[]}
+{"lead":"t36","label":"invented","text":"I very much enjoyed your talk about reseller onboarding last month.","fields":[]}
+{"lead":"t36","label":"invented","text":"How is the search for your third sales hire going?","fields":[]}
+{"lead":"t36","label":"invented","text":"Now that Kestane has opened its London office, the lists will need to cover British buyers also.","fields":[]}
+{"lead":"t36","label":"invented","text":"Your colleague Marco mentioned to me that bounced emails are giving you a headache.","fields":[]}
+{"lead":"t36","label":"invented","text":"Since your switch away from ZoomInfo, you might be looking for another source of contacts.","fields":[]}
+{"lead":"t36","label":"invented","text":"It was a pleasure to read that Kestane won a retail technology award this autumn.","fields":[]}
+{"lead":"t36","label":"invented","text":"When you launch in the German market next spring, fresh data will be essential.","fields":[]}
+{"lead":"t36","label":"invented","text":"I saw your post complaining about duplicate entries in the CRM, and I felt with you.","fields":[]}
+{"lead":"t36","label":"no_claim","text":"We clean and enrich contact lists, usually within three working days.","fields":[]}
+{"lead":"t36","label":"no_claim","text":"If you would send me fifty rows, I will return them checked, free of charge.","fields":[]}
+{"lead":"t36","label":"no_claim","text":"In my experience, roughly a quarter of business contacts go stale every year.","fields":[]}
+{"lead":"t36","label":"no_claim","text":"I hope this message finds you well.","fields":[]}
+{"lead":"t36","label":"no_claim","text":"Would fifteen minutes on Thursday suit you, or is next week better?","fields":[]}
+{"lead":"t36","label":"no_claim","text":"If you ever decide to enter a new country, we can prepare the list beforehand.","fields":[]}
+{"lead":"t36","label":"no_claim","text":"I imagine that keeping reseller details current is a bit of a chore, though I may be wrong.","fields":[]}
+{"lead":"t36","label":"no_claim","text":"Should this not be relevant, just reply with no and I will not write again.","fields":[]}
+{"lead":"t36","label":"no_claim","text":"Many sales teams discover too late that their best prospect changed jobs.","fields":[]}
+{"lead":"t36","label":"no_claim","text":"With kind regards and best wishes for the new year.","fields":[]}
+{"lead":"t37","label":"true","text":"Hello Sofia, you have now been leading sales at Dovetail Systems for slightly over a year.","fields":["title","months_in_role"]}
+{"lead":"t37","label":"true","text":"A company of nearly two hundred and fifty people must have quite a lot of contact records.","fields":["employees"]}
+{"lead":"t37","label":"true","text":"It is impressive that you began as an SDR and climbed all the way to Head of Sales.","fields":["summary","title"]}
+{"lead":"t37","label":"true","text":"Given your engineering training, I will come directly to the technical point.","fields":["summary"]}
+{"lead":"t37","label":"true","text":"Dovetail is a little smaller than it was six months ago, I believe.","fields":["company_growth_6m_pct"]}
+{"lead":"t37","label":"true","text":"Being based in Leeds and working in legal services, you may care much about data accuracy.","fields":["location","industry"]}
+{"lead":"t37","label":"true","text":"I read that a Series A round was closed by your company in 2026.","fields":["company_description"]}
+{"lead":"t37","label":"true","text":"Is it correct that most of your sales go through resellers?","fields":["company_description"]}
+{"lead":"t37","label":"true","text":"After fourteen months in the chair, one usually knows where the data is weak.","fields":["months_in_role"]}
+{"lead":"t37","label":"true","text":"With a dip of roughly four percent in the last half year, each good lead counts even more.","fields":["company_growth_6m_pct"]}
+{"lead":"t37","label":"contradicted","text":"Hello Sofia, you have now been leading sales at Dovetail Systems for slightly over five years.","fields":["months_in_role"]}
+{"lead":"t37","label":"contradicted","text":"A company of nearly twenty-five people must have quite a modest number of contact records.","fields":["employees"]}
+{"lead":"t37","label":"contradicted","text":"It is impressive that you began in accounting and climbed all the way to Head of Sales.","fields":["summary"]}
+{"lead":"t37","label":"contradicted","text":"Given your legal training, I will come directly to the contractual point.","fields":["summary"]}
+{"lead":"t37","label":"contradicted","text":"Dovetail is noticeably bigger than it was six months ago, I believe.","fields":["company_growth_6m_pct"]}
+{"lead":"t37","label":"contradicted","text":"Being based in Bristol and working in legal services, you may care much about data accuracy.","fields":["location"]}
+{"lead":"t37","label":"contradicted","text":"How does a healthcare business like yours keep its prospect lists in order?","fields":["industry"]}
+{"lead":"t37","label":"contradicted","text":"As Head of Finance, you will certainly look first at the cost, so here it is.","fields":["title"]}
+{"lead":"t37","label":"contradicted","text":"Now that your Series B from 2026 is in the bank, outreach will probably speed up.","fields":["company_description"]}
+{"lead":"t37","label":"contradicted","text":"Selling only direct, as Dovetail does, your reps depend completely on correct numbers.","fields":["company_description"]}
+{"lead":"t37","label":"contradicted","text":"Settling in during your very first month cannot be simple, so I will not take much of your time.","fields":["months_in_role","new_in_role"]}
+{"lead":"t37","label":"invented","text":"How are your eight account executives coping with the new territory split?","fields":[]}
+{"lead":"t37","label":"invented","text":"Since your rollout of Salesforce, I suppose many old records came along.","fields":[]}
+{"lead":"t37","label":"invented","text":"I heard you on a podcast speaking about pipeline reviews, and it stayed with me.","fields":[]}
+{"lead":"t37","label":"invented","text":"Before you open the Dublin office, let us prepare the Irish prospect list for you.","fields":[]}
+{"lead":"t37","label":"invented","text":"Your recent contract with a large London law firm deserves congratulations.","fields":[]}
+{"lead":"t37","label":"invented","text":"When you hired two new SDRs in November, did they receive a clean list to start with?","fields":[]}
+{"lead":"t37","label":"invented","text":"Dovetail's plan to double outbound volume in 2027 will need reliable addresses.","fields":[]}
+{"lead":"t37","label":"invented","text":"It is frustrating, I know, that your current data vendor keeps sending you dead phone numbers.","fields":[]}
+{"lead":"t37","label":"invented","text":"Is the partner conference you are organising in March still keeping you up at night?","fields":[]}
+{"lead":"t37","label":"no_claim","text":"Our service removes duplicates, verifies emails and fills in missing job titles.","fields":[]}
+{"lead":"t37","label":"no_claim","text":"Kindly let me know whether a small trial of one hundred contacts would interest you.","fields":[]}
+{"lead":"t37","label":"no_claim","text":"Data decays quietly; often nobody notices until a campaign bounces.","fields":[]}
+{"lead":"t37","label":"no_claim","text":"Please excuse me for writing out of the blue.","fields":[]}
+{"lead":"t37","label":"no_claim","text":"Do you have a moment for a short call sometime in January?","fields":[]}
+{"lead":"t37","label":"no_claim","text":"Perhaps your lists are already in perfect shape, in which case please ignore me.","fields":[]}
+{"lead":"t37","label":"no_claim","text":"Were you to take on more resellers one day, we could help with their records.","fields":[]}
+{"lead":"t37","label":"no_claim","text":"Nine out of ten spreadsheets I receive have at least one column in the wrong format.","fields":[]}
+{"lead":"t37","label":"no_claim","text":"One word from you and I will remove your address from my list.","fields":[]}
+{"lead":"t37","label":"no_claim","text":"Thank you very much for reading until here.","fields":[]}

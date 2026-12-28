@@ -1,0 +1,80 @@
+{"lead":"t46","label":"true","text":"Elvanta serves roughly three thousand customers spread over five countries.","fields":["company_description"]}
+{"lead":"t46","label":"true","text":"With close to 1,200 employees, even a founder can't know which records have gone stale.","fields":["employees","title"]}
+{"lead":"t46","label":"true","text":"Am I right that around 240 of your people work in sales?","fields":["sales_team"]}
+{"lead":"t46","label":"true","text":"The company is a touch smaller than it was a year ago, so wasted outreach presumably stings more.","fields":["company_growth_1y_pct"]}
+{"lead":"t46","label":"true","text":"Nearly two years in the role, you'll have seen a few contact lists age badly.","fields":["months_in_role"]}
+{"lead":"t46","label":"true","text":"Construction software buyers move from site to site and firm to firm.","fields":["industry"]}
+{"lead":"t46","label":"true","text":"Your guide to discovery calls suggests you care about asking the right person the right thing.","fields":["summary"]}
+{"lead":"t46","label":"true","text":"I understand mid-market accounts get your attention.","fields":["summary"]}
+{"lead":"t46","label":"true","text":"One in five of your colleagues sells, which is a lot of hands touching the CRM.","fields":["sales_team","employees"]}
+{"lead":"t46","label":"true","text":"A quick hello to Helsinki, where I hope the snow is behaving.","fields":["location"]}
+{"lead":"t46","label":"contradicted","text":"Elvanta serves roughly three hundred customers spread over five countries.","fields":["company_description"]}
+{"lead":"t46","label":"contradicted","text":"With close to 12,000 employees, even a founder can't know which records have gone stale.","fields":["employees"]}
+{"lead":"t46","label":"contradicted","text":"Am I right that around 40 of your people work in sales?","fields":["sales_team"]}
+{"lead":"t46","label":"contradicted","text":"The company is a touch bigger than it was a year ago, so wasted outreach presumably stings less.","fields":["company_growth_1y_pct"]}
+{"lead":"t46","label":"contradicted","text":"Nearly ten years in the role, you'll have seen a few contact lists age badly.","fields":["months_in_role"]}
+{"lead":"t46","label":"contradicted","text":"Construction equipment buyers move from site to site, so your diggers need fresh names.","fields":["industry"]}
+{"lead":"t46","label":"contradicted","text":"Your guide to cold-calling scripts suggests you care about asking the right person the right thing.","fields":["summary"]}
+{"lead":"t46","label":"contradicted","text":"I understand small shops and sole traders get your attention.","fields":["summary"]}
+{"lead":"t46","label":"contradicted","text":"Selling into a dozen countries means a dozen ways of writing a phone number.","fields":["company_description"]}
+{"lead":"t46","label":"contradicted","text":"As Elvanta's newly hired sales director, you may want an early look at the data.","fields":["title","new_in_role"]}
+{"lead":"t46","label":"contradicted","text":"Since Stockholm is home base for you, I can suggest a time that suits Swedish hours.","fields":["location"]}
+{"lead":"t46","label":"invented","text":"Before the Series C money arrives, it's worth getting the pipeline data straight.","fields":[]}
+{"lead":"t46","label":"invented","text":"How are architects responding to the new scheduling module?","fields":[]}
+{"lead":"t46","label":"invented","text":"Your keynote on digital building sites was excellent.","fields":[]}
+{"lead":"t46","label":"invented","text":"Now that you've opened in Tallinn, Estonian contractors will be on the list too.","fields":[]}
+{"lead":"t46","label":"invented","text":"The switch to Dynamics can't have been painless for that many reps.","fields":[]}
+{"lead":"t46","label":"invented","text":"When you sold your previous startup, did the contact data come with you?","fields":[]}
+{"lead":"t46","label":"invented","text":"I hear churn among your smaller accounts has been keeping you up.","fields":[]}
+{"lead":"t46","label":"invented","text":"Best of luck with the merger talks.","fields":[]}
+{"lead":"t46","label":"invented","text":"Since general contractors are your main buyers, project turnover probably breaks your records often.","fields":[]}
+{"lead":"t46","label":"no_claim","text":"A list of 3,000 names can be cleaned in under a week.","fields":[]}
+{"lead":"t46","label":"no_claim","text":"Founders usually have better things to do than read this, so two lines only.","fields":[]}
+{"lead":"t46","label":"no_claim","text":"Whenever anyone has to do more with less, good data helps.","fields":[]}
+{"lead":"t46","label":"no_claim","text":"We work across 5 data points per contact as standard.","fields":[]}
+{"lead":"t46","label":"no_claim","text":"Is there a person who handles list hygiene on your side?","fields":[]}
+{"lead":"t46","label":"no_claim","text":"Software firms often find their own data is the last thing to get updated.","fields":[]}
+{"lead":"t46","label":"no_claim","text":"Happy to start with just one country's worth of records.","fields":[]}
+{"lead":"t46","label":"no_claim","text":"I'm guessing spring planning is when this sort of thing comes up.","fields":[]}
+{"lead":"t46","label":"no_claim","text":"Nothing to sign, nothing to install.","fields":[]}
+{"lead":"t46","label":"no_claim","text":"Kind regards, and thanks for reading this far.","fields":[]}
+{"lead":"t47","label":"true","text":"You've been managing sales operations at Tamarin for about a third of a year.","fields":["months_in_role","title"]}
+{"lead":"t47","label":"true","text":"Tamarin is a tenth bigger than a year ago, despite shrinking by five percent in the last six months.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"t47","label":"true","text":"Over the past six months the company slipped by around a twentieth, I believe.","fields":["company_growth_6m_pct"]}
+{"lead":"t47","label":"true","text":"A dozen people selling, out of a little over three hundred.","fields":["sales_team","employees"]}
+{"lead":"t47","label":"true","text":"Cybersecurity buyers are famously hard to reach, so the right email matters.","fields":["industry"]}
+{"lead":"t47","label":"true","text":"Dublin has no shortage of people pitching you, I'm sure, but mine is brief.","fields":["location"]}
+{"lead":"t47","label":"true","text":"Am I right that you put together a guide on running discovery calls?","fields":["summary"]}
+{"lead":"t47","label":"true","text":"Given your mid-market focus, account data probably changes under your feet.","fields":["summary"]}
+{"lead":"t47","label":"true","text":"Year on year the business is up ten percent.","fields":["company_growth_1y_pct"]}
+{"lead":"t47","label":"true","text":"Umar, with some 315 staff at Tamarin, I hope I've reached the right person.","fields":["employees","first_name"]}
+{"lead":"t47","label":"contradicted","text":"You've been managing sales operations at Tamarin for about a year and a third.","fields":["months_in_role"]}
+{"lead":"t47","label":"contradicted","text":"Over the past six months the company climbed by around a twentieth, I believe.","fields":["company_growth_6m_pct"]}
+{"lead":"t47","label":"contradicted","text":"A hundred and twenty people selling, out of a little over three hundred.","fields":["sales_team"]}
+{"lead":"t47","label":"contradicted","text":"Am I right that you put together a guide on negotiating renewals?","fields":["summary"]}
+{"lead":"t47","label":"contradicted","text":"Given your enterprise focus, account data probably changes under your feet.","fields":["summary"]}
+{"lead":"t47","label":"contradicted","text":"Year on year the business is down ten percent.","fields":["company_growth_1y_pct"]}
+{"lead":"t47","label":"contradicted","text":"Insurers like Tamarin live and die by accurate contacts.","fields":["industry"]}
+{"lead":"t47","label":"contradicted","text":"Is the Cork weather any kinder to you over there?","fields":["location"]}
+{"lead":"t47","label":"contradicted","text":"As the engineer running security operations, you'll appreciate clean inputs.","fields":["title"]}
+{"lead":"t47","label":"contradicted","text":"At a company of just thirty people, everyone probably knows who owns the CRM.","fields":["employees"]}
+{"lead":"t47","label":"contradicted","text":"Riding six straight months of expansion, Tamarin must be adding records fast.","fields":["company_growth_6m_pct"]}
+{"lead":"t47","label":"invented","text":"Before the ISO audit comes round, you may want stale contacts purged.","fields":[]}
+{"lead":"t47","label":"invented","text":"How are the reps getting on with Outreach?","fields":[]}
+{"lead":"t47","label":"invented","text":"Banks make up the bulk of your customers, so reorganisations must wreck your lists.","fields":[]}
+{"lead":"t47","label":"invented","text":"Since the layoffs, I imagine fewer hands are left to maintain the CRM.","fields":[]}
+{"lead":"t47","label":"invented","text":"Your webinar on phishing defence drew quite a crowd.","fields":[]}
+{"lead":"t47","label":"invented","text":"Now that you're preparing the London launch, British prospects will need verifying.","fields":[]}
+{"lead":"t47","label":"invented","text":"You moved over from customer success, so you've seen both ends of a contact record.","fields":[]}
+{"lead":"t47","label":"invented","text":"When your contract with the current enrichment vendor lapses, give us a look.","fields":[]}
+{"lead":"t47","label":"invented","text":"The partner programme you're building will need its own clean list.","fields":[]}
+{"lead":"t47","label":"no_claim","text":"Security people rightly ask where data comes from, and we'll tell you.","fields":[]}
+{"lead":"t47","label":"no_claim","text":"Four months is roughly how often we suggest refreshing a list.","fields":[]}
+{"lead":"t47","label":"no_claim","text":"If budgets are tight anywhere, a pay-per-record test is an easy place to start.","fields":[]}
+{"lead":"t47","label":"no_claim","text":"Could I borrow ten minutes some time after New Year?","fields":[]}
+{"lead":"t47","label":"no_claim","text":"Up to 5% of addresses can go bad in a single month.","fields":[]}
+{"lead":"t47","label":"no_claim","text":"Your call entirely; no chasing from me.","fields":[]}
+{"lead":"t47","label":"no_claim","text":"Might be nothing, might save your team a few evenings.","fields":[]}
+{"lead":"t47","label":"no_claim","text":"We never send anything to your prospects ourselves.","fields":[]}
+{"lead":"t47","label":"no_claim","text":"Do duplicates bother you, or is it missing fields?","fields":[]}
+{"lead":"t47","label":"no_claim","text":"Thanks, and stay warm out there.","fields":[]}

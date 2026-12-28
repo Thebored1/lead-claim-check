@@ -1,0 +1,80 @@
+{"lead":"t6","label":"true","text":"Blimey, just over three hundred people at Yewdale now, so I'll crack on before your inbox swallows me.","fields":["employees"]}
+{"lead":"t6","label":"true","text":"Am I right that you've got twenty-one folk on the sales side?","fields":["sales_team"]}
+{"lead":"t6","label":"true","text":"You've had your feet under the Head of Business Development desk for eight months, which is plenty of time to spot the dodgy records.","fields":["title","months_in_role"]}
+{"lead":"t6","label":"true","text":"Growing by three quarters in a single year is no small beer, Leon.","fields":["company_growth_1y_pct"]}
+{"lead":"t6","label":"true","text":"As someone who built the partner programme from the ground up, you'll know how quickly contact details go stale.","fields":["summary"]}
+{"lead":"t6","label":"true","text":"I gather you used to stand in front of a classroom, so you'll forgive me if I show my working.","fields":["summary"]}
+{"lead":"t6","label":"true","text":"Roughly two hundred customers spread over five countries makes for a fair bit of list admin, I'd have thought.","fields":["company_description"]}
+{"lead":"t6","label":"true","text":"Hello from one ed-tech admirer to someone actually doing it out in Singapore!","fields":["industry","location"]}
+{"lead":"t6","label":"true","text":"With headcount nudging past 300 and the business up 75% on the year, things must be lively.","fields":["employees","company_growth_1y_pct"]}
+{"lead":"t6","label":"true","text":"Well over half a year into heading up business development, are the spreadsheets behaving themselves?","fields":["months_in_role","title"]}
+{"lead":"t6","label":"contradicted","text":"Blimey, just over five hundred people at Yewdale now, so I'll crack on before your inbox swallows me.","fields":["employees"]}
+{"lead":"t6","label":"contradicted","text":"Am I right that you've got forty-five folk on the sales side?","fields":["sales_team"]}
+{"lead":"t6","label":"contradicted","text":"You've had your feet under the Head of Business Development desk for three years, which is plenty of time to spot the dodgy records.","fields":["months_in_role"]}
+{"lead":"t6","label":"contradicted","text":"As someone who inherited a ready-made partner programme, you'll know how quickly contact details go stale.","fields":["summary"]}
+{"lead":"t6","label":"contradicted","text":"I gather you used to work as a solicitor, so you'll forgive me if I show my working.","fields":["summary"]}
+{"lead":"t6","label":"contradicted","text":"Roughly two hundred customers spread over fifteen countries makes for a fair bit of list admin, I'd have thought.","fields":["company_description"]}
+{"lead":"t6","label":"contradicted","text":"Seeing as Yewdale has shrunk over the past twelve months, every good lead must count double.","fields":["company_growth_1y_pct"]}
+{"lead":"t6","label":"contradicted","text":"Hope the weather in Sydney is treating you kindly this week!","fields":["location"]}
+{"lead":"t6","label":"contradicted","text":"Fintech moves at a hell of a lick, doesn't it, and Yewdale's right in the thick of it.","fields":["industry"]}
+{"lead":"t6","label":"contradicted","text":"Being brand new in the job, you're probably still hunting for the kettle.","fields":["new_in_role","months_in_role"]}
+{"lead":"t6","label":"contradicted","text":"Since you run the finance function, I'll keep the numbers tidy.","fields":["title"]}
+{"lead":"t6","label":"invented","text":"Before you renew that Salesforce licence, give us a quick shout.","fields":[]}
+{"lead":"t6","label":"invented","text":"Loved your talk at the Bett show about channel sales, absolutely spot on.","fields":[]}
+{"lead":"t6","label":"invented","text":"How's the hunt for two new partner managers coming along?","fields":[]}
+{"lead":"t6","label":"invented","text":"Now that the Jakarta office is up and running, your list has probably doubled in faff.","fields":[]}
+{"lead":"t6","label":"invented","text":"Your colleague Priya mentioned that bounce rates have been doing your head in.","fields":[]}
+{"lead":"t6","label":"invented","text":"Congrats on the Series B, by the way, cracking news.","fields":[]}
+{"lead":"t6","label":"invented","text":"When you launched the new tutoring app, did the sign-up list get messy?","fields":[]}
+{"lead":"t6","label":"invented","text":"Saw your post grumbling about duplicate contacts and had a proper chuckle.","fields":[]}
+{"lead":"t6","label":"invented","text":"I know Yewdale is planning a push into Japan next spring, so timing matters.","fields":[]}
+{"lead":"t6","label":"no_claim","text":"Send me fifty rows and I'll have them scrubbed by Friday, no strings.","fields":[]}
+{"lead":"t6","label":"no_claim","text":"Contact data goes off faster than milk, sadly.","fields":[]}
+{"lead":"t6","label":"no_claim","text":"Fancy a quick natter on Tuesday or Wednesday?","fields":[]}
+{"lead":"t6","label":"no_claim","text":"If this isn't your bag, just say and I'll leave you in peace.","fields":[]}
+{"lead":"t6","label":"no_claim","text":"I imagine nobody gets out of bed excited to de-duplicate a spreadsheet.","fields":[]}
+{"lead":"t6","label":"no_claim","text":"We fill in missing job titles, phone numbers and company sizes for sales teams.","fields":[]}
+{"lead":"t6","label":"no_claim","text":"Should you ever take on a new market, clean lists would save you some grief.","fields":[]}
+{"lead":"t6","label":"no_claim","text":"Who's the best person to chat to about your contact data?","fields":[]}
+{"lead":"t6","label":"no_claim","text":"Plenty of sales teams lose hours every week chasing people who've moved on.","fields":[]}
+{"lead":"t6","label":"no_claim","text":"Cheers for reading this far, and have a lovely rest of your week.","fields":[]}
+{"lead":"t7","label":"true","text":"Quentin, you're the one minding sales operations at Verity Oak, so this has your name all over it.","fields":["title"]}
+{"lead":"t7","label":"true","text":"A company of two hundred and thirty souls can rack up an awful lot of stale contacts.","fields":["employees"]}
+{"lead":"t7","label":"true","text":"Twenty-three salespeople all typing into the same system, eh?","fields":["sales_team"]}
+{"lead":"t7","label":"true","text":"Selling dental kit from Brussels sounds like a job with real bite to it.","fields":["industry","location"]}
+{"lead":"t7","label":"true","text":"I noticed Verity Oak is a touch smaller than it was six months ago, so I'll tread gently.","fields":["company_growth_6m_pct"]}
+{"lead":"t7","label":"true","text":"With just under a tenth knocked off over the last half year, every decent lead surely matters.","fields":["company_growth_6m_pct"]}
+{"lead":"t7","label":"true","text":"Roughly one in ten of your staff is in sales, if my sums are right.","fields":["sales_team","employees"]}
+{"lead":"t7","label":"true","text":"Does the dental equipment trade keep your CRM clean, or is that wishful thinking?","fields":["industry"]}
+{"lead":"t7","label":"true","text":"Since you're based in the Belgian capital, I'll happily work round your lunch hour.","fields":["location"]}
+{"lead":"t7","label":"true","text":"Headcount of well over two hundred, sales crew in the low twenties: that's a tidy operation to keep shipshape.","fields":["employees","sales_team"]}
+{"lead":"t7","label":"contradicted","text":"Quentin, you're the one minding marketing at Verity Oak, so this has your name all over it.","fields":["title"]}
+{"lead":"t7","label":"contradicted","text":"A company of nine hundred and fifty souls can rack up an awful lot of stale contacts.","fields":["employees"]}
+{"lead":"t7","label":"contradicted","text":"Sixty salespeople all typing into the same system, eh?","fields":["sales_team"]}
+{"lead":"t7","label":"contradicted","text":"Selling dental kit from Amsterdam sounds like a job with real bite to it.","fields":["location"]}
+{"lead":"t7","label":"contradicted","text":"I noticed Verity Oak is a good bit bigger than it was six months ago, so hats off.","fields":["company_growth_6m_pct"]}
+{"lead":"t7","label":"contradicted","text":"With nearly a third knocked off over the last half year, every decent lead surely matters.","fields":["company_growth_6m_pct"]}
+{"lead":"t7","label":"contradicted","text":"Flogging office furniture is no picnic, so let's at least make your list less of a chore.","fields":["industry"]}
+{"lead":"t7","label":"contradicted","text":"As Verity Oak's Chief Financial Officer, you'll want to see the costs first.","fields":["title"]}
+{"lead":"t7","label":"contradicted","text":"Keeping a team of five reps fed with good numbers can't be easy.","fields":["sales_team"]}
+{"lead":"t7","label":"contradicted","text":"Fewer than a hundred staff means you're likely wearing several hats.","fields":["employees"]}
+{"lead":"t7","label":"contradicted","text":"Greetings to you over in Lisbon, where I hope the sun's behaving!","fields":["location"]}
+{"lead":"t7","label":"invented","text":"After five years running sales ops there, you must have seen every spreadsheet horror going.","fields":[]}
+{"lead":"t7","label":"invented","text":"How are you finding HubSpot since the big switchover?","fields":[]}
+{"lead":"t7","label":"invented","text":"Your new range of intraoral scanners looks rather smart.","fields":[]}
+{"lead":"t7","label":"invented","text":"I spotted the advert for a data analyst on your careers page.","fields":[]}
+{"lead":"t7","label":"invented","text":"Before you head off to the Cologne dental show, shall we tidy up your prospect list?","fields":[]}
+{"lead":"t7","label":"invented","text":"Word is that your current data supplier has been letting you down.","fields":[]}
+{"lead":"t7","label":"invented","text":"Those clinics you supply across the Netherlands won't chase themselves!","fields":[]}
+{"lead":"t7","label":"invented","text":"Brilliant to hear Verity Oak picked up that innovation award last month.","fields":[]}
+{"lead":"t7","label":"invented","text":"Now the merger's gone through, I bet there are two of everyone in the database.","fields":[]}
+{"lead":"t7","label":"no_claim","text":"Right, I'll be brief, as nobody fancies an essay from a stranger.","fields":[]}
+{"lead":"t7","label":"no_claim","text":"Our lot check every email address before it lands back with you.","fields":[]}
+{"lead":"t7","label":"no_claim","text":"Around a third of business contacts can change within a year, or so the industry chatter goes.","fields":[]}
+{"lead":"t7","label":"no_claim","text":"Could you spare twelve minutes some time after the New Year?","fields":[]}
+{"lead":"t7","label":"no_claim","text":"Perhaps your records are immaculate, in which case I doff my cap.","fields":[]}
+{"lead":"t7","label":"no_claim","text":"Reply with \"no ta\" and you won't hear from me again.","fields":[]}
+{"lead":"t7","label":"no_claim","text":"Bad data is the gremlin nobody wants to own.","fields":[]}
+{"lead":"t7","label":"no_claim","text":"Were you to hire ten more reps tomorrow, what would they be dialling from?","fields":[]}
+{"lead":"t7","label":"no_claim","text":"The first hundred records are on the house.","fields":[]}
+{"lead":"t7","label":"no_claim","text":"All the best, and mind how you go.","fields":[]}

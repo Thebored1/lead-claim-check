@@ -1,0 +1,80 @@
+{"lead":"t10","label":"true","text":"Otto, as team lead for the account executives, you probably get all the grumbles about bad numbers.","fields":["title"]}
+{"lead":"t10","label":"true","text":"Nearly two years leading the team, so you'll know which records are rubbish.","fields":["months_in_role"]}
+{"lead":"t10","label":"true","text":"With only a couple of people in sales, nobody's got a spare afternoon for data entry.","fields":["sales_team"]}
+{"lead":"t10","label":"true","text":"Greetings to Athens, where I trust the winter is kinder than ours!","fields":["location"]}
+{"lead":"t10","label":"true","text":"Ambrel snapped up Larkhill in 2025, and merging two contact books is rarely a picnic.","fields":["company_description"]}
+{"lead":"t10","label":"true","text":"Selling veterinary supplies must mean an awful lot of ringing round surgeries, or so I'd guess.","fields":["industry"]}
+{"lead":"t10","label":"true","text":"I can see the company is ever so slightly smaller than a year back, so I'll mind your budget.","fields":["company_growth_1y_pct"]}
+{"lead":"t10","label":"true","text":"A dip of roughly four per cent over twelve months isn't the end of the world.","fields":["company_growth_1y_pct"]}
+{"lead":"t10","label":"true","text":"Just shy of twenty-four months in post, eh? Time flies.","fields":["months_in_role"]}
+{"lead":"t10","label":"true","text":"Since the Larkhill purchase brought another business into the vet supplies fold, how tidy is the list?","fields":["company_description","industry"]}
+{"lead":"t10","label":"contradicted","text":"Otto, as team lead for customer support, you probably get all the grumbles about bad numbers.","fields":["title"]}
+{"lead":"t10","label":"contradicted","text":"Nearly seven years leading the team, so you'll know which records are rubbish.","fields":["months_in_role"]}
+{"lead":"t10","label":"contradicted","text":"With a couple of dozen people in sales, nobody's got a spare afternoon for data entry.","fields":["sales_team"]}
+{"lead":"t10","label":"contradicted","text":"Greetings to Thessaloniki, where I trust the winter is kinder than ours!","fields":["location"]}
+{"lead":"t10","label":"contradicted","text":"Larkhill snapped up Ambrel in 2025, and merging two contact books is rarely a picnic.","fields":["company_description"]}
+{"lead":"t10","label":"contradicted","text":"Selling catering supplies must mean an awful lot of ringing round kitchens, or so I'd guess.","fields":["industry"]}
+{"lead":"t10","label":"contradicted","text":"A leap of roughly forty per cent over twelve months is something to shout about.","fields":["company_growth_1y_pct"]}
+{"lead":"t10","label":"contradicted","text":"You're barely a fortnight into the role, so I'll go easy on you.","fields":["months_in_role","new_in_role"]}
+{"lead":"t10","label":"contradicted","text":"Back in 2019, when Ambrel bought Larkhill, I bet the databases were a right old muddle.","fields":["company_description"]}
+{"lead":"t10","label":"contradicted","text":"Being the big cheese in procurement, you'll want a sharp quote.","fields":["title"]}
+{"lead":"t10","label":"contradicted","text":"Ambrel growing year on year like that must keep you on the hop.","fields":["company_growth_1y_pct"]}
+{"lead":"t10","label":"invented","text":"All sixty of your colleagues would benefit from cleaner records, I reckon.","fields":[]}
+{"lead":"t10","label":"invented","text":"How is folding Larkhill's old Zoho account into yours going?","fields":[]}
+{"lead":"t10","label":"invented","text":"Your time as a veterinary nurse must go down a treat with customers.","fields":[]}
+{"lead":"t10","label":"invented","text":"I spotted you on a panel about animal health distribution back in October.","fields":[]}
+{"lead":"t10","label":"invented","text":"When you open the Patras depot, you'll want local clinics on file.","fields":[]}
+{"lead":"t10","label":"invented","text":"Heard that a few big practices slipped off the radar after the takeover.","fields":[]}
+{"lead":"t10","label":"invented","text":"Now that you've brought in a new pet nutrition range, who are you targeting?","fields":[]}
+{"lead":"t10","label":"invented","text":"Since your boss asked for a cleaner pipeline by spring, shall we crack on?","fields":[]}
+{"lead":"t10","label":"invented","text":"That glowing write-up of Ambrel in the trade press was well deserved.","fields":[]}
+{"lead":"t10","label":"no_claim","text":"Quick one from me, then I'll let you get back to your brew.","fields":[]}
+{"lead":"t10","label":"no_claim","text":"We spruce up names, roles and phone numbers, usually within three working days.","fields":[]}
+{"lead":"t10","label":"no_claim","text":"Takeovers often leave databases in a bit of a state.","fields":[]}
+{"lead":"t10","label":"no_claim","text":"I'd wager you've got better things to do than hunt for email addresses.","fields":[]}
+{"lead":"t10","label":"no_claim","text":"Is list hygiene something that's on your plate at all?","fields":[]}
+{"lead":"t10","label":"no_claim","text":"Should your headcount double next year, our prices per record stay put.","fields":[]}
+{"lead":"t10","label":"no_claim","text":"One in four records having an error wouldn't shock anyone in my line of work.","fields":[]}
+{"lead":"t10","label":"no_claim","text":"Pop a time in my diary if you're curious.","fields":[]}
+{"lead":"t10","label":"no_claim","text":"Not keen? Tell me to buzz off and I will.","fields":[]}
+{"lead":"t10","label":"no_claim","text":"Warmest regards, and may your inbox be mercifully quiet.","fields":[]}
+{"lead":"t11","label":"true","text":"Ravi, a Director of Growth is exactly who I'd want to bend the ear of.","fields":["title"]}
+{"lead":"t11","label":"true","text":"Fifty-six people in sales is a fair old army to keep supplied with good contacts.","fields":["sales_team"]}
+{"lead":"t11","label":"true","text":"You've been steering growth for over six years, so you've seen lists come and go.","fields":["months_in_role","title"]}
+{"lead":"t11","label":"true","text":"Fitting solar panels from a Milan base sounds like a cheery line of business.","fields":["industry","location"]}
+{"lead":"t11","label":"true","text":"I understand Altiro is about a seventh smaller than it was half a year ago, which smarts.","fields":["company_growth_6m_pct"]}
+{"lead":"t11","label":"true","text":"Having put in three years at Thornfield beforehand, you'll have views on how others do it.","fields":["summary"]}
+{"lead":"t11","label":"true","text":"After the past six months saw things slide by roughly fourteen per cent, wasted calls hurt even more.","fields":["company_growth_6m_pct"]}
+{"lead":"t11","label":"true","text":"More than fifty salespeople under one roof or several, the duplicates do pile up.","fields":["sales_team"]}
+{"lead":"t11","label":"true","text":"Seventy-five months in the same chair is proper staying power.","fields":["months_in_role"]}
+{"lead":"t11","label":"true","text":"Did your stint at Thornfield, before the solar world of Altiro, teach you to distrust bought lists?","fields":["summary","industry"]}
+{"lead":"t11","label":"contradicted","text":"Ravi, a Director of Finance is exactly who I'd want to bend the ear of.","fields":["title"]}
+{"lead":"t11","label":"contradicted","text":"Fifteen people in sales is a fair old handful to keep supplied with good contacts.","fields":["sales_team"]}
+{"lead":"t11","label":"contradicted","text":"You've been steering growth for under a year, so you're probably still finding skeletons in the CRM.","fields":["months_in_role"]}
+{"lead":"t11","label":"contradicted","text":"Fitting solar panels from a Rome base sounds like a cheery line of business.","fields":["location"]}
+{"lead":"t11","label":"contradicted","text":"I understand Altiro is about a seventh bigger than it was half a year ago, which is smashing.","fields":["company_growth_6m_pct"]}
+{"lead":"t11","label":"contradicted","text":"Having put in ten years at Thornfield beforehand, you'll have views on how others do it.","fields":["summary"]}
+{"lead":"t11","label":"contradicted","text":"Wind turbines are having a moment, and I imagine Altiro's installers are flat out.","fields":["industry"]}
+{"lead":"t11","label":"contradicted","text":"Seeing as you came to Altiro straight from university, this may be your first data clear-out.","fields":["summary"]}
+{"lead":"t11","label":"contradicted","text":"Turnover aside, a company that's halved since summer needs every lead it can get.","fields":["company_growth_6m_pct"]}
+{"lead":"t11","label":"contradicted","text":"How are things up in sunny Munich, Ravi?","fields":["location"]}
+{"lead":"t11","label":"contradicted","text":"As a newcomer to the post, you've a golden chance to start with a clean slate.","fields":["new_in_role","months_in_role"]}
+{"lead":"t11","label":"invented","text":"With about four hundred on the payroll, Altiro is no tiddler.","fields":[]}
+{"lead":"t11","label":"invented","text":"Is Apollo still your go-to for prospecting?","fields":[]}
+{"lead":"t11","label":"invented","text":"Your piece on rooftop subsidies in the local paper gave me plenty to chew on.","fields":[]}
+{"lead":"t11","label":"invented","text":"Now you've taken on commercial warehouses as clients, the decision makers must be harder to pin down.","fields":[]}
+{"lead":"t11","label":"invented","text":"Before you sign off next quarter's budget, pencil us in.","fields":[]}
+{"lead":"t11","label":"invented","text":"How's the new Turin branch settling in?","fields":[]}
+{"lead":"t11","label":"invented","text":"I heard the reps have been moaning about disconnected numbers.","fields":[]}
+{"lead":"t11","label":"invented","text":"Cracking to see you recruiting for a RevOps lead.","fields":[]}
+{"lead":"t11","label":"invented","text":"Since your partnership with that battery maker, the phones must be red hot.","fields":[]}
+{"lead":"t11","label":"no_claim","text":"Fair warning: this is a cold email, but a friendly one.","fields":[]}
+{"lead":"t11","label":"no_claim","text":"For two hundred quid you could road-test us on a single region.","fields":[]}
+{"lead":"t11","label":"no_claim","text":"Big sales teams and messy data tend to go hand in hand.","fields":[]}
+{"lead":"t11","label":"no_claim","text":"My guess is the CRM isn't anyone's pride and joy.","fields":[]}
+{"lead":"t11","label":"no_claim","text":"Worth a cuppa and a chinwag over video?","fields":[]}
+{"lead":"t11","label":"no_claim","text":"Let's say a rep loses five hours a week to bad details; that soon mounts up.","fields":[]}
+{"lead":"t11","label":"no_claim","text":"If you were ever to branch into heat pumps, we'd have names ready.","fields":[]}
+{"lead":"t11","label":"no_claim","text":"Happy to be told I've got the wrong end of the stick.","fields":[]}
+{"lead":"t11","label":"no_claim","text":"Just hit reply with a thumbs up and I'll do the rest.","fields":[]}
+{"lead":"t11","label":"no_claim","text":"Ta very much, and speak soon I hope.","fields":[]}

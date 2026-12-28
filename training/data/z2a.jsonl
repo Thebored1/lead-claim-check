@@ -1,0 +1,80 @@
+{"lead":"k12","label":"true","text":"Otto, with roughly three and a half thousand people at Maplecourt, contact records must pile up, so I'll keep this short.","fields":["employees"]}
+{"lead":"k12","label":"true","text":"About one in five of your colleagues at Maplecourt works in sales, if I have it right.","fields":["employees","sales_team"]}
+{"lead":"k12","label":"true","text":"Am I right that you're a bit over half a year into the VP Business Development job?","fields":["months_in_role","title"]}
+{"lead":"k12","label":"true","text":"A sales team of just over seven hundred is a lot of people dialling from the same lists.","fields":["sales_team"]}
+{"lead":"k12","label":"true","text":"Maplecourt is a little smaller than it was a year ago, down just under a tenth.","fields":["company_growth_1y_pct"]}
+{"lead":"k12","label":"true","text":"Since you're in solar installation and based in Lisbon, I thought this might be worth two minutes.","fields":["industry","location"]}
+{"lead":"k12","label":"true","text":"Eight months as a business development VP is long enough to have seen the bad data up close.","fields":["months_in_role","title"]}
+{"lead":"k12","label":"true","text":"With headcount slipping by around nine percent over the year, every solar lead probably matters more.","fields":["company_growth_1y_pct","industry"]}
+{"lead":"k12","label":"true","text":"Your sellers number somewhere north of seven hundred, which is why I'm writing to you directly.","fields":["sales_team"]}
+{"lead":"k12","label":"true","text":"For a solar installer of some 3,500 staff, even small data errors add up quickly.","fields":["industry","employees"]}
+{"lead":"k12","label":"contradicted","text":"Otto, with roughly two and a half thousand people at Maplecourt, contact records must pile up, so I'll keep this short.","fields":["employees"]}
+{"lead":"k12","label":"contradicted","text":"About one in three of your colleagues at Maplecourt works in sales, if I have it right.","fields":["employees","sales_team"]}
+{"lead":"k12","label":"contradicted","text":"Am I right that you're a bit over a year and a half into the VP Business Development job?","fields":["months_in_role","title"]}
+{"lead":"k12","label":"contradicted","text":"A sales team of just over three hundred is a lot of people dialling from the same lists.","fields":["sales_team"]}
+{"lead":"k12","label":"contradicted","text":"Maplecourt is a little bigger than it was a year ago, up just under a tenth.","fields":["company_growth_1y_pct"]}
+{"lead":"k12","label":"contradicted","text":"Since you're in solar installation and based in Madrid, I thought this might be worth two minutes.","fields":["industry","location"]}
+{"lead":"k12","label":"contradicted","text":"Before the ink has even dried on your first fortnight as VP, I wanted to say hello.","fields":["months_in_role"]}
+{"lead":"k12","label":"contradicted","text":"As someone running marketing at Maplecourt, you'll know how fast a list goes stale.","fields":["title"]}
+{"lead":"k12","label":"contradicted","text":"Few wind turbine firms have a sales force as large as yours, so list hygiene must be a chore.","fields":["industry","sales_team"]}
+{"lead":"k12","label":"contradicted","text":"How does a tight-knit outfit of a few dozen people keep its pipeline clean?","fields":["employees"]}
+{"lead":"k12","label":"contradicted","text":"Riding a year of double-digit growth, Maplecourt must be adding contacts by the thousand.","fields":["company_growth_1y_pct"]}
+{"lead":"k12","label":"invented","text":"Before you finish moving everyone onto Salesforce, it's worth scrubbing the records.","fields":[]}
+{"lead":"k12","label":"invented","text":"Now that the Porto office is open, your reps will need fresh local contacts.","fields":[]}
+{"lead":"k12","label":"invented","text":"How is the hunt for those two dozen new account executives going?","fields":[]}
+{"lead":"k12","label":"invented","text":"Your talk on rooftop financing last month stuck with me.","fields":[]}
+{"lead":"k12","label":"invented","text":"Since your main data vendor raised its prices, you might be weighing alternatives.","fields":[]}
+{"lead":"k12","label":"invented","text":"A colleague of yours mentioned that half the phone numbers in your CRM bounce.","fields":[]}
+{"lead":"k12","label":"invented","text":"Congratulations on winning the municipal schools contract, which must have kept the whole team busy.","fields":[]}
+{"lead":"k12","label":"invented","text":"When you were running partnerships at your last company, did duplicate accounts bother you as much?","fields":[]}
+{"lead":"k12","label":"invented","text":"I saw Maplecourt plans to start selling home batteries in the spring.","fields":[]}
+{"lead":"k12","label":"no_claim","text":"Send me fifty rows and I'll return them cleaned within two days, free.","fields":[]}
+{"lead":"k12","label":"no_claim","text":"Roughly a third of business contact data can go stale in a year, by some estimates.","fields":[]}
+{"lead":"k12","label":"no_claim","text":"I imagine keeping a big list tidy is nobody's favourite afternoon.","fields":[]}
+{"lead":"k12","label":"no_claim","text":"If you ever open a new office, we can build the local list from scratch.","fields":[]}
+{"lead":"k12","label":"no_claim","text":"Would a quarter of an hour on Thursday or Friday suit you?","fields":[]}
+{"lead":"k12","label":"no_claim","text":"We've helped teams of seven and teams of seven hundred, and the mess looks much the same.","fields":[]}
+{"lead":"k12","label":"no_claim","text":"Not relevant? Reply with a single word and I won't write again.","fields":[]}
+{"lead":"k12","label":"no_claim","text":"Hope your week is off to a gentle start.","fields":[]}
+{"lead":"k12","label":"no_claim","text":"Nine times out of ten, the culprit is the same contact entered twice.","fields":[]}
+{"lead":"k12","label":"no_claim","text":"Who on your side would be the right person to ask about data quality?","fields":[]}
+{"lead":"k13","label":"true","text":"Kirsten, two months into the sales enablement job, you're probably still finding where all the lists live.","fields":["months_in_role","title"]}
+{"lead":"k13","label":"true","text":"Roughly one in twenty-five people at Norwood sits in sales, so enablement has a focused crowd to serve.","fields":["sales_team","employees","title"]}
+{"lead":"k13","label":"true","text":"Norwood, family-owned for nearly four decades, strikes me as a place that values doing things properly.","fields":["company_description"]}
+{"lead":"k13","label":"true","text":"I gather you lead a team spread across three markets, which can make consistent data tricky.","fields":["summary"]}
+{"lead":"k13","label":"true","text":"As someone with a podcast on outbound selling, you've likely heard every data pitch going, so here's a short one.","fields":["summary"]}
+{"lead":"k13","label":"true","text":"Just over eight hundred people and a sales team of about three dozen, have I got that right?","fields":["employees","sales_team"]}
+{"lead":"k13","label":"true","text":"Growth of around six percent in a year is steady going for a fleet leasing firm.","fields":["company_growth_1y_pct","industry"]}
+{"lead":"k13","label":"true","text":"With Norwood taking on salespeople, new starters will want clean records from day one.","fields":["company_description"]}
+{"lead":"k13","label":"true","text":"You're still new in the role, so this may be a good moment to look at the Stockholm lists.","fields":["new_in_role","location"]}
+{"lead":"k13","label":"true","text":"A company slightly bigger than it was a year ago usually has a few more duplicates too.","fields":["company_growth_1y_pct"]}
+{"lead":"k13","label":"contradicted","text":"Kirsten, two years into the sales enablement job, you're probably still finding where all the lists live.","fields":["months_in_role","title"]}
+{"lead":"k13","label":"contradicted","text":"Roughly one in five people at Norwood sits in sales, so enablement has a big crowd to serve.","fields":["sales_team","employees","title"]}
+{"lead":"k13","label":"contradicted","text":"Norwood, family-owned for barely a decade, strikes me as a place that values doing things properly.","fields":["company_description"]}
+{"lead":"k13","label":"contradicted","text":"I gather you lead a team spread across a dozen markets, which can make consistent data tricky.","fields":["summary"]}
+{"lead":"k13","label":"contradicted","text":"As someone with a podcast on employer branding, you've likely heard every data pitch going, so here's a short one.","fields":["summary"]}
+{"lead":"k13","label":"contradicted","text":"Just over eight thousand people and a sales team of about three dozen, have I got that right?","fields":["employees","sales_team"]}
+{"lead":"k13","label":"contradicted","text":"Now that Norwood has frozen sales hiring, squeezing more from existing contacts matters.","fields":["company_description"]}
+{"lead":"k13","label":"contradicted","text":"After so many years in your post, the Oslo lists must hold no surprises for you.","fields":["months_in_role","location"]}
+{"lead":"k13","label":"contradicted","text":"With your headcount shrinking since last year, I expect every fleet contract is being fought for.","fields":["company_growth_1y_pct"]}
+{"lead":"k13","label":"contradicted","text":"How do you keep three hundred sellers working from the same version of the truth?","fields":["sales_team"]}
+{"lead":"k13","label":"contradicted","text":"Selling payroll software from Stockholm, you probably chase a lot of finance contacts.","fields":["industry","location"]}
+{"lead":"k13","label":"invented","text":"How is the switch to HubSpot treating your reps so far?","fields":[]}
+{"lead":"k13","label":"invented","text":"Your latest episode with the guest from Volvo gave me a few ideas.","fields":[]}
+{"lead":"k13","label":"invented","text":"Before you roll out the new onboarding playbook in January, consider checking the data behind it.","fields":[]}
+{"lead":"k13","label":"invented","text":"Since you came over from a career in recruiting, you'll know a tired database when you see one.","fields":[]}
+{"lead":"k13","label":"invented","text":"Congratulations on the electric van deal with the postal service.","fields":[]}
+{"lead":"k13","label":"invented","text":"I noticed your post complaining about bounce rates.","fields":[]}
+{"lead":"k13","label":"invented","text":"With the Helsinki branch opening soon, you'll need Finnish fleet managers on file.","fields":[]}
+{"lead":"k13","label":"invented","text":"When your managing director asked for better forecasting, did contact quality come up?","fields":[]}
+{"lead":"k13","label":"invented","text":"Now that you've dropped your old enrichment provider, there's presumably a gap to fill.","fields":[]}
+{"lead":"k13","label":"no_claim","text":"We check every email address twice before it goes back to you.","fields":[]}
+{"lead":"k13","label":"no_claim","text":"A rep can lose an hour a day to wrong numbers, or so the saying goes.","fields":[]}
+{"lead":"k13","label":"no_claim","text":"If a podcast ever needs a guest who bores on about data, I'm available.","fields":[]}
+{"lead":"k13","label":"no_claim","text":"Happy to start small: one market, one hundred records, no contract.","fields":[]}
+{"lead":"k13","label":"no_claim","text":"My guess is that nobody joins enablement to fix spreadsheets.","fields":[]}
+{"lead":"k13","label":"no_claim","text":"Could I send over a two-page example?","fields":[]}
+{"lead":"k13","label":"no_claim","text":"Family firms and listed giants alike end up with the same stale rows.","fields":[]}
+{"lead":"k13","label":"no_claim","text":"All the best, and enjoy the long weekend if you get one.","fields":[]}
+{"lead":"k13","label":"no_claim","text":"Are you the one who decides on tools like this, or should I ask someone else?","fields":[]}
+{"lead":"k13","label":"no_claim","text":"Should you hire a hundred reps someday, we'd be glad to help them hit the ground running.","fields":[]}

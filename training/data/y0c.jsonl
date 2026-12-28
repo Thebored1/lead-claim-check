@@ -1,0 +1,80 @@
+{"lead":"m4","label":"true","text":"Ilse, anyone leading business development probably cares who's actually on the other end of an email.","fields":["title"]}
+{"lead":"m4","label":"true","text":"You head up BD at Everpine, so new names are presumably your bread and butter.","fields":["title"]}
+{"lead":"m4","label":"true","text":"Six-plus years in post. You've likely watched plenty of contacts move on.","fields":["months_in_role"]}
+{"lead":"m4","label":"true","text":"This clearly isn't your first year in the role, so I'll be brief.","fields":["new_in_role","months_in_role"]}
+{"lead":"m4","label":"true","text":"Forty-one people in sales is a fair-sized crew to keep supplied.","fields":["sales_team"]}
+{"lead":"m4","label":"true","text":"Around 40 sellers, all pulling from one database? I can guess how that goes.","fields":["sales_team"]}
+{"lead":"m4","label":"true","text":"Everpine employs just over a thousand people, and I suspect the CRM shows its age.","fields":["employees"]}
+{"lead":"m4","label":"true","text":"A company of a thousand or so probably has contacts scattered across several tools.","fields":["employees"]}
+{"lead":"m4","label":"true","text":"Contracting by 35% in a year is brutal, and I don't want to add noise.","fields":["company_growth_1y_pct"]}
+{"lead":"m4","label":"true","text":"It's been a shrinking year, about a third down, so I imagine each prospect matters more.","fields":["company_growth_1y_pct"]}
+{"lead":"m4","label":"true","text":"Is Osaka quiet over the New Year break?","fields":["location"]}
+{"lead":"m4","label":"true","text":"Working in video games sounds like more fun than list cleaning, I'll admit.","fields":["industry"]}
+{"lead":"m4","label":"true","text":"People in games seem to switch studios often, which must be murder on a contact list.","fields":["industry"]}
+{"lead":"m4","label":"true","text":"Eight years at Draymont is real loyalty.","fields":["summary"]}
+{"lead":"m4","label":"true","text":"Did Draymont, where you spent all that time before Everpine, handle data any better?","fields":["summary"]}
+{"lead":"m4","label":"true","text":"Serving around 40 customers, you probably know each one well.","fields":["company_description"]}
+{"lead":"m4","label":"true","text":"Customers in eight countries likely means eight flavours of address format.","fields":["company_description"]}
+{"lead":"m4","label":"true","text":"I like the focus: roughly forty clients, spread over 8 countries.","fields":["company_description"]}
+{"lead":"m4","label":"contradicted","text":"You head up HR at Everpine, so new names are presumably your bread and butter.","fields":["title"]}
+{"lead":"m4","label":"contradicted","text":"Barely a month in post. How is it all looking so far?","fields":["months_in_role","new_in_role"]}
+{"lead":"m4","label":"contradicted","text":"Four hundred people in sales is a huge crew to keep supplied.","fields":["sales_team"]}
+{"lead":"m4","label":"contradicted","text":"Growing by 35% in a year is brilliant, so congratulations.","fields":["company_growth_1y_pct"]}
+{"lead":"m4","label":"contradicted","text":"Is Kyoto quiet over the New Year break?","fields":["location"]}
+{"lead":"m4","label":"contradicted","text":"Two years at Draymont is a decent spell.","fields":["summary"]}
+{"lead":"m4","label":"contradicted","text":"Serving around 400 customers, you probably can't know each one.","fields":["company_description"]}
+{"lead":"m4","label":"invented","text":"The delay to your flagship title must have made this a hard year.","fields":[]}
+{"lead":"m4","label":"invented","text":"I saw Everpine's booth got great press at Tokyo Game Show.","fields":[]}
+{"lead":"m4","label":"invented","text":"Congrats on the Japan Game Award nomination.","fields":[]}
+{"lead":"m4","label":"invented","text":"You speak fluent English, so I haven't had this translated.","fields":[]}
+{"lead":"m4","label":"invented","text":"With your move to a new CRM scheduled for April, a cleanup now makes sense.","fields":[]}
+{"lead":"m4","label":"invented","text":"Your recent publishing deal with a Korean partner caught my eye.","fields":[]}
+{"lead":"m4","label":"invented","text":"We chatted briefly at Gamescom about your lead sources.","fields":[]}
+{"lead":"m4","label":"no_claim","text":"Dead addresses hurt sender reputation.","fields":[]}
+{"lead":"m4","label":"no_claim","text":"A new year is a decent excuse to prune old records.","fields":[]}
+{"lead":"m4","label":"no_claim","text":"Might you have twenty minutes some time next month?","fields":[]}
+{"lead":"m4","label":"no_claim","text":"We match each contact against current company information.","fields":[]}
+{"lead":"m4","label":"no_claim","text":"BD folk usually tell me research eats their mornings.","fields":[]}
+{"lead":"m4","label":"no_claim","text":"Sometimes the best prospect is already in your database under an old job title.","fields":[]}
+{"lead":"m4","label":"no_claim","text":"Outbound works better when the first name is spelled right.","fields":[]}
+{"lead":"m4","label":"no_claim","text":"I'll keep it short, since inboxes are brutal after a break.","fields":[]}
+{"lead":"m5","label":"true","text":"Noor, leading SDRs, you probably hear about every wrong number within minutes.","fields":["title"]}
+{"lead":"m5","label":"true","text":"Team leads in your spot, running SDRs day to day, usually know exactly where the data fails.","fields":["title"]}
+{"lead":"m5","label":"true","text":"A year and a half in the role: enough time to spot the patterns, I'd think.","fields":["months_in_role"]}
+{"lead":"m5","label":"true","text":"You're not the new face any more, so you've likely made the job your own.","fields":["new_in_role","months_in_role"]}
+{"lead":"m5","label":"true","text":"Over 250 people in sales at Fairlie. That's a lot of dialling.","fields":["sales_team"]}
+{"lead":"m5","label":"true","text":"With nearly four thousand employees, Fairlie must have data sitting in all sorts of corners.","fields":["employees"]}
+{"lead":"m5","label":"true","text":"Doubling in a year is spectacular.","fields":["company_growth_1y_pct"]}
+{"lead":"m5","label":"true","text":"Fairlie grew 100% over twelve months, so I imagine new starters keep arriving.","fields":["company_growth_1y_pct"]}
+{"lead":"m5","label":"true","text":"What's Philadelphia like just after Christmas?","fields":["location"]}
+{"lead":"m5","label":"true","text":"Payroll software probably gets busy around January, so forgive the timing.","fields":["industry"]}
+{"lead":"m5","label":"true","text":"Covering 8 markets with one team sounds like a real juggling act.","fields":["summary"]}
+{"lead":"m5","label":"true","text":"A podcast about outbound! I suspect you have stronger views on lists than most.","fields":["summary"]}
+{"lead":"m5","label":"true","text":"Do you find hosting a show on outbound sales changes how you coach?","fields":["summary"]}
+{"lead":"m5","label":"true","text":"Congrats on the Series B back in 2024.","fields":["company_description"]}
+{"lead":"m5","label":"true","text":"Selling mainly through resellers, you likely juggle partner contacts as well as end buyers.","fields":["company_description"]}
+{"lead":"m5","label":"true","text":"The reseller-heavy model interests me. It must make ownership of a lead tricky.","fields":["company_description"]}
+{"lead":"m5","label":"true","text":"Since that 2024 raise, I'd guess the pressure on pipeline has only risen.","fields":["company_description"]}
+{"lead":"m5","label":"true","text":"Leading a team that spans eight markets, you must live in time-zone converters.","fields":["summary"]}
+{"lead":"m5","label":"contradicted","text":"Noor, as an Account Executive you probably hear about every wrong number first-hand.","fields":["title"]}
+{"lead":"m5","label":"contradicted","text":"Six years in the role: you've seen it all, I'd think.","fields":["months_in_role"]}
+{"lead":"m5","label":"contradicted","text":"Around 25 people in sales at Fairlie. That's a tidy group.","fields":["sales_team"]}
+{"lead":"m5","label":"contradicted","text":"With under five hundred employees, Fairlie can probably still tidy data by hand.","fields":["employees"]}
+{"lead":"m5","label":"contradicted","text":"What's Pittsburgh like just after Christmas?","fields":["location"]}
+{"lead":"m5","label":"contradicted","text":"Congrats on the Series C back in 2024.","fields":["company_description"]}
+{"lead":"m5","label":"contradicted","text":"Selling mostly direct, you likely own every buyer relationship yourselves.","fields":["company_description"]}
+{"lead":"m5","label":"invented","text":"Your episode on voicemail scripts was my favourite.","fields":[]}
+{"lead":"m5","label":"invented","text":"That Series B was led by a top New York fund, which says plenty.","fields":[]}
+{"lead":"m5","label":"invented","text":"Fairlie's spot on the Inc. 5000 is well deserved.","fields":[]}
+{"lead":"m5","label":"invented","text":"Doubling on the back of the new contractor payments product is impressive.","fields":[]}
+{"lead":"m5","label":"invented","text":"I hear your SDRs work out of Outreach, and we sync with it nicely.","fields":[]}
+{"lead":"m5","label":"invented","text":"You started out as a recruiter, so you know how quickly people move.","fields":[]}
+{"lead":"m5","label":"invented","text":"With ten more SDRs joining in Q1, ramp time will be on your mind.","fields":[]}
+{"lead":"m5","label":"no_claim","text":"SDRs lose heart fast when half the numbers are dead.","fields":[]}
+{"lead":"m5","label":"no_claim","text":"Q1 kickoffs are around the corner for lots of sales orgs.","fields":[]}
+{"lead":"m5","label":"no_claim","text":"Could we pencil in a call?","fields":[]}
+{"lead":"m5","label":"no_claim","text":"We verify direct dials before handing a list over.","fields":[]}
+{"lead":"m5","label":"no_claim","text":"Most SDR managers track activity closely but rarely audit the underlying list.","fields":[]}
+{"lead":"m5","label":"no_claim","text":"Partner data and direct data rarely agree on a company's name.","fields":[]}
+{"lead":"m5","label":"no_claim","text":"Feel free to forward this to whoever looks after your contact records.","fields":[]}
+{"lead":"m5","label":"no_claim","text":"Good data won't write the email, but it gets it to the right person.","fields":[]}

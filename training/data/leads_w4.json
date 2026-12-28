@@ -1,0 +1,82 @@
+[
+ {
+  "id": "t24",
+  "first_name": "Stefan",
+  "company": "Windmere",
+  "title": "Chief Commercial Officer",
+  "employees": 12,
+  "sales_team": 2,
+  "months_in_role": 14,
+  "new_in_role": false,
+  "location": "Milan, Italy",
+  "industry": "facility management",
+  "company_growth_6m_pct": 75,
+  "summary": "Previously sales lead at Foxmoor. Speaks Spanish and Dutch.",
+  "company_description": "Family-owned since 2004. Windmere is hiring sales staff."
+ },
+ {
+  "id": "t25",
+  "first_name": "Bruno",
+  "company": "Kolvane",
+  "title": "CEO",
+  "employees": 1870,
+  "sales_team": 74,
+  "location": "Bergen, Norway",
+  "industry": "legal services",
+  "company_growth_6m_pct": 33,
+  "summary": "Focused on mid-market accounts. Wrote a guide to discovery calls.",
+  "company_description": "Kolvane launched a new product line in 2026 for smaller businesses."
+ },
+ {
+  "id": "t26",
+  "first_name": "Jorge",
+  "company": "Oakhurst Data",
+  "title": "CEO",
+  "employees": 29,
+  "sales_team": 5,
+  "months_in_role": 110,
+  "new_in_role": false,
+  "location": "Cape Town",
+  "industry": "facility management",
+  "company_growth_6m_pct": 10,
+  "summary": "Spent 3 years at Draymont before joining Oakhurst Data."
+ },
+ {
+  "id": "t27",
+  "first_name": "Rosa",
+  "company": "Quillon",
+  "title": "Chief Revenue Officer",
+  "employees": 89,
+  "sales_team": 17,
+  "months_in_role": 11,
+  "new_in_role": false,
+  "industry": "solar installation",
+  "company_growth_1y_pct": 50
+ },
+ {
+  "id": "t28",
+  "first_name": "Esther",
+  "company": "Jarrow",
+  "title": "Sales Operations Manager",
+  "sales_team": 2,
+  "months_in_role": 110,
+  "new_in_role": false,
+  "location": "Cape Town",
+  "industry": "fleet leasing",
+  "company_growth_6m_pct": -14
+ },
+ {
+  "id": "t29",
+  "first_name": "Hassan",
+  "company": "Sorrento Labs",
+  "title": "Founder",
+  "employees": 13,
+  "sales_team": 2,
+  "location": "Toronto",
+  "industry": "travel booking",
+  "company_growth_1y_pct": 6,
+  "company_growth_6m_pct": 12,
+  "summary": "Started as an SDR and worked up. Trained as an engineer.",
+  "company_description": "Sorrento Labs was founded in 2001. It opened an office in Warsaw last year."
+ }
+]

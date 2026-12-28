@@ -1,0 +1,80 @@
+{"lead":"k14","label":"true","text":"Umar, half a year in as Country Manager is about when the gaps in the contact data start to show.","fields":["months_in_role","title"]}
+{"lead":"k14","label":"true","text":"One person in ten at Osprey is in sales, unless my notes are off.","fields":["sales_team","employees"]}
+{"lead":"k14","label":"true","text":"You began as an SDR and climbed from there, so you know what a dead number costs.","fields":["summary"]}
+{"lead":"k14","label":"true","text":"Someone with an engineer's training will probably want to see the method, so here it is in brief.","fields":["summary"]}
+{"lead":"k14","label":"true","text":"Since Osprey bought Hexaly last year, I wondered whether two sets of records now need to become one.","fields":["company_description"]}
+{"lead":"k14","label":"true","text":"Some seven hundred people and a modest three percent growth over the year, have I read that correctly?","fields":["employees","company_growth_1y_pct"]}
+{"lead":"k14","label":"true","text":"Wine importing out of Vienna must mean a long tail of restaurants and shops to keep track of.","fields":["industry","location"]}
+{"lead":"k14","label":"true","text":"With a little over seventy sellers, a tidy shared list saves a lot of crossed wires.","fields":["sales_team"]}
+{"lead":"k14","label":"true","text":"Osprey has edged up slightly on a year ago, which is no small thing in the wine trade.","fields":["company_growth_1y_pct","industry"]}
+{"lead":"k14","label":"true","text":"As the country manager in Austria, you're likely the one who hears about bad leads first.","fields":["title","location"]}
+{"lead":"k14","label":"contradicted","text":"Umar, two years in as Country Manager is about when the gaps in the contact data start to show.","fields":["months_in_role","title"]}
+{"lead":"k14","label":"contradicted","text":"One person in three at Osprey is in sales, unless my notes are off.","fields":["sales_team","employees"]}
+{"lead":"k14","label":"contradicted","text":"You began in finance and climbed from there, so you know what a dead number costs.","fields":["summary"]}
+{"lead":"k14","label":"contradicted","text":"Someone with a lawyer's training will probably want to see the method, so here it is in brief.","fields":["summary"]}
+{"lead":"k14","label":"contradicted","text":"Since Hexaly bought Osprey last year, I wondered whether two sets of records now need to become one.","fields":["company_description"]}
+{"lead":"k14","label":"contradicted","text":"Some seven hundred people and a whopping thirty percent growth over the year, have I read that correctly?","fields":["employees","company_growth_1y_pct"]}
+{"lead":"k14","label":"contradicted","text":"How are things in Zurich, where I imagine the wine lists run long?","fields":["location"]}
+{"lead":"k14","label":"contradicted","text":"Running a brewery supplier with seventy-odd sellers can't leave much time for data chores.","fields":["industry","sales_team"]}
+{"lead":"k14","label":"contradicted","text":"Your two hundred salespeople surely trip over each other's accounts now and then.","fields":["sales_team"]}
+{"lead":"k14","label":"contradicted","text":"Seeing as Osprey is leaner than it was twelve months back, wasted calls must sting.","fields":["company_growth_1y_pct"]}
+{"lead":"k14","label":"contradicted","text":"As Osprey's finance director, you'd see what poor data costs before anyone.","fields":["title"]}
+{"lead":"k14","label":"invented","text":"How is the Hexaly merger of the two CRMs going?","fields":[]}
+{"lead":"k14","label":"invented","text":"I enjoyed your panel remarks about natural wines at the spring trade fair.","fields":[]}
+{"lead":"k14","label":"invented","text":"Before you take on the Slovenian distributors, you might want their details verified.","fields":[]}
+{"lead":"k14","label":"invented","text":"Now that your team works out of Pipedrive, plugging us in would be simple.","fields":[]}
+{"lead":"k14","label":"invented","text":"Since your head of sales left in the summer, I suppose the lists have had no owner.","fields":[]}
+{"lead":"k14","label":"invented","text":"Congratulations on Osprey's award for importer of the year.","fields":[]}
+{"lead":"k14","label":"invented","text":"When the new warehouse is up and running, order volume should climb.","fields":[]}
+{"lead":"k14","label":"invented","text":"Your note about struggling to reach hotel buyers caught my eye.","fields":[]}
+{"lead":"k14","label":"invented","text":"With your expansion into spirits, there's a whole new set of bar owners to find.","fields":[]}
+{"lead":"k14","label":"no_claim","text":"Like a good cellar, a contact list needs someone to turn the bottles now and then.","fields":[]}
+{"lead":"k14","label":"no_claim","text":"We charge per verified record, so you only pay for what holds up.","fields":[]}
+{"lead":"k14","label":"no_claim","text":"Most teams I speak to guess their data is eighty percent right; it's often less.","fields":[]}
+{"lead":"k14","label":"no_claim","text":"If you were ever to buy another company, deduplication would be the first chore.","fields":[]}
+{"lead":"k14","label":"no_claim","text":"Fancy a brief call after the New Year?","fields":[]}
+{"lead":"k14","label":"no_claim","text":"Perhaps this isn't a priority right now, and that's perfectly fine.","fields":[]}
+{"lead":"k14","label":"no_claim","text":"Our last batch of ten thousand rows took four days from start to finish.","fields":[]}
+{"lead":"k14","label":"no_claim","text":"Cheers, and thanks for reading this far.","fields":[]}
+{"lead":"k14","label":"no_claim","text":"What would make a list good enough for you to trust it?","fields":[]}
+{"lead":"k14","label":"no_claim","text":"Engineers and salespeople rarely agree on what clean means.","fields":[]}
+{"lead":"k15","label":"true","text":"Dmitri, you've had more than three years heading demand generation, so you've seen a few lists come and go.","fields":["months_in_role","title"]}
+{"lead":"k15","label":"true","text":"Pembrook grew by about a third over the past year, which is quite a clip for an insurance broker.","fields":["company_growth_1y_pct","industry"]}
+{"lead":"k15","label":"true","text":"With just under a hundred people, everyone at Pembrook probably feels it when a campaign misfires.","fields":["employees"]}
+{"lead":"k15","label":"true","text":"Roughly one in seven of your colleagues is in sales, by my reckoning.","fields":["sales_team","employees"]}
+{"lead":"k15","label":"true","text":"A dozen or so salespeople can only work the leads that actually reach a human.","fields":["sales_team"]}
+{"lead":"k15","label":"true","text":"Am I right that the last six months alone added something like eight percent?","fields":["company_growth_6m_pct"]}
+{"lead":"k15","label":"true","text":"Based in Copenhagen and brokering insurance, you'll care about getting consent and contact details right.","fields":["location","industry"]}
+{"lead":"k15","label":"true","text":"Forty months in one seat is a decent stretch, and I suspect you've earned some opinions on data.","fields":["months_in_role"]}
+{"lead":"k15","label":"true","text":"Pembrook is considerably bigger than it was a year ago, so the database has presumably swollen too.","fields":["company_growth_1y_pct"]}
+{"lead":"k15","label":"true","text":"As head of demand gen at a firm of ninety-odd, you likely wear a few hats.","fields":["title","employees"]}
+{"lead":"k15","label":"contradicted","text":"Dmitri, you've had barely three months heading demand generation, so you've not seen many lists yet.","fields":["months_in_role","title"]}
+{"lead":"k15","label":"contradicted","text":"Pembrook more than doubled over the past year, which is quite a clip for an insurance broker.","fields":["company_growth_1y_pct","industry"]}
+{"lead":"k15","label":"contradicted","text":"With just under a thousand people, everyone at Pembrook probably feels it when a campaign misfires.","fields":["employees"]}
+{"lead":"k15","label":"contradicted","text":"Roughly one in two of your colleagues is in sales, by my reckoning.","fields":["sales_team","employees"]}
+{"lead":"k15","label":"contradicted","text":"Fifty or so salespeople can only work the leads that actually reach a human.","fields":["sales_team"]}
+{"lead":"k15","label":"contradicted","text":"Am I right that the last six months alone saw Pembrook shrink by something like eight percent?","fields":["company_growth_6m_pct"]}
+{"lead":"k15","label":"contradicted","text":"Based in Stockholm and brokering insurance, you'll care about getting contact details right.","fields":["location","industry"]}
+{"lead":"k15","label":"contradicted","text":"Since you head up customer support, duplicate policyholders probably land on your desk.","fields":["title"]}
+{"lead":"k15","label":"contradicted","text":"Running demand generation for a property developer must involve a lot of cold lists.","fields":["industry","title"]}
+{"lead":"k15","label":"contradicted","text":"After a flat year at Pembrook, I expect you're under pressure to find fresh pipeline.","fields":["company_growth_1y_pct"]}
+{"lead":"k15","label":"contradicted","text":"You're still in your honeymoon period as head of demand gen, having started this autumn.","fields":["months_in_role"]}
+{"lead":"k15","label":"invented","text":"How did the webinar on cyber cover go down last month?","fields":[]}
+{"lead":"k15","label":"invented","text":"Before you spend next year's budget on paid search, look at what's already in your CRM.","fields":[]}
+{"lead":"k15","label":"invented","text":"Your two new marketing hires will want a clean audience to work with.","fields":[]}
+{"lead":"k15","label":"invented","text":"Since Marketo is doing your nurturing, bad addresses will be hurting sender reputation.","fields":[]}
+{"lead":"k15","label":"invented","text":"I read that Pembrook is opening in Aarhus, so congratulations.","fields":[]}
+{"lead":"k15","label":"invented","text":"When you were at a bank before this, was the data any better?","fields":[]}
+{"lead":"k15","label":"invented","text":"Now that the shipping insurers are on your books, the target list has changed.","fields":[]}
+{"lead":"k15","label":"invented","text":"Your chief executive said in an interview that outbound is next year's priority.","fields":[]}
+{"lead":"k15","label":"invented","text":"How are you coping with the drop in open rates you've been seeing?","fields":[]}
+{"lead":"k15","label":"no_claim","text":"We can append direct dials to about six in ten contacts, sometimes more.","fields":[]}
+{"lead":"k15","label":"no_claim","text":"Demand generation lives or dies on who actually receives the message.","fields":[]}
+{"lead":"k15","label":"no_claim","text":"I'd wager there are a few ghosts lurking in any database older than a year.","fields":[]}
+{"lead":"k15","label":"no_claim","text":"Three short questions and I'll leave you in peace.","fields":[]}
+{"lead":"k15","label":"no_claim","text":"If your list doubled tomorrow, would you know which half to trust?","fields":[]}
+{"lead":"k15","label":"no_claim","text":"Insurance people, I'm told, like to see the small print, so ours is one page.","fields":[]}
+{"lead":"k15","label":"no_claim","text":"Just say stop and I will.","fields":[]}
+{"lead":"k15","label":"no_claim","text":"Wishing you and yours a calm end to December.","fields":[]}
+{"lead":"k15","label":"no_claim","text":"Tuesday at ten or Wednesday at two, whichever is kinder to your diary.","fields":[]}
+{"lead":"k15","label":"no_claim","text":"Companies that grow by a third in a year often outrun their record-keeping.","fields":[]}

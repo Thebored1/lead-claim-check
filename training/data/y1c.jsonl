@@ -1,0 +1,80 @@
+{"lead":"m10","label":"true","text":"As VP Commercial, you probably get asked why the pipeline numbers don't match. Fair guess?","fields":["title"]}
+{"lead":"m10","label":"true","text":"Leading the commercial side at Kinross must keep your calendar gloriously full.","fields":["title"]}
+{"lead":"m10","label":"true","text":"Fourteen months in the seat: which inherited process have you quietly retired?","fields":["months_in_role"]}
+{"lead":"m10","label":"true","text":"You're past your first year now, so I imagine the data quirks are old friends.","fields":["months_in_role"]}
+{"lead":"m10","label":"true","text":"Around two hundred salespeople is a lot of habits to herd. How do you manage it?","fields":["sales_team"]}
+{"lead":"m10","label":"true","text":"With a sales team of 202, someone is probably overwriting someone else's notes right now.","fields":["sales_team"]}
+{"lead":"m10","label":"true","text":"Kinross has a little over a thousand people; does each region keep its own lists?","fields":["employees"]}
+{"lead":"m10","label":"true","text":"I know headcount has dipped about 9% over the year, and I hope the team is okay.","fields":["company_growth_1y_pct"]}
+{"lead":"m10","label":"true","text":"Has the slightly smaller company this year meant more accounts per person?","fields":["company_growth_1y_pct"]}
+{"lead":"m10","label":"true","text":"How is Pune this time of year? Pleasantly cool, I hope.","fields":["location"]}
+{"lead":"m10","label":"true","text":"E-commerce tools move so fast; do your prospects change platforms often?","fields":["industry"]}
+{"lead":"m10","label":"true","text":"Selling to online retailers, you likely see contacts churn at a dizzying rate.","fields":["industry"]}
+{"lead":"m10","label":"true","text":"Building a partner programme from nothing is no small thing. What was the hardest bit?","fields":["summary"]}
+{"lead":"m10","label":"true","text":"A former teacher in commercial leadership! I bet your onboarding sessions are excellent.","fields":["summary","title"]}
+{"lead":"m10","label":"true","text":"Did teaching give you extra patience for messy CRM training?","fields":["summary"]}
+{"lead":"m10","label":"true","text":"I admire anyone who starts a partner programme from a blank page.","fields":["summary"]}
+{"lead":"m10","label":"true","text":"You're no newcomer to the job, so what still surprises you about your data?","fields":["new_in_role"]}
+{"lead":"m10","label":"true","text":"From the classroom to the commercial team: how did that happen?","fields":["summary"]}
+{"lead":"m10","label":"contradicted","text":"As VP Engineering, you probably get asked why the systems don't match. Fair guess?","fields":["title"]}
+{"lead":"m10","label":"contradicted","text":"Settling into the role in your first fortnight? Any early impressions?","fields":["months_in_role","new_in_role"]}
+{"lead":"m10","label":"contradicted","text":"Around twenty salespeople is a friendly number to coach, isn't it?","fields":["sales_team"]}
+{"lead":"m10","label":"contradicted","text":"Headcount is up 9% on the year, so I imagine hiring has kept you busy.","fields":["company_growth_1y_pct"]}
+{"lead":"m10","label":"contradicted","text":"How is Mumbai this time of year? Pleasantly cool, I hope.","fields":["location"]}
+{"lead":"m10","label":"contradicted","text":"A former accountant in commercial leadership! I bet your forecasts are immaculate.","fields":["summary"]}
+{"lead":"m10","label":"contradicted","text":"Kinross has roughly 300 people; does everyone share a single list?","fields":["employees"]}
+{"lead":"m10","label":"invented","text":"Congrats on the feature in the business press last month, did the phones ring?","fields":[]}
+{"lead":"m10","label":"invented","text":"Your partner programme just passing 500 members is remarkable.","fields":[]}
+{"lead":"m10","label":"invented","text":"Are you still wrestling with Zoho?","fields":[]}
+{"lead":"m10","label":"invented","text":"The restructure behind that 9% dip must have been rough.","fields":[]}
+{"lead":"m10","label":"invented","text":"I caught your session at the Bangalore retail expo and took notes!","fields":[]}
+{"lead":"m10","label":"invented","text":"How's the plan to enter Southeast Asia shaping up?","fields":[]}
+{"lead":"m10","label":"invented","text":"Teaching maths before sales must give you a head start on reporting.","fields":[]}
+{"lead":"m10","label":"no_claim","text":"Large teams often have three versions of the same customer without realising.","fields":[]}
+{"lead":"m10","label":"no_claim","text":"Who decides which record wins when two systems disagree?","fields":[]}
+{"lead":"m10","label":"no_claim","text":"I'd love to show you what a cleaned sample looks like.","fields":[]}
+{"lead":"m10","label":"no_claim","text":"Commercial leaders usually care less about data itself than about what it blocks.","fields":[]}
+{"lead":"m10","label":"no_claim","text":"Year-end reporting has a way of exposing every gap, hasn't it?","fields":[]}
+{"lead":"m10","label":"no_claim","text":"Does Thursday afternoon suit, or is Friday kinder?","fields":[]}
+{"lead":"m10","label":"no_claim","text":"Enrichment is only useful if reps actually trust the result.","fields":[]}
+{"lead":"m10","label":"no_claim","text":"Feel free to forward this to whoever minds the CRM.","fields":[]}
+{"lead":"m11","label":"true","text":"As a regional sales director, do you find each territory keeps data its own way?","fields":["title"]}
+{"lead":"m11","label":"true","text":"Directing sales for a region probably means plenty of travel and plenty of business cards.","fields":["title"]}
+{"lead":"m11","label":"true","text":"A sales team of two must make every hour count.","fields":["sales_team"]}
+{"lead":"m11","label":"true","text":"Is it really just a pair of you in sales? Who does the list research?","fields":["sales_team"]}
+{"lead":"m11","label":"true","text":"At 28 people, I imagine Lanternfish is the sort of place where everyone pitches in.","fields":["employees"]}
+{"lead":"m11","label":"true","text":"Fewer than thirty colleagues: do you know all their coffee orders?","fields":["employees"]}
+{"lead":"m11","label":"true","text":"Losing around a third of headcount in a year is tough, and I'm sorry if it's been stressful.","fields":["company_growth_1y_pct"]}
+{"lead":"m11","label":"true","text":"Since the company has got quite a bit smaller this past year, is prospecting falling on fewer shoulders?","fields":["company_growth_1y_pct"]}
+{"lead":"m11","label":"true","text":"Wroclaw's market square must be lovely with the winter lights, is it?","fields":["location"]}
+{"lead":"m11","label":"true","text":"Textile manufacturing probably has some wonderfully long buyer relationships.","fields":["industry"]}
+{"lead":"m11","label":"true","text":"How do fabric buyers like to be approached these days?","fields":["industry"]}
+{"lead":"m11","label":"true","text":"Covering six markets sounds like a juggling act. Which one gives you the messiest data?","fields":["summary"]}
+{"lead":"m11","label":"true","text":"A podcast on outbound sales! What got you started?","fields":["summary"]}
+{"lead":"m11","label":"true","text":"Hosting your own show, you've likely heard every list-building horror story going.","fields":["summary"]}
+{"lead":"m11","label":"true","text":"Roughly 200 customers across six countries is a lot of relationships to keep current.","fields":["company_description"]}
+{"lead":"m11","label":"true","text":"Do your two hundred or so customers sit mostly with you and one colleague?","fields":["company_description","sales_team"]}
+{"lead":"m11","label":"true","text":"Six countries from a Wroclaw base: does language ever trip up your records?","fields":["company_description","location"]}
+{"lead":"m11","label":"true","text":"I like that someone who talks about outbound on a podcast also has to do it daily, presumably.","fields":["summary"]}
+{"lead":"m11","label":"contradicted","text":"As a regional HR director, do you find each office keeps data its own way?","fields":["title"]}
+{"lead":"m11","label":"contradicted","text":"A sales team of twenty must generate plenty of list headaches.","fields":["sales_team"]}
+{"lead":"m11","label":"contradicted","text":"At around 280 people, is Lanternfish still a place where everyone pitches in?","fields":["employees"]}
+{"lead":"m11","label":"contradicted","text":"Growing by a third in a year is exciting! Are you keeping up?","fields":["company_growth_1y_pct"]}
+{"lead":"m11","label":"contradicted","text":"Warsaw must be lovely with the winter lights, is it?","fields":["location"]}
+{"lead":"m11","label":"contradicted","text":"Your podcast about leadership wellbeing sounds refreshing; what got you started?","fields":["summary"]}
+{"lead":"m11","label":"contradicted","text":"Roughly 2,000 customers is a huge base to keep current.","fields":["company_description"]}
+{"lead":"m11","label":"invented","text":"Three years in the job, you must know every buyer by name.","fields":[]}
+{"lead":"m11","label":"invented","text":"Your latest episode with the guest from LinkedIn was superb.","fields":[]}
+{"lead":"m11","label":"invented","text":"Is the new sustainable fabric line bringing in fresh enquiries?","fields":[]}
+{"lead":"m11","label":"invented","text":"Did moving to Pipedrive help at all?","fields":[]}
+{"lead":"m11","label":"invented","text":"Congratulations on the export award, that's lovely news for a small firm.","fields":[]}
+{"lead":"m11","label":"invented","text":"Sorry to hear rising cotton prices forced the cutbacks.","fields":[]}
+{"lead":"m11","label":"invented","text":"Will you be exhibiting at the Frankfurt textile fair again?","fields":[]}
+{"lead":"m11","label":"no_claim","text":"Small teams can't afford to chase addresses that bounce.","fields":[]}
+{"lead":"m11","label":"no_claim","text":"What would you do with an extra hour of selling each day?","fields":[]}
+{"lead":"m11","label":"no_claim","text":"Manufacturing contacts often hide behind generic info@ inboxes.","fields":[]}
+{"lead":"m11","label":"no_claim","text":"Might a brief call in early January be useful?","fields":[]}
+{"lead":"m11","label":"no_claim","text":"Cold outreach lives or dies on whether it reaches an actual human.","fields":[]}
+{"lead":"m11","label":"no_claim","text":"I hope you get a proper break before the new year.","fields":[]}
+{"lead":"m11","label":"no_claim","text":"Are spreadsheets still where most contact lists go to age?","fields":[]}
+{"lead":"m11","label":"no_claim","text":"Send me ten rows and I'll return them tidied.","fields":[]}

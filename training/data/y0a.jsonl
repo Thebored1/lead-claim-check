@@ -1,0 +1,80 @@
+{"lead":"m0","label":"true","text":"As Head of Sales, you likely have the final say on which lists get bought.","fields":["title"]}
+{"lead":"m0","label":"true","text":"Running sales at Abelard can't leave much time for scrubbing spreadsheets.","fields":["title"]}
+{"lead":"m0","label":"true","text":"Six years and change in the job. You've probably seen a few CRM migrations by now.","fields":["months_in_role"]}
+{"lead":"m0","label":"true","text":"You're clearly no newcomer to the role, so I'll skip the basics.","fields":["new_in_role","months_in_role"]}
+{"lead":"m0","label":"true","text":"A sales team of 105! I imagine keeping everyone's contacts consistent is a job in itself.","fields":["sales_team"]}
+{"lead":"m0","label":"true","text":"With over a hundred people selling, duplicates must creep in fast.","fields":["sales_team"]}
+{"lead":"m0","label":"true","text":"Abelard is past the thousand-employee mark. How do you keep one clean record per account at that size?","fields":["employees"]}
+{"lead":"m0","label":"true","text":"Around 1,050 people is a lot of company to sell for.","fields":["employees"]}
+{"lead":"m0","label":"true","text":"140% growth in six months is remarkable. Congratulations.","fields":["company_growth_6m_pct"]}
+{"lead":"m0","label":"true","text":"Abelard has more than doubled in half a year, so your data is probably struggling to keep pace.","fields":["company_growth_6m_pct"]}
+{"lead":"m0","label":"true","text":"How's the weather treating you in Leipzig?","fields":["location"]}
+{"lead":"m0","label":"true","text":"I expect plenty of your Leipzig colleagues are still on holiday this week.","fields":["location"]}
+{"lead":"m0","label":"true","text":"Telecoms buying committees are rarely small, in my experience.","fields":["industry"]}
+{"lead":"m0","label":"true","text":"Selling in telecoms, you probably deal with long cycles and a lot of stale contacts.","fields":["industry"]}
+{"lead":"m0","label":"true","text":"I like that you started out as an SDR. You probably know exactly how a bad phone number ruins a morning.","fields":["summary"]}
+{"lead":"m0","label":"true","text":"An engineer by training, running sales. I'd guess you want to see the match rates before the pitch.","fields":["summary","title"]}
+{"lead":"m0","label":"true","text":"You worked your way up from SDR, which I respect a lot.","fields":["summary"]}
+{"lead":"m0","label":"true","text":"Does the engineering training still shape how you look at a pipeline?","fields":["summary"]}
+{"lead":"m0","label":"contradicted","text":"As Head of Marketing, you likely have the final say on which lists get bought.","fields":["title"]}
+{"lead":"m0","label":"contradicted","text":"A few months into the job, you're probably still finding where the old lists live.","fields":["months_in_role","new_in_role"]}
+{"lead":"m0","label":"contradicted","text":"A sales team of a dozen is nimble. I imagine everyone builds their own list.","fields":["sales_team"]}
+{"lead":"m0","label":"contradicted","text":"With roughly 200 employees, Abelard is probably small enough that one person owns the CRM.","fields":["employees"]}
+{"lead":"m0","label":"contradicted","text":"Shrinking over the last six months can't have been easy on the team.","fields":["company_growth_6m_pct"]}
+{"lead":"m0","label":"contradicted","text":"How's the weather treating you in Hamburg?","fields":["location"]}
+{"lead":"m0","label":"contradicted","text":"You trained as a lawyer, so I'd guess you read the data terms closely.","fields":["summary"]}
+{"lead":"m0","label":"invented","text":"Congrats on Abelard making the Deloitte Fast 50 this year.","fields":[]}
+{"lead":"m0","label":"invented","text":"140% growth in six months. That enterprise contract you landed clearly paid off.","fields":[]}
+{"lead":"m0","label":"invented","text":"I caught your talk on pipeline hygiene at a Leipzig meetup.","fields":[]}
+{"lead":"m0","label":"invented","text":"Since your team runs on Salesforce, plugging our enrichment in should be painless.","fields":[]}
+{"lead":"m0","label":"invented","text":"You mentioned last spring that bounce rates were driving you mad.","fields":[]}
+{"lead":"m0","label":"invented","text":"With Abelard planning a push into Poland next year, fresh contacts will matter.","fields":[]}
+{"lead":"m0","label":"invented","text":"Saw that you just hired a new revenue operations lead. Good timing.","fields":[]}
+{"lead":"m0","label":"no_claim","text":"Contact data goes stale quicker than most people expect.","fields":[]}
+{"lead":"m0","label":"no_claim","text":"Year end is when most teams finally look at the mess in their CRM.","fields":[]}
+{"lead":"m0","label":"no_claim","text":"Would a fifteen-minute call in the second week of January work?","fields":[]}
+{"lead":"m0","label":"no_claim","text":"We clean, dedupe and enrich B2B contact lists.","fields":[]}
+{"lead":"m0","label":"no_claim","text":"Buyers change jobs. Lists don't notice.","fields":[]}
+{"lead":"m0","label":"no_claim","text":"Happy to run a free sample of 200 records so you can judge the quality yourself.","fields":[]}
+{"lead":"m0","label":"no_claim","text":"Most sales leaders I speak with would rather their reps sell than research.","fields":[]}
+{"lead":"m0","label":"no_claim","text":"Outbound gets harder every year.","fields":[]}
+{"lead":"m1","label":"true","text":"Giulia, as VP Sales you're probably the one who hears about bad leads first.","fields":["title"]}
+{"lead":"m1","label":"true","text":"I'm writing to you because sales leadership at Birchline sits with you as VP.","fields":["title"]}
+{"lead":"m1","label":"true","text":"Three years and a bit in the seat. Long enough to have opinions about your CRM, I'd bet.","fields":["months_in_role"]}
+{"lead":"m1","label":"true","text":"You're well settled into the job by now, so you likely know which lists to trust.","fields":["months_in_role","new_in_role"]}
+{"lead":"m1","label":"true","text":"Forty months as VP Sales is a solid run.","fields":["months_in_role","title"]}
+{"lead":"m1","label":"true","text":"With about 70 people at Birchline, I suspect nobody has data cleaning as their actual job.","fields":["employees"]}
+{"lead":"m1","label":"true","text":"Under a hundred staff is a nice size. You can probably fix a process in an afternoon.","fields":["employees"]}
+{"lead":"m1","label":"true","text":"Growth of 3% over the year sounds like steady going.","fields":["company_growth_1y_pct"]}
+{"lead":"m1","label":"true","text":"A modest rise this past year, so I imagine every good lead counts.","fields":["company_growth_1y_pct"]}
+{"lead":"m1","label":"true","text":"Is Antwerp as grey as everywhere else this week?","fields":["location"]}
+{"lead":"m1","label":"true","text":"Selling from Antwerp, you must cross a language border before lunch most days.","fields":["location"]}
+{"lead":"m1","label":"true","text":"Veterinary supplies is a niche I find oddly charming.","fields":["industry"]}
+{"lead":"m1","label":"true","text":"I'd imagine vet practices are hard to keep current in a database, what with owners retiring and clinics merging.","fields":["industry"]}
+{"lead":"m1","label":"true","text":"You led sales at Dovetail Systems before this. Did their data give you the same headaches?","fields":["summary"]}
+{"lead":"m1","label":"true","text":"Spanish and Dutch! That must open a few doors.","fields":["summary"]}
+{"lead":"m1","label":"true","text":"Your time leading sales at Dovetail probably taught you what a clean list is worth.","fields":["summary"]}
+{"lead":"m1","label":"true","text":"Since you speak Dutch, I expect the Flemish accounts are a comfortable chat.","fields":["summary"]}
+{"lead":"m1","label":"true","text":"Birchline's headcount is still under three figures, which I rather like.","fields":["employees"]}
+{"lead":"m1","label":"contradicted","text":"Giulia, as Sales Operations Manager you're probably the one who hears about bad leads first.","fields":["title"]}
+{"lead":"m1","label":"contradicted","text":"Only five weeks in the seat. How is the handover going?","fields":["months_in_role","new_in_role"]}
+{"lead":"m1","label":"contradicted","text":"With about 700 people at Birchline, I suspect there's a whole ops team on data.","fields":["employees"]}
+{"lead":"m1","label":"contradicted","text":"Growth of 30% over the year sounds like a wild ride.","fields":["company_growth_1y_pct"]}
+{"lead":"m1","label":"contradicted","text":"Is Rotterdam as grey as everywhere else this week?","fields":["location"]}
+{"lead":"m1","label":"contradicted","text":"Dental supplies is a niche I find oddly charming.","fields":["industry"]}
+{"lead":"m1","label":"contradicted","text":"French and German! That must open a few doors.","fields":["summary"]}
+{"lead":"m1","label":"invented","text":"Your team of eight reps must be stretched across a lot of clinics.","fields":[]}
+{"lead":"m1","label":"invented","text":"I read the trade press piece on Birchline's new cold-chain warehouse.","fields":[]}
+{"lead":"m1","label":"invented","text":"Congratulations on being shortlisted for supplier of the year.","fields":[]}
+{"lead":"m1","label":"invented","text":"As a HubSpot user, you'd get our enriched fields synced overnight.","fields":[]}
+{"lead":"m1","label":"invented","text":"Winning that veterinary chain as a customer was a nice coup.","fields":[]}
+{"lead":"m1","label":"invented","text":"I know you're planning to open up the Spanish market in spring.","fields":[]}
+{"lead":"m1","label":"invented","text":"Your LinkedIn post about reps wasting Fridays on research stuck with me.","fields":[]}
+{"lead":"m1","label":"no_claim","text":"A list is only as good as its last check.","fields":[]}
+{"lead":"m1","label":"no_claim","text":"January tends to be when outbound restarts in earnest.","fields":[]}
+{"lead":"m1","label":"no_claim","text":"Can I send over a short example?","fields":[]}
+{"lead":"m1","label":"no_claim","text":"Most VPs of sales don't discover the duplicates until two reps call the same person.","fields":[]}
+{"lead":"m1","label":"no_claim","text":"We check every email address before it reaches your reps.","fields":[]}
+{"lead":"m1","label":"no_claim","text":"Tuesday or Thursday, whichever suits.","fields":[]}
+{"lead":"m1","label":"no_claim","text":"Buyers ignore emails that get their name or job wrong.","fields":[]}
+{"lead":"m1","label":"no_claim","text":"Hope the holidays gave you a proper break.","fields":[]}

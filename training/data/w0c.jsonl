@@ -1,0 +1,80 @@
+{"lead":"t4","label":"true","text":"Katya, only a month into the Chief Revenue Officer role, you must have a long reading list, so this note asks for nothing more than a quick yes or no.","fields":["months_in_role","title"]}
+{"lead":"t4","label":"true","text":"Mosswell is about thirty people strong, from what I can see.","fields":["employees"]}
+{"lead":"t4","label":"true","text":"With just two people in sales, there's little time for chasing dead addresses.","fields":["sales_team"]}
+{"lead":"t4","label":"true","text":"Mosswell has contracted by roughly a seventh over the past year, so efficiency probably matters.","fields":["company_growth_1y_pct"]}
+{"lead":"t4","label":"true","text":"Your 2024 product line for smaller businesses presumably opened up a new set of buyers.","fields":["company_description"]}
+{"lead":"t4","label":"true","text":"Travel booking is a crowded field, and Mosswell is in the thick of it.","fields":["industry"]}
+{"lead":"t4","label":"true","text":"Am I writing to the new revenue chief in Bergen?","fields":["title","new_in_role","location"]}
+{"lead":"t4","label":"true","text":"The company is smaller than it was twelve months ago, which often puts pressure on pipeline.","fields":["company_growth_1y_pct"]}
+{"lead":"t4","label":"true","text":"Since you're still settling in as CRO, a quick data check could be timely.","fields":["new_in_role","title"]}
+{"lead":"t4","label":"true","text":"A firm of thirty-odd staff in Norway rarely has a data team to spare.","fields":["employees","location"]}
+{"lead":"t4","label":"contradicted","text":"Katya, a full two years into the Chief Revenue Officer role, you must know the pipeline well.","fields":["months_in_role"]}
+{"lead":"t4","label":"contradicted","text":"Mosswell is about three hundred people strong, from what I can see.","fields":["employees"]}
+{"lead":"t4","label":"contradicted","text":"With just twelve people in sales, there's little time for chasing dead addresses.","fields":["sales_team"]}
+{"lead":"t4","label":"contradicted","text":"Mosswell has expanded by roughly a seventh over the past year, so efficiency probably matters.","fields":["company_growth_1y_pct"]}
+{"lead":"t4","label":"contradicted","text":"Your 2024 product line for large enterprises presumably opened up a new set of buyers.","fields":["company_description"]}
+{"lead":"t4","label":"contradicted","text":"Payroll software is a crowded field, and Mosswell is in the thick of it.","fields":["industry"]}
+{"lead":"t4","label":"contradicted","text":"Am I writing to the new revenue chief in Oslo?","fields":["location"]}
+{"lead":"t4","label":"contradicted","text":"As head of customer success, you may wonder why I'm writing about sales lists.","fields":["title"]}
+{"lead":"t4","label":"contradicted","text":"You've clearly had plenty of time to settle into the job by now.","fields":["months_in_role","new_in_role"]}
+{"lead":"t4","label":"contradicted","text":"Nothing new has come out of Mosswell's product side since 2020, so your buyer list may be settled.","fields":["company_description"]}
+{"lead":"t4","label":"contradicted","text":"After such a bumper year of growth at Mosswell, you'll want leads to match.","fields":["company_growth_1y_pct"]}
+{"lead":"t4","label":"invented","text":"How are you finding Pipedrive so far?","fields":[]}
+{"lead":"t4","label":"invented","text":"Since moving over from your last job in shipping, you've had a lot to learn about new buyers, new reps and new systems, and the contact list may not be top of the pile.","fields":[]}
+{"lead":"t4","label":"invented","text":"I saw the interview where you called outbound your top priority.","fields":[]}
+{"lead":"t4","label":"invented","text":"Before you add that third salesperson, let's get the list in order.","fields":[]}
+{"lead":"t4","label":"invented","text":"Your founder told a colleague of mine that renewals have been slipping.","fields":[]}
+{"lead":"t4","label":"invented","text":"Congrats on the funding round that brought you on board.","fields":[]}
+{"lead":"t4","label":"invented","text":"Now that you're targeting Sweden, fresh contacts will be essential.","fields":[]}
+{"lead":"t4","label":"invented","text":"The webinar your marketing person ran last month was well put together.","fields":[]}
+{"lead":"t4","label":"invented","text":"When you audited the pipeline in your first week, what did you find?","fields":[]}
+{"lead":"t4","label":"no_claim","text":"We'll flag every contact who seems to have moved on.","fields":[]}
+{"lead":"t4","label":"no_claim","text":"There's a flat fee for lists under 2,000 rows.","fields":[]}
+{"lead":"t4","label":"no_claim","text":"The first ninety days in any revenue job tend to fly by.","fields":[]}
+{"lead":"t4","label":"no_claim","text":"Would a one-page summary be more useful than a call?","fields":[]}
+{"lead":"t4","label":"no_claim","text":"Unsubscribing takes one word: \"no\".","fields":[]}
+{"lead":"t4","label":"no_claim","text":"Possibly you've got bigger fires to put out than this.","fields":[]}
+{"lead":"t4","label":"no_claim","text":"Were you ever to hire ten more reps, the list work would multiply.","fields":[]}
+{"lead":"t4","label":"no_claim","text":"Revenue targets are unforgiving when half the emails bounce.","fields":[]}
+{"lead":"t4","label":"no_claim","text":"I'll check back in a fortnight unless you'd prefer I didn't.","fields":[]}
+{"lead":"t4","label":"no_claim","text":"Warm regards from our small corner of the data world.","fields":[]}
+{"lead":"t5","label":"true","text":"Vera, going from SDR all the way to Chief Commercial Officer is quite a climb.","fields":["summary","title"]}
+{"lead":"t5","label":"true","text":"You trained as an engineer, so I'll skip the fluff: send a sample, we check each name, and you see exactly how many records were wrong before spending anything.","fields":["summary"]}
+{"lead":"t5","label":"true","text":"Ravelin has thirty employees, if my information is right.","fields":["employees"]}
+{"lead":"t5","label":"true","text":"Your sales team is a pair, which leaves little slack for list cleaning.","fields":["sales_team"]}
+{"lead":"t5","label":"true","text":"Eighteen months as CCO is long enough to know which data you can't trust.","fields":["months_in_role","title"]}
+{"lead":"t5","label":"true","text":"Though down about nine percent over the year, Ravelin has been growing again over the last six months.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"t5","label":"true","text":"The past half year brought growth of around an eighth, which is encouraging.","fields":["company_growth_6m_pct"]}
+{"lead":"t5","label":"true","text":"Cybersecurity buyers in particular dislike being emailed about the wrong job, and that's your market.","fields":["industry"]}
+{"lead":"t5","label":"true","text":"Is Chicago still where you run Ravelin's commercial side from?","fields":["location","title"]}
+{"lead":"t5","label":"true","text":"Compared with a year ago, the company is a little leaner.","fields":["company_growth_1y_pct"]}
+{"lead":"t5","label":"contradicted","text":"Vera, going from intern all the way to Chief Commercial Officer is quite a climb.","fields":["summary"]}
+{"lead":"t5","label":"contradicted","text":"You trained as an accountant, so I'll skip the fluff and give you the numbers.","fields":["summary"]}
+{"lead":"t5","label":"contradicted","text":"Ravelin has three hundred employees, if my information is right.","fields":["employees"]}
+{"lead":"t5","label":"contradicted","text":"Your sales team is a dozen strong, which leaves little slack for list cleaning.","fields":["sales_team"]}
+{"lead":"t5","label":"contradicted","text":"Five months as CCO is long enough to know which data you can't trust.","fields":["months_in_role"]}
+{"lead":"t5","label":"contradicted","text":"The past half year brought a drop of around an eighth, which is worrying.","fields":["company_growth_6m_pct"]}
+{"lead":"t5","label":"contradicted","text":"Is Boston still where you run Ravelin's commercial side from?","fields":["location"]}
+{"lead":"t5","label":"contradicted","text":"Compared with a year ago, the company has grown a good deal.","fields":["company_growth_1y_pct"]}
+{"lead":"t5","label":"contradicted","text":"Logistics software is a tough sell, and I suspect Ravelin's reps know it.","fields":["industry"]}
+{"lead":"t5","label":"contradicted","text":"As Ravelin's Chief Technology Officer, you'll want to see how we handle data.","fields":["title"]}
+{"lead":"t5","label":"contradicted","text":"Fresh into the job as you are, the contact database may be unfamiliar territory.","fields":["months_in_role","new_in_role"]}
+{"lead":"t5","label":"invented","text":"How did your SOC 2 audit go?","fields":[]}
+{"lead":"t5","label":"invented","text":"Your keynote at RSA was the talk of my feed.","fields":[]}
+{"lead":"t5","label":"invented","text":"Since you switched to Apollo, have the match rates held up?","fields":[]}
+{"lead":"t5","label":"invented","text":"Before you brief the new channel partners, a tidy account list would help.","fields":[]}
+{"lead":"t5","label":"invented","text":"I know the team lost a couple of big renewals this autumn.","fields":[]}
+{"lead":"t5","label":"invented","text":"Now that the Austin office is up and running, you'll need local contacts.","fields":[]}
+{"lead":"t5","label":"invented","text":"It was good to read that a major bank signed up as a customer.","fields":[]}
+{"lead":"t5","label":"invented","text":"When your co-founder stepped back, did pipeline ownership land with you?","fields":[]}
+{"lead":"t5","label":"invented","text":"How is the plan to sell into healthcare coming along?","fields":[]}
+{"lead":"t5","label":"no_claim","text":"Each record comes back with a source and a date checked.","fields":[]}
+{"lead":"t5","label":"no_claim","text":"Forward me twenty names and judge the results yourself.","fields":[]}
+{"lead":"t5","label":"no_claim","text":"Security teams change jobs often, as do the people who sell to them.","fields":[]}
+{"lead":"t5","label":"no_claim","text":"Got ten minutes sometime after the holidays?","fields":[]}
+{"lead":"t5","label":"no_claim","text":"A simple \"not now\" is a perfectly good answer.","fields":[]}
+{"lead":"t5","label":"no_claim","text":"I'd wager most sales databases hold a few ghosts.","fields":[]}
+{"lead":"t5","label":"no_claim","text":"In case you ever expand abroad, we cover European contacts too.","fields":[]}
+{"lead":"t5","label":"no_claim","text":"What would a perfect prospect list look like to you?","fields":[]}
+{"lead":"t5","label":"no_claim","text":"Our last free sample took under 48 hours to turn around.","fields":[]}
+{"lead":"t5","label":"no_claim","text":"Cheers, and bye for now.","fields":[]}

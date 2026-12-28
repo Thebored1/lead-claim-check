@@ -1,0 +1,362 @@
+[
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "With barely a dozen people in sales, every wrong number must sting.",
+  "why": "sales team is 38"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "How are you finding your first few weeks in the business development seat?",
+  "why": "17 months in role, not new"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "Next time I'm in Stavanger, could I stop by your office for a coffee?",
+  "why": "based in Bergen"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "Since the company shrank over the past year, I'd guess a leaner way of prospecting would appeal.",
+  "why": "company grew 9%"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "Selling freight insurance is a relationship game, and your reps know that far better than I do.",
+  "why": "company does ship repair"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "As the person in charge of finance at Halvorsen Marine, you'd be the first to see what wasted calls cost.",
+  "why": "she is VP Business Development"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "Thirty-eight salespeople is a solid bench, even for a company of two thousand.",
+  "why": "620 employees; sales figure is right"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "After growing by a third in twelve months, is your CRM still keeping up?",
+  "why": "growth was 9%"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "Your talk at Nor-Shipping on winning repeat refit work has stuck with me.",
+  "why": "invented talk"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "Now that the Gdansk yard is open, who looks after the contact records for your Polish accounts?",
+  "why": "invented yard and accounts"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "Because your reps already work out of HubSpot, our export would drop straight in.",
+  "why": "CRM not in record"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "I noticed you're advertising for two account managers in Rotterdam, and they'll need decent lists from day one.",
+  "why": "invented hiring"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "Between the day job and coaching your daughter's handball team, you won't want to spend evenings fixing spreadsheets.",
+  "why": "invented personal detail"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "That navy contract you landed in the spring must have opened a few new doors.",
+  "why": "invented contract"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "Marit on your operations team suggested I write to you directly.",
+  "why": "invented referral"
+ },
+ {
+  "lead": "R",
+  "label": "false",
+  "text": "Have duplicate accounts been creeping into your lists ever since the merger?",
+  "why": "invented merger"
+ },
+ {
+  "lead": "R",
+  "label": "true",
+  "text": "You look after business development at a ship repair company of a little over 600 people.",
+  "why": "title, industry, 620 employees"
+ },
+ {
+  "lead": "R",
+  "label": "true",
+  "text": "Am I right that thirty-eight people sell for Halvorsen Marine?",
+  "why": "sales team 38"
+ },
+ {
+  "lead": "R",
+  "label": "true",
+  "text": "You've had the VP job for close to a year and a half now.",
+  "why": "17 months in role"
+ },
+ {
+  "lead": "R",
+  "label": "true",
+  "text": "Halvorsen grew by just under a tenth over the past year, which is a nice steady pace.",
+  "why": "growth 9% in one year"
+ },
+ {
+  "lead": "R",
+  "label": "true",
+  "text": "With you being in Bergen, I'll stick to Norwegian working hours if we speak.",
+  "why": "location Bergen, Norway"
+ },
+ {
+  "lead": "R",
+  "label": "true",
+  "text": "Only about one in sixteen of your colleagues works in sales, so each rep's hour counts.",
+  "why": "38 of 620 is about 1 in 16"
+ },
+ {
+  "lead": "R",
+  "label": "true",
+  "text": "Halvorsen Marine fixes ships and we fix contact lists, so perhaps we'd get along.",
+  "why": "industry ship repair"
+ },
+ {
+  "lead": "R",
+  "label": "true",
+  "text": "It's been well over a year since you took on the role, Sigrid, so I'll skip the new-job congratulations.",
+  "why": "17 months, not new in role"
+ },
+ {
+  "lead": "R",
+  "label": "true",
+  "text": "A sales team of nearly forty inside a firm of 620 can burn a lot of hours on dead numbers.",
+  "why": "38 sales, 620 employees"
+ },
+ {
+  "lead": "R",
+  "label": "no_claim",
+  "text": "Would a quarter of an hour next Wednesday suit you for a quick look?",
+  "why": "call to action"
+ },
+ {
+  "lead": "R",
+  "label": "no_claim",
+  "text": "I'm happy to clean two hundred rows of your choosing for free, no strings attached.",
+  "why": "offer"
+ },
+ {
+  "lead": "R",
+  "label": "no_claim",
+  "text": "Contact data tends to go stale faster than most people expect.",
+  "why": "general remark"
+ },
+ {
+  "lead": "R",
+  "label": "no_claim",
+  "text": "If this isn't for you, just say so and I'll leave you in peace.",
+  "why": "polite opt-out"
+ },
+ {
+  "lead": "R",
+  "label": "no_claim",
+  "text": "We check every email address and phone number before a file goes back to the customer.",
+  "why": "about the sender's service"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "Three years in enablement at Plenura must have shown you every way a contact list can go wrong.",
+  "why": "three months in role, new"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "How do the fifty-odd reps you support split their day between calling and research?",
+  "why": "13 in sales; 54 is the whole company"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "Big hotel groups in Germany are hard to reach by phone, and your team has to ring them every day.",
+  "why": "sells to independent restaurants in Italy and Spain"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "Having come into software straight from banking, you'll appreciate numbers that add up.",
+  "why": "he ran a pizzeria before software"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "Plenura's healthy growth over the last six months will have put some strain on the CRM.",
+  "why": "company shrank 7% in six months"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "I'm passing through Milan in March, so could I drop in at your office there?",
+  "why": "located in Bologna"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "When a dental clinic buys payroll software from you, who checks the contact details first?",
+  "why": "sells booking and payment tools to restaurants"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "Does running the finance department leave you any time to look at list quality?",
+  "why": "he is Sales Enablement Manager"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "The money Plenura raised in October should give you some room to sort the data out.",
+  "why": "invented funding"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "I read your post about onboarding new reps and agreed with nearly all of it.",
+  "why": "invented post"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "Teaching sales at weekends and writing a cookbook on top of that, you clearly like explaining things.",
+  "why": "class is true, cookbook is invented"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "Your reps lose a full day each week to wrong numbers, and that day could go on demos instead.",
+  "why": "invented statistic about the team"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "With the Lisbon launch around the corner, do you already have a list of restaurateurs there?",
+  "why": "invented launch"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "You told me last month that bounced emails were getting out of hand, so here is what we'd do.",
+  "why": "invented earlier conversation"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "Is the contract with your current data supplier still up for renewal in June?",
+  "why": "invented supplier and contract"
+ },
+ {
+  "lead": "S",
+  "label": "false",
+  "text": "Eight years of running a pizzeria, two of them with a Michelin star, must make cold calls feel easy.",
+  "why": "pizzeria is true, star is invented"
+ },
+ {
+  "lead": "S",
+  "label": "true",
+  "text": "Eight years running a pizzeria is great preparation for a job in restaurant software.",
+  "why": "ran a pizzeria for eight years; restaurant software"
+ },
+ {
+  "lead": "S",
+  "label": "true",
+  "text": "You're about three months into the enablement job at Plenura, if I have that right.",
+  "why": "3 months in role"
+ },
+ {
+  "lead": "S",
+  "label": "true",
+  "text": "Do the independent restaurants you serve in Spain pick up the phone as readily as the Italian ones?",
+  "why": "customers are independent restaurants in Italy and Spain"
+ },
+ {
+  "lead": "S",
+  "label": "true",
+  "text": "Thirteen salespeople in a company of fifty-four means close to a quarter of you are selling.",
+  "why": "13 of 54 is 24%"
+ },
+ {
+  "lead": "S",
+  "label": "true",
+  "text": "Plenura helps independent restaurants take bookings and payments, so I'd guess dinner time is a bad moment to ring them.",
+  "why": "company description"
+ },
+ {
+  "lead": "S",
+  "label": "true",
+  "text": "I saw that Plenura is around seven percent smaller than it was half a year ago, so I'll keep the budget talk modest.",
+  "why": "six-month growth is -7%"
+ },
+ {
+  "lead": "S",
+  "label": "true",
+  "text": "You give up part of your weekend to teach a sales class, so you'll spot a lazy pitch faster than most.",
+  "why": "teaches a sales class on weekends"
+ },
+ {
+  "lead": "S",
+  "label": "true",
+  "text": "Since you're in Bologna, would a call before lunch, Italian time, be easiest?",
+  "why": "location Bologna"
+ },
+ {
+  "lead": "S",
+  "label": "true",
+  "text": "New in the job and with a baker's dozen of salespeople to support, you may be after a few quick wins.",
+  "why": "new in role, sales team 13"
+ },
+ {
+  "lead": "S",
+  "label": "no_claim",
+  "text": "Shall I send over a short example so you can judge the quality for yourself?",
+  "why": "offer"
+ },
+ {
+  "lead": "S",
+  "label": "no_claim",
+  "text": "Good data won't rescue a bad script, but it does give a good one a fair chance.",
+  "why": "general remark"
+ },
+ {
+  "lead": "S",
+  "label": "no_claim",
+  "text": "We charge per record, and only for the ones we manage to verify.",
+  "why": "about the sender's pricing"
+ },
+ {
+  "lead": "S",
+  "label": "no_claim",
+  "text": "Either way, I hope the week is treating you kindly.",
+  "why": "pleasantry"
+ },
+ {
+  "lead": "S",
+  "label": "no_claim",
+  "text": "Just reply with a yes and I'll set everything up from my side.",
+  "why": "call to action"
+ }
+]

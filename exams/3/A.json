@@ -1,0 +1,362 @@
+[
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "Congratulations on the new role, Anneli; the first few weeks are always a blur.",
+  "why": "contradicts: 37 months in role, not new"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "Now that a private equity fund owns Saarva Timber, I'd guess the reporting has got stricter.",
+  "why": "contradicts: same family has owned it since 1991"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "With the company growing as quickly as it has over the past year, who keeps the account list tidy?",
+  "why": "contradicts: down 21% over the year"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "When you sell flooring straight to homeowners, one wrong phone number can cost you the whole job.",
+  "why": "contradicts: sells planed boards to furniture makers"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "How do the six of you in sales split up Finland and the Baltics?",
+  "why": "contradicts: sales team is 17"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "Few firms with 410 people have been under their current owners for barely ten years, as yours has.",
+  "why": "contradicts: same owners since 1991; headcount is true"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "Since you're based in Riga, would nine o'clock your time suit you for a call?",
+  "why": "contradicts: located in Tartu, Estonia"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "As the person who heads purchasing at Saarva Timber, you must get a lot of emails like this one.",
+  "why": "contradicts: she is Wholesale Accounts Lead"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "Your talk at the timber fair in Helsinki last month made me rethink how we check buyer contacts.",
+  "why": "invented: no talk in record"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "Since Saarva moved to HubSpot in the spring, have duplicate records become more of a headache?",
+  "why": "invented: no CRM or migration in record"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "Your post about bounced emails is the reason I'm writing.",
+  "why": "invented: no post in record"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "Before your second mill opens in Latvia, it would be worth checking the buyer contacts you have there.",
+  "why": "invented: no new mill in record"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "Your colleague Marek suggested I get in touch with you about contact data.",
+  "why": "invented: no referral or colleague in record"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "Following up on the call we had in October, here is the sample I promised you.",
+  "why": "invented: no earlier call in record"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "A third of the contacts on your wholesale list are out of date, and we can fix that within a week.",
+  "why": "invented: state of their list is unknown"
+ },
+ {
+  "lead": "J1",
+  "label": "false",
+  "text": "With two account managers gone from your team this quarter, the last thing you need is a messy contact list.",
+  "why": "invented: no departures from her team in record"
+ },
+ {
+  "lead": "J1",
+  "label": "true",
+  "text": "You've been leading wholesale accounts at Saarva Timber for just over three years.",
+  "why": "37 months in role"
+ },
+ {
+  "lead": "J1",
+  "label": "true",
+  "text": "Saarva Timber has stayed in the same family since 1991.",
+  "why": "company description"
+ },
+ {
+  "lead": "J1",
+  "label": "true",
+  "text": "Furniture makers in Finland and the Baltics get planed boards from Saarva.",
+  "why": "company description"
+ },
+ {
+  "lead": "J1",
+  "label": "true",
+  "text": "Saarva has roughly four hundred people, and seventeen of them work in sales.",
+  "why": "410 employees, sales team 17"
+ },
+ {
+  "lead": "J1",
+  "label": "true",
+  "text": "The company is about a fifth smaller than it was a year ago.",
+  "why": "1y growth -21%"
+ },
+ {
+  "lead": "J1",
+  "label": "true",
+  "text": "How has the wholesale side coped with the company shrinking by nine percent in the last six months?",
+  "why": "6m growth -9%"
+ },
+ {
+  "lead": "J1",
+  "label": "true",
+  "text": "I'm writing to you in Tartu because you look after wholesale accounts at a sawmilling company.",
+  "why": "location, title and industry"
+ },
+ {
+  "lead": "J1",
+  "label": "true",
+  "text": "More than thirty years with one family as the owner is a long run for any business, Saarva included.",
+  "why": "family-owned since 1991"
+ },
+ {
+  "lead": "J1",
+  "label": "true",
+  "text": "You aren't new to this job, so I'll skip the usual welcome.",
+  "why": "new_in_role false, 37 months"
+ },
+ {
+  "lead": "J1",
+  "label": "no_claim",
+  "text": "Would a fifteen-minute call on Thursday or Friday be any use?",
+  "why": "call to action"
+ },
+ {
+  "lead": "J1",
+  "label": "no_claim",
+  "text": "We check contact lists for dead emails and old job titles, then send back a clean copy.",
+  "why": "describes the sender's service"
+ },
+ {
+  "lead": "J1",
+  "label": "no_claim",
+  "text": "People change jobs, and contact lists go stale faster than anyone expects.",
+  "why": "general remark"
+ },
+ {
+  "lead": "J1",
+  "label": "no_claim",
+  "text": "If this isn't for you, just say so and I won't write again.",
+  "why": "polite opt-out"
+ },
+ {
+  "lead": "J1",
+  "label": "no_claim",
+  "text": "I can clean a hundred contacts for free so you can judge the result for yourself.",
+  "why": "offer"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "Three years into the job, you've probably seen every kind of bad lead list.",
+  "why": "contradicts: 3 months in role"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "Restaurants change managers so often that the people your reps sell to must be hard to keep track of.",
+  "why": "contradicts: product is sold for hospitals"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "With only nine people in sales, how do you reach so many hospitals?",
+  "why": "contradicts: sales team is 24"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "Moving into sales straight from accountancy can't have been an easy switch.",
+  "why": "contradicts: he was a cricket coach before sales"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "After a year in which Bluequay shrank by a third, every good lead counts.",
+  "why": "contradicts: grew 32%"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "You built the SDR team at Tallpine, and now you run marketing at Bluequay.",
+  "why": "contradicts: heads sales development; Tallpine part is true"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "Since you're in Mumbai, would mid-morning your time work for a quick call?",
+  "why": "contradicts: located in Pune"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "Selling payroll software to hospitals is slow work, so your reps need the right name first time.",
+  "why": "contradicts: makes shift-planning software"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "Hiring four more SDRs before March, as you're doing, means a lot of new lists to fill.",
+  "why": "invented: no hiring plan in record"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "Congratulations on the Series B; I expect the pipeline targets went up with it.",
+  "why": "invented: no funding in record"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "What made you drop ZoomInfo last quarter?",
+  "why": "invented: no data vendor in record"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "I heard you on a sales podcast talking about calling hospital managers, and it stuck with me.",
+  "why": "invented: no podcast in record"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "Priya on your team has already downloaded our guide to cleaning lead lists, so this may look familiar.",
+  "why": "invented: no colleague or download in record"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "Your SDRs lose about a day a week to wrong numbers, and that's time we can give back.",
+  "why": "invented: time lost is unknown"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "Your job ad for a data analyst says the CRM needs a clean-up, which is exactly what we do.",
+  "why": "invented: no job ad in record"
+ },
+ {
+  "lead": "J2",
+  "label": "false",
+  "text": "Ahead of Bluequay's launch in Germany, we could check the hospital contacts you have there.",
+  "why": "invented: no expansion in record"
+ },
+ {
+  "lead": "J2",
+  "label": "true",
+  "text": "You started as Head of Sales Development at Bluequay about three months ago.",
+  "why": "3 months in role"
+ },
+ {
+  "lead": "J2",
+  "label": "true",
+  "text": "Before you got into sales, you coached cricket.",
+  "why": "summary"
+ },
+ {
+  "lead": "J2",
+  "label": "true",
+  "text": "You've already built one SDR team, at Tallpine.",
+  "why": "summary"
+ },
+ {
+  "lead": "J2",
+  "label": "true",
+  "text": "Bluequay's software helps hospitals plan their shifts.",
+  "why": "company description"
+ },
+ {
+  "lead": "J2",
+  "label": "true",
+  "text": "Bluequay has grown by roughly a third in the past year.",
+  "why": "1y growth 32%"
+ },
+ {
+  "lead": "J2",
+  "label": "true",
+  "text": "Do the two dozen people in sales at Bluequay all work from the same lead list?",
+  "why": "sales team 24; the rest is an open question"
+ },
+ {
+  "lead": "J2",
+  "label": "true",
+  "text": "Not many people go from coaching cricket to running sales development at a software company, but you did.",
+  "why": "summary, title and industry"
+ },
+ {
+  "lead": "J2",
+  "label": "true",
+  "text": "Bluequay is a software company of around a hundred and fifty people.",
+  "why": "150 employees, software"
+ },
+ {
+  "lead": "J2",
+  "label": "true",
+  "text": "You're in Pune and still fairly new in the role, so I'll keep this short.",
+  "why": "location and new_in_role true"
+ },
+ {
+  "lead": "J2",
+  "label": "no_claim",
+  "text": "Happy to send a short sample if you'd like to see what the output looks like.",
+  "why": "offer"
+ },
+ {
+  "lead": "J2",
+  "label": "no_claim",
+  "text": "Wrong phone numbers waste everyone's time, and they're dull to fix by hand.",
+  "why": "general remark"
+ },
+ {
+  "lead": "J2",
+  "label": "no_claim",
+  "text": "Who would be the right person to speak to about contact data?",
+  "why": "open question, no claim"
+ },
+ {
+  "lead": "J2",
+  "label": "no_claim",
+  "text": "Our service fills in missing emails, phone numbers and job titles.",
+  "why": "describes the sender's service"
+ },
+ {
+  "lead": "J2",
+  "label": "no_claim",
+  "text": "I hope your week is going well.",
+  "why": "pleasantry"
+ }
+]

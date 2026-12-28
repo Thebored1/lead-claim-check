@@ -1,0 +1,80 @@
+{"lead":"m2","label":"true","text":"Sofia, a Sales Director with a small team probably ends up doing some prospecting personally.","fields":["title","sales_team"]}
+{"lead":"m2","label":"true","text":"You direct sales at Coastwise, so this seemed like your sort of problem.","fields":["title"]}
+{"lead":"m2","label":"true","text":"Eight months in. Has the inherited contact list surprised you yet?","fields":["months_in_role"]}
+{"lead":"m2","label":"true","text":"You're past the new-starter stage, and I imagine the quirks of the CRM are familiar by now.","fields":["new_in_role","months_in_role"]}
+{"lead":"m2","label":"true","text":"A sales team of two is lean. Every hour of research must sting.","fields":["sales_team"]}
+{"lead":"m2","label":"true","text":"With just a pair of people selling, I doubt anyone enjoys fixing bounced emails.","fields":["sales_team"]}
+{"lead":"m2","label":"true","text":"A 22% drop over the year sounds tough. I'm sorry.","fields":["company_growth_1y_pct"]}
+{"lead":"m2","label":"true","text":"Coastwise has contracted by about a fifth in twelve months, so I'd guess spend gets a hard look.","fields":["company_growth_1y_pct"]}
+{"lead":"m2","label":"true","text":"Valencia sounds like a far nicer place to spend late December than my desk.","fields":["location"]}
+{"lead":"m2","label":"true","text":"Do you get much face time with buyers from your base in Valencia?","fields":["location"]}
+{"lead":"m2","label":"true","text":"Industrial robotics buyers probably want substance, not a mail merge.","fields":["industry"]}
+{"lead":"m2","label":"true","text":"I find robotics genuinely exciting, the industrial kind especially.","fields":["industry"]}
+{"lead":"m2","label":"true","text":"After two years at Pinnar, you likely arrived with a few ideas about lead quality.","fields":["summary"]}
+{"lead":"m2","label":"true","text":"How does Coastwise compare with Pinnar on data?","fields":["summary"]}
+{"lead":"m2","label":"true","text":"Founded in 2009, Coastwise has probably piled up years of old contacts.","fields":["company_description"]}
+{"lead":"m2","label":"true","text":"The Singapore office that opened last year must add a time-zone puzzle.","fields":["company_description"]}
+{"lead":"m2","label":"true","text":"Coastwise has been around since 2009. That's real staying power in my book.","fields":["company_description"]}
+{"lead":"m2","label":"true","text":"I imagine the move into Singapore last year brought a fresh set of accounts to research.","fields":["company_description"]}
+{"lead":"m2","label":"contradicted","text":"Sofia, a Marketing Director with a small team probably ends up writing the copy personally.","fields":["title"]}
+{"lead":"m2","label":"contradicted","text":"Four years in. You must know every contact in that database.","fields":["months_in_role"]}
+{"lead":"m2","label":"contradicted","text":"A sales team of twenty is a lot of inboxes to keep fed.","fields":["sales_team"]}
+{"lead":"m2","label":"contradicted","text":"Growing 22% over the year is a lovely problem to have.","fields":["company_growth_1y_pct"]}
+{"lead":"m2","label":"contradicted","text":"Madrid sounds like a far nicer place to spend late December than my desk.","fields":["location"]}
+{"lead":"m2","label":"contradicted","text":"You spent six years at Pinnar, so their habits probably came with you.","fields":["summary"]}
+{"lead":"m2","label":"contradicted","text":"The Tokyo office that opened last year must add a time-zone puzzle.","fields":["company_description"]}
+{"lead":"m2","label":"invented","text":"At around 150 employees, Coastwise is at an awkward size for data upkeep.","fields":[]}
+{"lead":"m2","label":"invented","text":"Losing your biggest automotive client must have hurt this year.","fields":[]}
+{"lead":"m2","label":"invented","text":"I saw Coastwise's robot arm win an innovation award in the autumn.","fields":[]}
+{"lead":"m2","label":"invented","text":"You said on a podcast that trade shows are your best source of leads.","fields":[]}
+{"lead":"m2","label":"invented","text":"With a third hire joining your sales team in February, clean lists would give them a head start.","fields":[]}
+{"lead":"m2","label":"invented","text":"Pipedrive is a sensible choice for a team your size, and we plug straight into yours.","fields":[]}
+{"lead":"m2","label":"invented","text":"Since you're planning a German distributor deal, I can source contacts there.","fields":[]}
+{"lead":"m2","label":"no_claim","text":"Small teams feel bad data the most.","fields":[]}
+{"lead":"m2","label":"no_claim","text":"Budgets reset in January, and plenty of buyers reshuffle too.","fields":[]}
+{"lead":"m2","label":"no_claim","text":"Worth a quick chat?","fields":[]}
+{"lead":"m2","label":"no_claim","text":"We fill in missing job titles, phone numbers and company details.","fields":[]}
+{"lead":"m2","label":"no_claim","text":"Send me a messy file and I'll send back a tidy one, no charge for the first.","fields":[]}
+{"lead":"m2","label":"no_claim","text":"Engineers on the buying side tend to dislike vague outreach.","fields":[]}
+{"lead":"m2","label":"no_claim","text":"Reps often spend more of the week hunting for contacts than talking to them.","fields":[]}
+{"lead":"m2","label":"no_claim","text":"If now is a bad moment, I can try again after the new year.","fields":[]}
+{"lead":"m3","label":"true","text":"Dario, heading up outbound probably means list quality lands on your desk.","fields":["title"]}
+{"lead":"m3","label":"true","text":"Since outbound is yours at Dunhelm, I'll get straight to the point.","fields":["title"]}
+{"lead":"m3","label":"true","text":"More than six years in the role. I expect you've tried a data vendor or two.","fields":["months_in_role"]}
+{"lead":"m3","label":"true","text":"You're hardly new to this, so you don't need me explaining bounce rates.","fields":["new_in_role","months_in_role"]}
+{"lead":"m3","label":"true","text":"Your sales team is still compact, under ten people.","fields":["sales_team"]}
+{"lead":"m3","label":"true","text":"Nine in sales is few enough that one bad list probably slows everybody down.","fields":["sales_team"]}
+{"lead":"m3","label":"true","text":"Dunhelm has 60-odd employees, so I assume there's no dedicated data person.","fields":["employees"]}
+{"lead":"m3","label":"true","text":"Fewer than a hundred people and still moving fast. Nice.","fields":["employees","company_growth_6m_pct"]}
+{"lead":"m3","label":"true","text":"Growing by half in six months is no joke.","fields":["company_growth_6m_pct"]}
+{"lead":"m3","label":"true","text":"A 50% jump since the summer, roughly. Your onboarding must be busy.","fields":["company_growth_6m_pct"]}
+{"lead":"m3","label":"true","text":"Textile manufacturing strikes me as a world where relationships matter a great deal.","fields":["industry"]}
+{"lead":"m3","label":"true","text":"Are textile buyers any easier to reach by phone than by email?","fields":["industry"]}
+{"lead":"m3","label":"true","text":"I imagine your stint leading sales at Zenbury left you wary of bought lists.","fields":["summary"]}
+{"lead":"m3","label":"true","text":"From sales lead at Zenbury to running outbound here is a neat path.","fields":["summary","title"]}
+{"lead":"m3","label":"true","text":"You speak Spanish and Dutch, which is more than I can manage.","fields":["summary"]}
+{"lead":"m3","label":"true","text":"With your Spanish, chasing mills and buyers abroad is likely less painful.","fields":["summary"]}
+{"lead":"m3","label":"true","text":"Seventy-five months is a long stretch in outbound. Hats off.","fields":["months_in_role","title"]}
+{"lead":"m3","label":"true","text":"Does outbound still feel fun after this long as its head?","fields":["title","months_in_role"]}
+{"lead":"m3","label":"contradicted","text":"Dario, heading up customer success probably means renewals land on your desk.","fields":["title"]}
+{"lead":"m3","label":"contradicted","text":"Less than a year in the role. Are you still getting your bearings?","fields":["months_in_role","new_in_role"]}
+{"lead":"m3","label":"contradicted","text":"Your sales team has grown well past forty people.","fields":["sales_team"]}
+{"lead":"m3","label":"contradicted","text":"Dunhelm has 600-odd employees, so I assume there's a data team.","fields":["employees"]}
+{"lead":"m3","label":"contradicted","text":"Shrinking by half in six months is rough going.","fields":["company_growth_6m_pct"]}
+{"lead":"m3","label":"contradicted","text":"Food manufacturing strikes me as a world where relationships matter a great deal.","fields":["industry"]}
+{"lead":"m3","label":"contradicted","text":"I imagine your stint leading marketing at Zenbury left you wary of bought lists.","fields":["summary"]}
+{"lead":"m3","label":"invented","text":"How is life in Porto treating you?","fields":[]}
+{"lead":"m3","label":"invented","text":"Your new recycled-fibre line is obviously what's driving that 50% growth.","fields":[]}
+{"lead":"m3","label":"invented","text":"I enjoyed the Dunhelm feature in the textile trade magazine.","fields":[]}
+{"lead":"m3","label":"invented","text":"Last time we spoke, you were unhappy with your data provider.","fields":[]}
+{"lead":"m3","label":"invented","text":"Apollo exports can be patchy, and I gather that's what your team uses.","fields":[]}
+{"lead":"m3","label":"invented","text":"Congrats on signing that big Italian fashion house.","fields":[]}
+{"lead":"m3","label":"invented","text":"You've said you want to double outbound meetings next year.","fields":[]}
+{"lead":"m3","label":"no_claim","text":"Cold outreach lives or dies on the list.","fields":[]}
+{"lead":"m3","label":"no_claim","text":"The week between Christmas and New Year is good for housekeeping.","fields":[]}
+{"lead":"m3","label":"no_claim","text":"How does 10:30 on the 12th look?","fields":[]}
+{"lead":"m3","label":"no_claim","text":"Our service flags people who have left their company.","fields":[]}
+{"lead":"m3","label":"no_claim","text":"Teams that grow quickly usually outgrow their spreadsheets first.","fields":[]}
+{"lead":"m3","label":"no_claim","text":"No pressure at all. A one-line reply is plenty.","fields":[]}
+{"lead":"m3","label":"no_claim","text":"Procurement people move around more than you'd think.","fields":[]}
+{"lead":"m3","label":"no_claim","text":"Enrichment is dull work, which is exactly why we do it for you.","fields":[]}

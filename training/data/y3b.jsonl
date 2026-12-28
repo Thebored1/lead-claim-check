@@ -1,0 +1,80 @@
+{"lead":"m20","label":"true","text":"Top job, fresh chair — how's life as CEO so far?","fields":["title","new_in_role"]}
+{"lead":"m20","label":"true","text":"Three months in, you're probably still learning which spreadsheets to trust.","fields":["months_in_role"]}
+{"lead":"m20","label":"true","text":"Congrats on the new gig, Maeve.","fields":["new_in_role"]}
+{"lead":"m20","label":"true","text":"A sales team of twenty-two is plenty to keep fed.","fields":["sales_team"]}
+{"lead":"m20","label":"true","text":"Nearly six hundred people at Undertow — that's a big ship to steer.","fields":["employees"]}
+{"lead":"m20","label":"true","text":"Doubling in a year is wild. Hope you're getting some sleep!","fields":["company_growth_1y_pct"]}
+{"lead":"m20","label":"true","text":"Seoul's a heck of a base. I imagine the coffee alone keeps the reps going.","fields":["location"]}
+{"lead":"m20","label":"true","text":"Legal services buyers tend to be a careful bunch, so I'd guess accuracy matters a ton to you.","fields":["industry"]}
+{"lead":"m20","label":"true","text":"SDR to CEO? That's the glow-up every rep dreams about.","fields":["summary","title"]}
+{"lead":"m20","label":"true","text":"With your engineering training, you probably wince at sloppy data more than most.","fields":["summary"]}
+{"lead":"m20","label":"true","text":"Having started out as an SDR, you know exactly how much a dead phone number stings.","fields":["summary"]}
+{"lead":"m20","label":"true","text":"You're still pretty new at the helm, so maybe this lands at a good moment.","fields":["new_in_role"]}
+{"lead":"m20","label":"true","text":"Growth of a hundred percent over twelve months can leave the CRM gasping.","fields":["company_growth_1y_pct"]}
+{"lead":"m20","label":"true","text":"As the chief exec, you likely don't scrub lists yourself (I hope!).","fields":["title"]}
+{"lead":"m20","label":"true","text":"Around 570 staff and only a couple dozen in sales — curious how you split the prospecting.","fields":["employees","sales_team"]}
+{"lead":"m20","label":"true","text":"Running a legal services outfit in Seoul can't be a quiet life.","fields":["industry","location"]}
+{"lead":"m20","label":"true","text":"Engineer by training, seller by trade — neat combo.","fields":["summary"]}
+{"lead":"m20","label":"true","text":"One quarter down in the big seat. What's surprised you most?","fields":["months_in_role","title"]}
+{"lead":"m20","label":"contradicted","text":"Top job's old hat by now, I'm sure — you've had it for ages.","fields":["new_in_role","months_in_role"]}
+{"lead":"m20","label":"contradicted","text":"Two years in, you're probably sick of the same old spreadsheets.","fields":["months_in_role"]}
+{"lead":"m20","label":"contradicted","text":"A sales team of two hundred is plenty to keep fed.","fields":["sales_team"]}
+{"lead":"m20","label":"contradicted","text":"Forty-odd people at Undertow — cozy crew!","fields":["employees"]}
+{"lead":"m20","label":"contradicted","text":"Holding flat for a whole year isn't the worst thing in this climate, I'd say.","fields":["company_growth_1y_pct"]}
+{"lead":"m20","label":"contradicted","text":"Tokyo's a heck of a base, and the late-night ramen can't hurt.","fields":["location"]}
+{"lead":"m20","label":"contradicted","text":"Trained as a lawyer, you probably read the fine print on every data vendor.","fields":["summary"]}
+{"lead":"m20","label":"invented","text":"That interview you gave about AI in law firms really stuck with me.","fields":[]}
+{"lead":"m20","label":"invented","text":"Doubling after your Series C — love to see it.","fields":[]}
+{"lead":"m20","label":"invented","text":"I hear Undertow just landed one of the big conglomerates as a client. Huge.","fields":[]}
+{"lead":"m20","label":"invented","text":"Congrats on the Legal Innovator of the Year nod!","fields":[]}
+{"lead":"m20","label":"invented","text":"Since your first move as CEO was rolling out Pipedrive, timing's perfect.","fields":[]}
+{"lead":"m20","label":"invented","text":"You've said you want a Singapore office up and running by summer, so let's get the contacts ready.","fields":[]}
+{"lead":"m20","label":"invented","text":"Sounds like the old database has been giving your reps grief, from what you posted.","fields":[]}
+{"lead":"m20","label":"no_claim","text":"Most CEOs I email would rather chew glass than audit a contact list.","fields":[]}
+{"lead":"m20","label":"no_claim","text":"Bad data is like a slow leak — you don't notice till you're riding on the rim.","fields":[]}
+{"lead":"m20","label":"no_claim","text":"Can I grab a quick slot next week?","fields":[]}
+{"lead":"m20","label":"no_claim","text":"With budgets resetting, lots of folks are kicking the tires on their data.","fields":[]}
+{"lead":"m20","label":"no_claim","text":"We plug the gaps: emails, direct dials, job changes, the works.","fields":[]}
+{"lead":"m20","label":"no_claim","text":"Cold outreach only works if it actually reaches somebody.","fields":[]}
+{"lead":"m20","label":"no_claim","text":"Not your wheelhouse? Feel free to point me to whoever owns it.","fields":[]}
+{"lead":"m20","label":"no_claim","text":"A new year's a handy excuse to tidy house.","fields":[]}
+{"lead":"m21","label":"true","text":"Leading sales development, you live and die by the quality of your lists, I'd bet.","fields":["title"]}
+{"lead":"m21","label":"true","text":"Fifty-five sellers — that's a whole lot of dialing.","fields":["sales_team"]}
+{"lead":"m21","label":"true","text":"At 550-ish people, Vellum's big enough for records to get messy in a hurry.","fields":["employees"]}
+{"lead":"m21","label":"true","text":"Down nine percent over the year but up eight in the last six months? Looks like the tide's turning.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"m21","label":"true","text":"I know the past twelve months saw some shrinkage, which probably means every lead has to pull its weight.","fields":["company_growth_1y_pct"]}
+{"lead":"m21","label":"true","text":"Nice bounce over the last half year, by the way.","fields":["company_growth_6m_pct"]}
+{"lead":"m21","label":"true","text":"How's Mumbai? Traffic still eating half your day, I imagine.","fields":["location"]}
+{"lead":"m21","label":"true","text":"Cybersecurity buyers are a skeptical crowd — one wrong detail and you're toast.","fields":["industry"]}
+{"lead":"m21","label":"true","text":"Juggling a team across four markets must make data consistency a real headache.","fields":["summary"]}
+{"lead":"m21","label":"true","text":"Fellow outbound nerd here, so I'm tickled you host a podcast on it.","fields":["summary"]}
+{"lead":"m21","label":"true","text":"Vellum's been around since '86 — that's some staying power.","fields":["company_description"]}
+{"lead":"m21","label":"true","text":"That Milan office opening last year probably added a fresh batch of accounts to wrangle.","fields":["company_description"]}
+{"lead":"m21","label":"true","text":"Umar, when you're head of SDR, who gets the blame for a bounce? Asking for a friend.","fields":["title"]}
+{"lead":"m21","label":"true","text":"Bet a few decades of history since the 1986 founding left some dusty records somewhere.","fields":["company_description"]}
+{"lead":"m21","label":"true","text":"Between the podcast and running the SDR org, your calendar must be a zoo.","fields":["summary","title"]}
+{"lead":"m21","label":"true","text":"Selling security from Mumbai into who knows how many inboxes — tough gig.","fields":["industry","location"]}
+{"lead":"m21","label":"true","text":"A floor of fifty-plus reps can chew through contacts like popcorn.","fields":["sales_team"]}
+{"lead":"m21","label":"true","text":"Over five hundred employees and a security product: I'd guess procurement's picky about vendors.","fields":["employees","industry"]}
+{"lead":"m21","label":"contradicted","text":"Leading customer support, you live and die by the quality of your records, I'd bet.","fields":["title"]}
+{"lead":"m21","label":"contradicted","text":"Five sellers — every dial counts when you're that lean.","fields":["sales_team"]}
+{"lead":"m21","label":"contradicted","text":"Up nine percent over the past year? Love that for you.","fields":["company_growth_1y_pct"]}
+{"lead":"m21","label":"contradicted","text":"How's Bangalore? Monsoon's long gone by now, I imagine.","fields":["location"]}
+{"lead":"m21","label":"contradicted","text":"Juggling a team across a dozen markets must make consistency a real headache.","fields":["summary"]}
+{"lead":"m21","label":"contradicted","text":"Vellum only got going in 2019, so I'd guess your records are still fairly fresh.","fields":["company_description"]}
+{"lead":"m21","label":"contradicted","text":"That Madrid office opening last year probably added a fresh batch of accounts to wrangle.","fields":["company_description"]}
+{"lead":"m21","label":"invented","text":"Your episode with a Gartner analyst was a banger.","fields":[]}
+{"lead":"m21","label":"invented","text":"Two years running the SDR team, you've clearly built something solid.","fields":[]}
+{"lead":"m21","label":"invented","text":"Caught your talk at SaaStr — the bit on call openers was gold.","fields":[]}
+{"lead":"m21","label":"invented","text":"Is the eight percent rebound coming from that new zero-trust product?","fields":[]}
+{"lead":"m21","label":"invented","text":"Saw you're trialling Apollo, so I figured I'd jump in before you sign.","fields":[]}
+{"lead":"m21","label":"invented","text":"Props on Vellum's spot in the latest Forrester Wave.","fields":[]}
+{"lead":"m21","label":"invented","text":"With that big bank coming on board, your reps must be buzzing.","fields":[]}
+{"lead":"m21","label":"no_claim","text":"SDR teams tend to lose hours every week just hunting for the right number.","fields":[]}
+{"lead":"m21","label":"no_claim","text":"Gatekeepers aren't getting any friendlier.","fields":[]}
+{"lead":"m21","label":"no_claim","text":"Want me to send a before-and-after on a sample batch?","fields":[]}
+{"lead":"m21","label":"no_claim","text":"End of December is dead quiet for dials, so it's prime cleanup time.","fields":[]}
+{"lead":"m21","label":"no_claim","text":"Reps hit their stride when they trust what's on the screen.","fields":[]}
+{"lead":"m21","label":"no_claim","text":"I'll keep it short — no forty-slide deck, promise.","fields":[]}
+{"lead":"m21","label":"no_claim","text":"Spray-and-pray is on its last legs, if you ask me.","fields":[]}
+{"lead":"m21","label":"no_claim","text":"Is Friday any good, or are you already checked out for the holidays?","fields":[]}

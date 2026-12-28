@@ -1,0 +1,80 @@
+{"lead":"n6","label":"true","text":"Blimey, Bruno, Vectis has swelled by about three quarters in six months. How are you keeping up?","fields":["company_growth_6m_pct"]}
+{"lead":"n6","label":"true","text":"Growing that fast over half a year must feel like a bit of a whirlwind, no?","fields":["company_growth_6m_pct"]}
+{"lead":"n6","label":"true","text":"You're a good deal bigger than you were six months back, so is the contact data holding up?","fields":["company_growth_6m_pct"]}
+{"lead":"n6","label":"true","text":"Well over half as big again in just six months. Wild!","fields":["company_growth_6m_pct"]}
+{"lead":"n6","label":"true","text":"With just a handful of people in sales, who on earth gets stuck tidying the lists?","fields":["sales_team"]}
+{"lead":"n6","label":"true","text":"Getting on for ninety people now, eh?","fields":["employees"]}
+{"lead":"n6","label":"true","text":"Vectis has been in the family for over forty years, which is no small feat.","fields":["company_description"]}
+{"lead":"n6","label":"true","text":"How's life in the Italian capital treating you?","fields":["location"]}
+{"lead":"n6","label":"true","text":"I don't get to chat with many Italy-based marketers, so humour me for thirty seconds?","fields":["location","title"]}
+{"lead":"n6","label":"true","text":"As the person steering marketing at Vectis, do duff contact records ever land on your desk?","fields":["title"]}
+{"lead":"n6","label":"true","text":"Travel bookings are your bread and butter, right?","fields":["industry"]}
+{"lead":"n6","label":"true","text":"A three-person sales crew can't afford to waste Monday mornings on bounced emails, can it?","fields":["sales_team"]}
+{"lead":"n6","label":"contradicted","text":"As Chief Revenue Officer, you'll care about what's clogging the pipeline, won't you?","fields":["title"]}
+{"lead":"n6","label":"contradicted","text":"Running sales at Vectis, how much of your week goes on list admin?","fields":["title"]}
+{"lead":"n6","label":"contradicted","text":"Since you head up marketing operations rather than the whole marketing shebang, I'll keep this narrow.","fields":["title"]}
+{"lead":"n6","label":"contradicted","text":"Things have been pretty flat at Vectis these past six months, so maybe now's a calm time to tidy up?","fields":["company_growth_6m_pct"]}
+{"lead":"n6","label":"contradicted","text":"Shrinking is never fun. Is the leaner Vectis of the last half-year feeling the pinch?","fields":["company_growth_6m_pct"]}
+{"lead":"n6","label":"contradicted","text":"You've only crept up a smidge over the past six months, haven't you?","fields":["company_growth_6m_pct"]}
+{"lead":"n6","label":"contradicted","text":"How do you keep a sprawling army of sales reps singing from the same spreadsheet?","fields":["sales_team"]}
+{"lead":"n6","label":"contradicted","text":"At a corporate behemoth with thousands on the payroll, I bet data gets messy.","fields":["employees"]}
+{"lead":"n6","label":"contradicted","text":"Fancy a chat about how insurance firms like yours handle stale leads?","fields":["industry"]}
+{"lead":"n6","label":"contradicted","text":"Any chance you're free for a coffee next time I'm passing through your Madrid office, seeing as you're based there?","fields":["location"]}
+{"lead":"n6","label":"contradicted","text":"For a business that only got going a couple of years ago, you've made a fair bit of noise!","fields":["company_description"]}
+{"lead":"n6","label":"invented","text":"As CMO in Rome, you've probably got your hands full with the rebrand, haven't you?","fields":[]}
+{"lead":"n6","label":"invented","text":"Congrats on the Series B! Growing by three quarters in six months is no joke.","fields":[]}
+{"lead":"n6","label":"invented","text":"I spotted that Vectis is hiring sales staff to crack the German market. Exciting stuff?","fields":[]}
+{"lead":"n6","label":"invented","text":"Your HubSpot migration can't be much fun with only three people in sales.","fields":[]}
+{"lead":"n6","label":"invented","text":"Loved your conference talk, Bruno, and it got me wondering how a travel booking firm sources its leads.","fields":[]}
+{"lead":"n6","label":"invented","text":"A family business since 1982, now run by the founder's grandson: how lovely is that?","fields":[]}
+{"lead":"n6","label":"invented","text":"Is the new mobile app what's behind your 75% jump in six months?","fields":[]}
+{"lead":"n6","label":"invented","text":"You joined Vectis from a big airline and now lead marketing there, so you know the booking world inside out.","fields":[]}
+{"lead":"n6","label":"invented","text":"With 88 people and a shiny new office by the Colosseum, things must be buzzing.","fields":[]}
+{"lead":"n6","label":"no_claim","text":"Listwright takes your Sales Navigator searches and hands back a tidy, deduplicated list.","fields":[]}
+{"lead":"n6","label":"no_claim","text":"We built Pruno so nobody has to scrub a CSV by hand ever again.","fields":[]}
+{"lead":"n6","label":"no_claim","text":"Ever wished Excel would just fix the typos itself? Sievely does more or less that.","fields":[]}
+{"lead":"n6","label":"no_claim","text":"Our tool, Burnishly, tops up missing job titles and emails before anything reaches HubSpot.","fields":[]}
+{"lead":"n6","label":"no_claim","text":"Quick question about list building","fields":[]}
+{"lead":"n6","label":"no_claim","text":"Worth a ten-minute natter, or shall I leave you in peace?","fields":[]}
+{"lead":"n6","label":"no_claim","text":"Dirty data is the gift that keeps on giving, isn't it?","fields":[]}
+{"lead":"n6","label":"no_claim","text":"Cheers, and have a cracking week!","fields":[]}
+{"lead":"n7","label":"true","text":"Esther, Oriel has more than doubled over the past year. How's your head?","fields":["company_growth_1y_pct"]}
+{"lead":"n7","label":"true","text":"I see headcount has dipped a touch in the last six months. Is everyone stretching to cover?","fields":["company_growth_6m_pct"]}
+{"lead":"n7","label":"true","text":"Over twelve months you've shot up like a weed, well past twice the size.","fields":["company_growth_1y_pct"]}
+{"lead":"n7","label":"true","text":"Slightly slimmer than half a year ago, but miles bigger than a year ago. Quite the ride?","fields":["company_growth_6m_pct","company_growth_1y_pct"]}
+{"lead":"n7","label":"true","text":"A dozen or so sellers is a lot of inboxes to keep fed, isn't it?","fields":["sales_team"]}
+{"lead":"n7","label":"true","text":"More than three years in the hot seat! What's the one chore you'd happily bin?","fields":["months_in_role"]}
+{"lead":"n7","label":"true","text":"Oriel's knocking on the door of a hundred staff, so list hygiene starts to matter.","fields":["employees"]}
+{"lead":"n7","label":"true","text":"What's it like running a sales floor in the Canadian capital?","fields":["location","title"]}
+{"lead":"n7","label":"true","text":"Being up in Canada, do you find half your prospect lists are built for somewhere else?","fields":["location"]}
+{"lead":"n7","label":"true","text":"You run outbound, so bounced emails are probably the bane of your life?","fields":["title"]}
+{"lead":"n7","label":"true","text":"Once a teacher, now leading a team that goes out and drums up business. Great switch!","fields":["summary","title"]}
+{"lead":"n7","label":"true","text":"How do folks in the legal world take to a cold email these days?","fields":["industry"]}
+{"lead":"n7","label":"contradicted","text":"Heading up the inbound crew, you must be swamped with demo requests, right?","fields":["title"]}
+{"lead":"n7","label":"contradicted","text":"Thought a marketing team lead like you might have views on list quality.","fields":["title"]}
+{"lead":"n7","label":"contradicted","text":"As the person leading customer success at Oriel, what keeps your clients sticking around?","fields":["title"]}
+{"lead":"n7","label":"contradicted","text":"Oriel's barely budged in size over the past year, hasn't it?","fields":["company_growth_1y_pct"]}
+{"lead":"n7","label":"contradicted","text":"You've ballooned over the last six months, so where are all the new faces sitting?","fields":["company_growth_6m_pct"]}
+{"lead":"n7","label":"contradicted","text":"A rough year, with the company getting smaller over those twelve months. Are you holding up okay?","fields":["company_growth_1y_pct"]}
+{"lead":"n7","label":"contradicted","text":"Is it lonely being a one-woman sales department, or do you like the quiet?","fields":["sales_team"]}
+{"lead":"n7","label":"contradicted","text":"With many thousands of employees, Oriel can't be easy to steer.","fields":["employees"]}
+{"lead":"n7","label":"contradicted","text":"I've been meaning to ask how things are going for you down in Australia.","fields":["location"]}
+{"lead":"n7","label":"contradicted","text":"Selling for a logistics outfit can't be a walk in the park, can it?","fields":["industry"]}
+{"lead":"n7","label":"contradicted","text":"Still finding your feet, just a few weeks into the team lead gig?","fields":["months_in_role","new_in_role"]}
+{"lead":"n7","label":"invented","text":"As Outbound Team Lead in Ottawa, you're no doubt knee-deep in the CRM switchover.","fields":[]}
+{"lead":"n7","label":"invented","text":"Your 140% growth over the year, driven by the new compliance service, is seriously impressive.","fields":[]}
+{"lead":"n7","label":"invented","text":"You built the partner programme from scratch and it now brings in half your revenue, doesn't it?","fields":[]}
+{"lead":"n7","label":"invented","text":"Do your years as a maths teacher help when you're coaching reps?","fields":[]}
+{"lead":"n7","label":"invented","text":"Word is you're expanding into Boston, and with Oriel hiring salespeople I can believe it.","fields":[]}
+{"lead":"n7","label":"invented","text":"Saw your post moaning about Sales Navigator. Thirteen reps all wrestling with it must sting!","fields":[]}
+{"lead":"n7","label":"invented","text":"After the merger, how is a legal services firm of ninety keeping its contacts straight?","fields":[]}
+{"lead":"n7","label":"invented","text":"Family-owned since 2003 and just named a top local employer, eh? Nice one.","fields":[]}
+{"lead":"n7","label":"invented","text":"I hear your reps each send a few hundred emails a day. With thirteen of them, that's a mountain!","fields":[]}
+{"lead":"n7","label":"no_claim","text":"Fernlist pulls contacts from LinkedIn and sorts out the mess before you even see it.","fields":[]}
+{"lead":"n7","label":"no_claim","text":"Fancy letting Gleanfox do the boring copy-and-paste into Excel for you?","fields":[]}
+{"lead":"n7","label":"no_claim","text":"I'm the one behind Tidewash, a little service that freshens up stale HubSpot records.","fields":[]}
+{"lead":"n7","label":"no_claim","text":"Send Quillsort a grubby CSV and it comes back sparkling.","fields":[]}
+{"lead":"n7","label":"no_claim","text":"Are your lists lying to you?","fields":[]}
+{"lead":"n7","label":"no_claim","text":"Happy to clean a sample batch for free if you're curious.","fields":[]}
+{"lead":"n7","label":"no_claim","text":"No worries at all if the timing's rubbish. Just say the word.","fields":[]}
+{"lead":"n7","label":"no_claim","text":"All the best from a fellow spreadsheet sufferer","fields":[]}

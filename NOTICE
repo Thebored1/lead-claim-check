@@ -1,0 +1,7 @@
+lead-claim-check
+Copyright 2026 Nitesh Sharma
+
+model/model.onnx is a modified version of mixedbread-ai/mxbai-rerank-xsmall-v1
+(https://huggingface.co/mixedbread-ai/mxbai-rerank-xsmall-v1), Apache License 2.0.
+Changes: fine-tuned with a new four-way output, vocabulary cut from 128,100 to 36,458 entries,
+weights stored in 8 bits.

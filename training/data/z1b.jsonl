@@ -1,0 +1,80 @@
+{"lead":"k8","label":"true","text":"Zoltan, congratulations on your first month or so as Partnerships Director at Ironwood.","fields":["months_in_role","title","company"]}
+{"lead":"k8","label":"true","text":"A team spread over four markets, sixty-odd of them in sales, must generate a lot of contact records.","fields":["summary","sales_team"]}
+{"lead":"k8","label":"true","text":"Ironwood imports wine and sells mainly through resellers, correct?","fields":["industry","company_description"]}
+{"lead":"k8","label":"true","text":"You host a podcast on outbound sales and you're also brand new in the director's chair, so I'll be brief.","fields":["summary","new_in_role","title"]}
+{"lead":"k8","label":"true","text":"After the 2025 Series A, a slight dip in headcount over six months is hardly unheard of.","fields":["company_description","company_growth_6m_pct"]}
+{"lead":"k8","label":"true","text":"Based in Malm\u00f6 and roughly four hundred strong, Ironwood has plenty of reseller contacts to keep straight.","fields":["location","employees","company_description"]}
+{"lead":"k8","label":"true","text":"Since much of your revenue runs through resellers, a partnerships director probably inherits a tangle of contacts.","fields":["company_description","title"]}
+{"lead":"k8","label":"true","text":"Headcount is down a few percent on half a year ago, though Ironwood still has just over 400 people.","fields":["company_growth_6m_pct","employees"]}
+{"lead":"k8","label":"true","text":"Am I right that you lead people in four markets from a base in Malm\u00f6?","fields":["summary","location"]}
+{"lead":"k8","label":"true","text":"Few wine importers can say their partnerships lead also runs a sales podcast.","fields":["industry","title","summary"]}
+{"lead":"k8","label":"contradicted","text":"Zoltan, congratulations on your first two years as Partnerships Director at Ironwood.","fields":["months_in_role"]}
+{"lead":"k8","label":"contradicted","text":"A team spread over nine markets, sixty-odd of them in sales, must generate a lot of contact records.","fields":["summary"]}
+{"lead":"k8","label":"contradicted","text":"Ironwood imports wine and sells mainly direct to drinkers, correct?","fields":["company_description"]}
+{"lead":"k8","label":"contradicted","text":"You host a podcast on inbound marketing and you're also brand new in the director's chair, so I'll be brief.","fields":["summary"]}
+{"lead":"k8","label":"contradicted","text":"After the 2025 Series B, a slight dip in headcount over six months is hardly unheard of.","fields":["company_description"]}
+{"lead":"k8","label":"contradicted","text":"Based in Gothenburg and roughly four hundred strong, Ironwood has plenty of reseller contacts to keep straight.","fields":["location"]}
+{"lead":"k8","label":"contradicted","text":"Ironwood has been adding people steadily these past six months, so your podcast listeners may be hearing from new colleagues.","fields":["company_growth_6m_pct"]}
+{"lead":"k8","label":"contradicted","text":"Running sales operations for a wine importer, in your very first weeks, sounds like a lot at once.","fields":["title"]}
+{"lead":"k8","label":"contradicted","text":"How's the craft beer import trade treating a new partnerships director?","fields":["industry"]}
+{"lead":"k8","label":"contradicted","text":"With only six people selling across your four markets, each contact has to count.","fields":["sales_team"]}
+{"lead":"k8","label":"contradicted","text":"Ironwood's forty or so employees and their resellers probably share one overworked spreadsheet.","fields":["employees"]}
+{"lead":"k8","label":"invented","text":"Your recent podcast episode with a Danish distributor had a great bit on follow-ups.","fields":[]}
+{"lead":"k8","label":"invented","text":"Now that the Series A money is funding a Berlin office, will your contact list double?","fields":[]}
+{"lead":"k8","label":"invented","text":"As you settle in, I gather auditing the reseller database is top of your hundred-day plan.","fields":[]}
+{"lead":"k8","label":"invented","text":"Before you choose between Pipedrive and your old CRM, let's look at the data going in.","fields":[]}
+{"lead":"k8","label":"invented","text":"Since your vineyard tie-ups in Portugal began, the four markets must feel busier.","fields":[]}
+{"lead":"k8","label":"invented","text":"Congratulations on being promoted from within to Partnerships Director last month.","fields":[]}
+{"lead":"k8","label":"invented","text":"How did the Stockholm trade fair go for your sixty-one sellers?","fields":[]}
+{"lead":"k8","label":"invented","text":"Losing that big reseller can't have made your first month in Malm\u00f6 any easier.","fields":[]}
+{"lead":"k8","label":"invented","text":"You told an interviewer that messy partner data is Ironwood's biggest drag.","fields":[]}
+{"lead":"k8","label":"no_claim","text":"We match reseller contacts against company registers and remove the duplicates.","fields":[]}
+{"lead":"k8","label":"no_claim","text":"The first ninety days in any role tend to fly by.","fields":[]}
+{"lead":"k8","label":"no_claim","text":"Happy to work around your diary; mornings or afternoons both suit me.","fields":[]}
+{"lead":"k8","label":"no_claim","text":"Partner lists often decay faster than anyone expects.","fields":[]}
+{"lead":"k8","label":"no_claim","text":"If you ever start selling into a fifth country, we cover most of Europe.","fields":[]}
+{"lead":"k8","label":"no_claim","text":"Just say stop and you won't hear from me again.","fields":[]}
+{"lead":"k8","label":"no_claim","text":"Could a sample of 200 records show you whether this is worth your while?","fields":[]}
+{"lead":"k8","label":"no_claim","text":"I suspect spreadsheets from partners rarely arrive in the same format twice.","fields":[]}
+{"lead":"k8","label":"no_claim","text":"Good data won't close deals, but bad data certainly loses some.","fields":[]}
+{"lead":"k8","label":"no_claim","text":"Cheers, and here's to a smooth quarter.","fields":[]}
+{"lead":"k9","label":"true","text":"Fabian, you've spent a bit over two years as VP Growth at Jasperson.","fields":["months_in_role","title","company"]}
+{"lead":"k9","label":"true","text":"Around forty customers spread across nine countries is a focused book for an industrial robotics firm.","fields":["company_description","industry"]}
+{"lead":"k9","label":"true","text":"You led sales at Mosswell before this and speak Spanish and Dutch, which surely helps abroad.","fields":["summary"]}
+{"lead":"k9","label":"true","text":"Jasperson, a team of about forty in Graz, grew modestly over the past year.","fields":["employees","location","company_growth_1y_pct"]}
+{"lead":"k9","label":"true","text":"Is it right that headcount rose around six percent while you've been steering growth from Graz?","fields":["company_growth_1y_pct","title","location"]}
+{"lead":"k9","label":"true","text":"Robotics buyers in nine countries and a VP who speaks Dutch: a handy combination, I'd say.","fields":["industry","company_description","summary"]}
+{"lead":"k9","label":"true","text":"Having run sales at Mosswell, you'll know that 42 people can't all spend evenings fixing contact lists.","fields":["summary","employees"]}
+{"lead":"k9","label":"true","text":"Twenty-six months into the job, with customers in nine countries to think about, list upkeep can slip.","fields":["months_in_role","company_description"]}
+{"lead":"k9","label":"true","text":"As a Graz company of fewer than fifty people, you probably don't have a dedicated data team.","fields":["location","employees"]}
+{"lead":"k9","label":"true","text":"Your path from leading sales at Mosswell to heading growth in industrial robotics caught my eye.","fields":["summary","title","industry"]}
+{"lead":"k9","label":"contradicted","text":"Fabian, you've spent a bit over six months as VP Growth at Jasperson.","fields":["months_in_role"]}
+{"lead":"k9","label":"contradicted","text":"Around four hundred customers spread across nine countries is a big book for an industrial robotics firm.","fields":["company_description"]}
+{"lead":"k9","label":"contradicted","text":"You led sales at Mosswell before this and speak French and Dutch, which surely helps abroad.","fields":["summary"]}
+{"lead":"k9","label":"contradicted","text":"Jasperson, a team of about forty in Vienna, grew modestly over the past year.","fields":["location"]}
+{"lead":"k9","label":"contradicted","text":"Is it right that headcount fell around six percent while you've been steering growth from Graz?","fields":["company_growth_1y_pct"]}
+{"lead":"k9","label":"contradicted","text":"Robotics buyers in thirty countries and a VP who speaks Dutch: a handy combination, I'd say.","fields":["company_description"]}
+{"lead":"k9","label":"contradicted","text":"Your jump from running marketing at Mosswell into robotics must have meant learning a new buyer.","fields":["summary"]}
+{"lead":"k9","label":"contradicted","text":"Medical devices are a careful sale, especially with customers in nine countries.","fields":["industry"]}
+{"lead":"k9","label":"contradicted","text":"As VP Finance of a 42-person firm, you probably see what bad data costs.","fields":["title"]}
+{"lead":"k9","label":"contradicted","text":"With some 420 colleagues in Graz, someone must be drowning in duplicate contacts.","fields":["employees"]}
+{"lead":"k9","label":"contradicted","text":"Being new to the VP role, you might welcome a tidy list for those nine countries.","fields":["new_in_role","months_in_role"]}
+{"lead":"k9","label":"invented","text":"How are your eight sales reps coping with customers in nine countries?","fields":[]}
+{"lead":"k9","label":"invented","text":"Your keynote on cobots in Munich was a treat, especially the Dutch aside.","fields":[]}
+{"lead":"k9","label":"invented","text":"Since Jasperson opened its Rotterdam office, has your Dutch been getting a workout?","fields":[]}
+{"lead":"k9","label":"invented","text":"Now that you're targeting automotive suppliers, a fresh Graz-built prospect list would help.","fields":[]}
+{"lead":"k9","label":"invented","text":"Before you hire that second growth marketer, try cleaning what's already in your CRM.","fields":[]}
+{"lead":"k9","label":"invented","text":"I saw that Mosswell is now one of your forty customers; nice way to keep in touch.","fields":[]}
+{"lead":"k9","label":"invented","text":"Congratulations on the funding round, which a 42-person robotics team will surely put to work.","fields":[]}
+{"lead":"k9","label":"invented","text":"Your partner in Madrid said Spanish leads have been bouncing a lot.","fields":[]}
+{"lead":"k9","label":"invented","text":"Planning to enter the US next year will stretch any VP Growth's contact data.","fields":[]}
+{"lead":"k9","label":"no_claim","text":"I help sales teams find the right engineer or buyer inside a target account.","fields":[]}
+{"lead":"k9","label":"no_claim","text":"People change jobs constantly, and their old inboxes quietly go dead.","fields":[]}
+{"lead":"k9","label":"no_claim","text":"Fancy a short call, say twenty minutes, in January?","fields":[]}
+{"lead":"k9","label":"no_claim","text":"My guess is that long sales cycles make stale contacts extra painful.","fields":[]}
+{"lead":"k9","label":"no_claim","text":"If one of your customers ever merges with another, we can help untangle the records.","fields":[]}
+{"lead":"k9","label":"no_claim","text":"Feel free to forward this to whoever owns your CRM.","fields":[]}
+{"lead":"k9","label":"no_claim","text":"We've built the service so that a spreadsheet upload is all it takes.","fields":[]}
+{"lead":"k9","label":"no_claim","text":"What would make a prospect list genuinely useful to you?","fields":[]}
+{"lead":"k9","label":"no_claim","text":"Either way, I wish you a restful weekend.","fields":[]}
+{"lead":"k9","label":"no_claim","text":"Selling machines is hard enough without guessing who signs the purchase order.","fields":[]}

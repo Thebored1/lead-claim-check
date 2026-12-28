@@ -1,0 +1,32 @@
+{
+ "J1": {
+  "id": "51",
+  "first_name": "Anneli",
+  "company": "Saarva Timber",
+  "title": "Wholesale Accounts Lead",
+  "employees": 410,
+  "sales_team": 17,
+  "company_growth_6m_pct": -9,
+  "company_growth_1y_pct": -21,
+  "months_in_role": 37,
+  "new_in_role": false,
+  "location": "Tartu, Estonia",
+  "industry": "sawmilling",
+  "company_description": "Saarva Timber supplies planed boards to furniture makers in the Baltics and Finland. It has been owned by the same family since 1991."
+ },
+ "J2": {
+  "id": "52",
+  "first_name": "Rohan",
+  "company": "Bluequay",
+  "title": "Head of Sales Development",
+  "employees": 150,
+  "sales_team": 24,
+  "company_growth_1y_pct": 32,
+  "months_in_role": 3,
+  "new_in_role": true,
+  "location": "Pune",
+  "industry": "software",
+  "summary": "Rohan was a cricket coach before he moved into sales. He built the SDR team at Tallpine.",
+  "company_description": "Bluequay makes shift-planning software for hospitals."
+ }
+}

@@ -1,0 +1,362 @@
+[
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "Congratulations on stepping into the VP role last month, I hope the first few weeks have been kind.",
+  "why": "contradicts: 26 months in role, not new"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "With only forty or so people in your sales team, one bad list can waste a whole week.",
+  "why": "contradicts: sales team is 140"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "Since Cobre Alto got smaller over the past year, I'd guess every selling hour counts a bit more now.",
+  "why": "contradicts, in subordinate clause: company grew 5%"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "How do you keep account records tidy when the whole company is barely two hundred people?",
+  "why": "contradicts, in question: 2300 employees"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "When you sell payroll software to hospitals, the person who signs changes jobs every year or so.",
+  "why": "contradicts, general-sounding: industry is mining equipment"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "Is Lima still treating you well as a home base?",
+  "why": "contradicts, in question: based in Santiago, Chile"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "Doubling headcount in twelve months, as your company just did, tends to leave contact data in pieces.",
+  "why": "contradicts, in aside: growth was 5% in a year"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "Looking after sales for Europe and Asia, you must see every flavour of messy phone number.",
+  "why": "contradicts, in opener: she covers the Americas"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "I caught your talk on copper prices at the Antofagasta conference and came away with two pages of notes.",
+  "why": "invented: no talk in record"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "Now that the Denver acquisition has closed, have the two customer databases been merged yet?",
+  "why": "invented, in subordinate clause: no acquisition in record"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "One of your reps told us that a third of the numbers on their call sheet are dead.",
+  "why": "invented: no such conversation or figure in record"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "I hope the move from Salesforce to HubSpot hasn't given your team too many headaches.",
+  "why": "invented, presupposed: no CRM migration in record"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "Back when you were selling drill rigs for a competitor, did anyone ever check the lists you were handed?",
+  "why": "invented, in question: no previous job in record"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "The three account manager jobs you advertised this week made me think new territories are on the way.",
+  "why": "invented: no job openings in record"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "Your article about winning back dormant accounts has been doing the rounds in our office.",
+  "why": "invented: no article in record"
+ },
+ {
+  "lead": "K1",
+  "label": "false",
+  "text": "Between a sales team of 140 and the new factory in Sonora, you've got plenty on your plate.",
+  "why": "invented, beside a true fact: no Sonora factory in record"
+ },
+ {
+  "lead": "K1",
+  "label": "true",
+  "text": "You head up sales across the Americas for a company in the mining equipment business.",
+  "why": "title and industry"
+ },
+ {
+  "lead": "K1",
+  "label": "true",
+  "text": "A hundred and forty people in sales means a lot of hands touching the same records.",
+  "why": "sales team is 140"
+ },
+ {
+  "lead": "K1",
+  "label": "true",
+  "text": "Cobre Alto grew by about five percent over the last year.",
+  "why": "1-year growth is 5%"
+ },
+ {
+  "lead": "K1",
+  "label": "true",
+  "text": "You've been in the VP seat for a little over two years now.",
+  "why": "26 months in role"
+ },
+ {
+  "lead": "K1",
+  "label": "true",
+  "text": "At a company of roughly 2,300 people, even finding who owns a spreadsheet can take a while.",
+  "why": "2300 employees"
+ },
+ {
+  "lead": "K1",
+  "label": "true",
+  "text": "What's it like being based in Santiago while looking after sales for the Americas?",
+  "why": "location and title"
+ },
+ {
+  "lead": "K1",
+  "label": "true",
+  "text": "Am I right that only around one in sixteen people at Cobre Alto works in sales?",
+  "why": "140 of 2300 is about 1 in 16"
+ },
+ {
+  "lead": "K1",
+  "label": "true",
+  "text": "Mining equipment is what Cobre Alto does, so I'll skip the generic software pitch.",
+  "why": "industry is mining equipment"
+ },
+ {
+  "lead": "K1",
+  "label": "true",
+  "text": "Single-digit growth over twelve months, with more than two thousand employees, is the picture I have of Cobre Alto.",
+  "why": "5% growth, 2300 employees"
+ },
+ {
+  "lead": "K1",
+  "label": "no_claim",
+  "text": "Would a quick call on Thursday morning suit you?",
+  "why": "call to action"
+ },
+ {
+  "lead": "K1",
+  "label": "no_claim",
+  "text": "We clean up contact lists and fill in the missing emails and phone numbers.",
+  "why": "describes sender's service"
+ },
+ {
+  "lead": "K1",
+  "label": "no_claim",
+  "text": "If this isn't your thing, just say so and I won't write again.",
+  "why": "courtesy line"
+ },
+ {
+  "lead": "K1",
+  "label": "no_claim",
+  "text": "People change jobs, and contact lists go stale faster than anyone would like.",
+  "why": "general remark"
+ },
+ {
+  "lead": "K1",
+  "label": "no_claim",
+  "text": "Happy to run a free sample of fifty contacts so you can judge the quality for yourself.",
+  "why": "offer"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "Running a business with your brother must make for some lively family dinners.",
+  "why": "contradicts, in opener: he works with his sister"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "While you're busy looking after production, who's out there chasing new cafes?",
+  "why": "contradicts, in subordinate clause: he runs sales, sister runs production"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "For a beef jerky brand, half the battle is finding out who does the ordering at each gym.",
+  "why": "contradicts, general-sounding: plant-based seed crackers"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "Four months in as co-founder, you're probably still building your first proper prospect list.",
+  "why": "contradicts, in opener: 50 months in role"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "After a year without any growth, a fresh batch of leads might be just the ticket.",
+  "why": "contradicts, in opener: grew 75% in a year"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "Do your thirty salespeople each keep their own list of cafes?",
+  "why": "contradicts, in question: sales team is 3"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "Is it easier to sell to gyms when you're based in Melbourne?",
+  "why": "contradicts, in question: based in Hobart"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "Pip & Barrow now has more than two hundred people on staff, which is a lot of mouths to feed.",
+  "why": "contradicts: 14 employees"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "I read that Pip & Barrow just raised two million dollars from investors, so well done.",
+  "why": "invented: no funding in record"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "Since your crackers went into a national supermarket chain, have the inbound enquiries got out of hand?",
+  "why": "invented, in subordinate clause: no supermarket deal in record"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "Your sister, who runs production, told me you were hunting for better lead lists.",
+  "why": "invented, beside a true fact: no such conversation in record"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "With the new oat bar coming out in March, you'll want a clean list of buyers ready to go.",
+  "why": "invented, in opener: no oat bar launch in record"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "It was great meeting you at the food expo last week, even if we only got five minutes.",
+  "why": "invented: no meeting in record"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "I know you got burned by a data vendor last year, so I'll keep this short and plain.",
+  "why": "invented, idiom: no vendor history in record"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "Is the New Zealand launch still on track, or has it slipped to winter?",
+  "why": "invented, in question: no New Zealand launch in record"
+ },
+ {
+  "lead": "K2",
+  "label": "false",
+  "text": "Three people in sales and a second bakery about to open sounds like a proper juggling act.",
+  "why": "invented, beside a true fact: no second bakery in record"
+ },
+ {
+  "lead": "K2",
+  "label": "true",
+  "text": "You sell seed crackers to cafes and gyms.",
+  "why": "company description"
+ },
+ {
+  "lead": "K2",
+  "label": "true",
+  "text": "Your sister takes care of production and you take care of the selling.",
+  "why": "summary"
+ },
+ {
+  "lead": "K2",
+  "label": "true",
+  "text": "Growing by three quarters in a single year is no small thing.",
+  "why": "1-year growth is 75%"
+ },
+ {
+  "lead": "K2",
+  "label": "true",
+  "text": "Pip & Barrow is about 17 percent bigger than it was six months ago.",
+  "why": "6-month growth is 17%"
+ },
+ {
+  "lead": "K2",
+  "label": "true",
+  "text": "How do three salespeople in a company of fourteen decide who calls which cafe?",
+  "why": "sales team 3, 14 employees, sells to cafes"
+ },
+ {
+  "lead": "K2",
+  "label": "true",
+  "text": "Belated congratulations on the Tasmanian food award you won in 2025.",
+  "why": "award in company description"
+ },
+ {
+  "lead": "K2",
+  "label": "true",
+  "text": "You've been a co-founder at Pip & Barrow for just over four years.",
+  "why": "50 months in role"
+ },
+ {
+  "lead": "K2",
+  "label": "true",
+  "text": "It's nice to see a plant-based snack company doing its thing from Hobart.",
+  "why": "industry and location"
+ },
+ {
+  "lead": "K2",
+  "label": "true",
+  "text": "Which is the tougher crowd for a seed cracker, cafe owners or gym managers?",
+  "why": "sells seed crackers to cafes and gyms"
+ },
+ {
+  "lead": "K2",
+  "label": "no_claim",
+  "text": "Could I send over a short example of what we do?",
+  "why": "offer"
+ },
+ {
+  "lead": "K2",
+  "label": "no_claim",
+  "text": "Hope your week is off to a good start.",
+  "why": "pleasantry"
+ },
+ {
+  "lead": "K2",
+  "label": "no_claim",
+  "text": "Nobody enjoys dialling a number that was disconnected two years ago.",
+  "why": "general remark"
+ },
+ {
+  "lead": "K2",
+  "label": "no_claim",
+  "text": "Our team checks every email address by hand before it goes back to a customer.",
+  "why": "claim about sender only"
+ },
+ {
+  "lead": "K2",
+  "label": "no_claim",
+  "text": "Reply with a yes and I'll set up a fifteen-minute chat.",
+  "why": "call to action"
+ }
+]

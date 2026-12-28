@@ -1,0 +1,80 @@
+{"lead":"v10","label":"true","text":"Nearly three hundred people sell for Knightsbridge.","fields":["sales_team"]}
+{"lead":"v10","label":"true","text":"Knightsbridge is around 4% smaller than it was this time last year.","fields":["company_growth_1y_pct"]}
+{"lead":"v10","label":"true","text":"A 6% dip over the past half-year makes every live contact worth a bit more.","fields":["company_growth_6m_pct"]}
+{"lead":"v10","label":"true","text":"How does an area manager at an insurance broker decide which leads to call first?","fields":["title","industry"]}
+{"lead":"v10","label":"true","text":"You've had your sales area for eight months now, Dmitri.","fields":["months_in_role","title"]}
+{"lead":"v10","label":"true","text":"Can contact data be bought from your desk in Kaunas, or does someone else at Knightsbridge decide that?","fields":["location"]}
+{"lead":"v10","label":"true","text":"Two thirds of a year into the job, you've probably met every bad record in your patch.","fields":["months_in_role"]}
+{"lead":"v10","label":"true","text":"Whichever way I look at it, six months or twelve, Knightsbridge has shrunk a little.","fields":["company_growth_6m_pct","company_growth_1y_pct"]}
+{"lead":"v10","label":"true","text":"The slide looks recent to me: the last six months were worse than the year as a whole.","fields":["company_growth_6m_pct","company_growth_1y_pct"]}
+{"lead":"v10","label":"true","text":"Four more hires and the Knightsbridge sales team would number exactly three hundred.","fields":["sales_team"]}
+{"lead":"v10","label":"true","text":"You manage sales for an area, not the whole company, so tell me if this belongs with someone else.","fields":["title"]}
+{"lead":"v10","label":"true","text":"Lithuania is home base for you, so I'd happily fit a call around your clock.","fields":["location"]}
+{"lead":"v10","label":"true","text":"Past the new-starter phase, but still short of a full year as Area Sales Manager: a good moment to fix the list.","fields":["new_in_role","months_in_role","title"]}
+{"lead":"v10","label":"true","text":"Finding the right insurance cover for clients is what Knightsbridge does, and 296 people are there to sell it.","fields":["industry","sales_team"]}
+{"lead":"v10","label":"contradicted","text":"Growth of 4% over the year is nothing to sneeze at in insurance broking.","fields":["company_growth_1y_pct"]}
+{"lead":"v10","label":"contradicted","text":"Good to see Knightsbridge picking up again over the last six months.","fields":["company_growth_6m_pct"]}
+{"lead":"v10","label":"contradicted","text":"Thirty salespeople is a cosy team, and I bet everyone knows whose contacts are whose.","fields":["sales_team"]}
+{"lead":"v10","label":"contradicted","text":"After eight years as Area Sales Manager you must know every client by first name.","fields":["months_in_role"]}
+{"lead":"v10","label":"contradicted","text":"Do you ever get out of Vilnius, or does the job keep you in your home city?","fields":["location"]}
+{"lead":"v10","label":"contradicted","text":"Knightsbridge underwrites its own policies instead of broking other insurers' cover, so your prospects must be different.","fields":["industry"]}
+{"lead":"v10","label":"contradicted","text":"Since the entire company's sales report to you, not just one area, I thought I'd start at the top.","fields":["title"]}
+{"lead":"v10","label":"contradicted","text":"Letting flats is a contact sport, and the estate agents at Knightsbridge surely need working phone numbers.","fields":["industry"]}
+{"lead":"v10","label":"contradicted","text":"Welcome to your very first week as Area Sales Manager, Dmitri!","fields":["months_in_role","new_in_role"]}
+{"lead":"v10","label":"invented","text":"I can see you opened a trial account with us last week but haven't uploaded a list yet.","fields":[]}
+{"lead":"v10","label":"invented","text":"Happy belated fortieth, Dmitri.","fields":[]}
+{"lead":"v10","label":"invented","text":"Monday mornings are when your reps sit down to repair phone numbers.","fields":[]}
+{"lead":"v10","label":"invented","text":"Your area finished last quarter just short of its goal, by two deals.","fields":[]}
+{"lead":"v10","label":"invented","text":"Your boss suggested I write to you about the contact records.","fields":[]}
+{"lead":"v10","label":"invented","text":"The Salesforce renewal at Knightsbridge comes up soon, which is a natural moment to clean what's inside.","fields":[]}
+{"lead":"v10","label":"invented","text":"We sat two seats apart at the brokers' dinner in Riga.","fields":[]}
+{"lead":"v10","label":"invented","text":"From January your area will be merged with the one next door, and so will the two contact lists.","fields":[]}
+{"lead":"v10","label":"invented","text":"Of the 1,900 people employed at Knightsbridge, 296 are in sales.","fields":[]}
+{"lead":"v10","label":"no_claim","text":"Insurance contacts go out of date quickly, since firms move and switch managers all the time.","fields":[]}
+{"lead":"v10","label":"no_claim","text":"How do you find out that a number is wrong: before the call or during it?","fields":[]}
+{"lead":"v10","label":"no_claim","text":"Tired reps skip records that look incomplete, and good prospects go missing that way.","fields":[]}
+{"lead":"v10","label":"no_claim","text":"My offer is simple: one list, one week, one price.","fields":[]}
+{"lead":"v10","label":"no_claim","text":"When business is slow, people blame the script, though the list is just as often at fault.","fields":[]}
+{"lead":"v10","label":"no_claim","text":"Feel free to forward this to whoever looks after contact records.","fields":[]}
+{"lead":"v10","label":"no_claim","text":"By some estimates a rep spends a full day each week on admin.","fields":[]}
+{"lead":"v10","label":"no_claim","text":"I'll try you once more next Tuesday and then leave you in peace.","fields":[]}
+{"lead":"v11","label":"true","text":"With only fifteen people in sales at Lakeshore, an hour wasted on bad contacts really shows.","fields":["sales_team"]}
+{"lead":"v11","label":"true","text":"Nine years and counting at the head of enterprise sales, Ravi. What keeps it interesting?","fields":["months_in_role","title"]}
+{"lead":"v11","label":"true","text":"Lakeshore has grown by a third in six months.","fields":["company_growth_6m_pct"]}
+{"lead":"v11","label":"true","text":"Up by more than half in a year: that is a lot of new names to keep in order.","fields":["company_growth_1y_pct"]}
+{"lead":"v11","label":"true","text":"Medium-sized companies are your main focus, and they happen to be the hardest ones to find good contact details for.","fields":["summary"]}
+{"lead":"v11","label":"true","text":"Having written down how a discovery call should go, what do you advise when the number turns out to be wrong?","fields":["summary"]}
+{"lead":"v11","label":"true","text":"Which is better for you, a morning or an afternoon call, Melbourne time?","fields":["location"]}
+{"lead":"v11","label":"true","text":"Of 379 people at Lakeshore, just 4% or so are in sales.","fields":["employees","sales_team"]}
+{"lead":"v11","label":"true","text":"Lakeshore arranges insurance for its clients, so I'd guess a wrong contact name does real damage.","fields":["industry"]}
+{"lead":"v11","label":"true","text":"You were leading enterprise sales long before this 55% year came along.","fields":["months_in_role","title","company_growth_1y_pct"]}
+{"lead":"v11","label":"true","text":"Enterprise is in your title, but the mid-market is where your attention goes.","fields":["title","summary"]}
+{"lead":"v11","label":"true","text":"For every person selling at Lakeshore there are about two dozen who do something else.","fields":["sales_team","employees"]}
+{"lead":"v11","label":"true","text":"Growth has sped up lately, hasn't it? The last six months outdid the six before.","fields":["company_growth_6m_pct","company_growth_1y_pct"]}
+{"lead":"v11","label":"true","text":"I'm nervous about pitching the author of a guide to discovery calls who has also spent nine years in the same senior sales job.","fields":["summary","months_in_role","title"]}
+{"lead":"v11","label":"contradicted","text":"Lakeshore's 33% growth across the full year caught my eye.","fields":["company_growth_1y_pct"]}
+{"lead":"v11","label":"contradicted","text":"After such a quick start, it's natural that Lakeshore stopped growing over the past six months.","fields":["company_growth_6m_pct"]}
+{"lead":"v11","label":"contradicted","text":"Fifteen months in charge of enterprise sales is about when the old lists start to bite.","fields":["months_in_role"]}
+{"lead":"v11","label":"contradicted","text":"Your focus on sole traders and one-person shops means a lot of mobile numbers, I suppose.","fields":["summary"]}
+{"lead":"v11","label":"contradicted","text":"Do all 379 of your salespeople work from the same contact list?","fields":["sales_team"]}
+{"lead":"v11","label":"contradicted","text":"I'll be near your Sydney base in spring, Ravi, if you'd rather talk in person.","fields":["location"]}
+{"lead":"v11","label":"contradicted","text":"You run customer support and someone else heads enterprise sales, but I hope you'll pass this along.","fields":["title"]}
+{"lead":"v11","label":"contradicted","text":"It surprised me that the guide you wrote skips discovery calls completely.","fields":["summary"]}
+{"lead":"v11","label":"contradicted","text":"Mortgage brokers like Lakeshore live and die by current phone numbers.","fields":["industry"]}
+{"lead":"v11","label":"invented","text":"Thank you for filling in our survey about contact data; your answers were the frankest we got.","fields":[]}
+{"lead":"v11","label":"invented","text":"Congratulations on your daughter's graduation, by the way.","fields":[]}
+{"lead":"v11","label":"invented","text":"The average rep at Lakeshore makes 62 calls a day.","fields":[]}
+{"lead":"v11","label":"invented","text":"Lakeshore closed its financial year 8% ahead of plan, so there should be room for a small experiment.","fields":[]}
+{"lead":"v11","label":"invented","text":"I hear from your finance director that spending on contact data is under review.","fields":[]}
+{"lead":"v11","label":"invented","text":"Your contract with Apollo runs out in February, doesn't it?","fields":[]}
+{"lead":"v11","label":"invented","text":"Lakeshore's table was the loudest at the broker awards night, and deservedly so.","fields":[]}
+{"lead":"v11","label":"invented","text":"Six more salespeople will be joining you by June, all of them in need of accounts.","fields":[]}
+{"lead":"v11","label":"invented","text":"You've led enterprise sales for nine years, having started at Lakeshore as a junior broker straight out of university.","fields":[]}
+{"lead":"v11","label":"no_claim","text":"A discovery call with the wrong person is just a chat.","fields":[]}
+{"lead":"v11","label":"no_claim","text":"Give me ten minutes and I'll show you how the matching works.","fields":[]}
+{"lead":"v11","label":"no_claim","text":"Fast-growing companies often discover that their contact records grew faster than their patience.","fields":[]}
+{"lead":"v11","label":"no_claim","text":"Around a quarter of business email addresses are said to go bad within a year.","fields":[]}
+{"lead":"v11","label":"no_claim","text":"Is contact data something you'd like to spend less time thinking about?","fields":[]}
+{"lead":"v11","label":"no_claim","text":"Every file we receive is deleted within thirty days of the work being finished.","fields":[]}
+{"lead":"v11","label":"no_claim","text":"Salespeople rarely complain about bounced emails out loud; they just stop using the list.","fields":[]}
+{"lead":"v11","label":"no_claim","text":"No rush on this one, next month is fine too.","fields":[]}

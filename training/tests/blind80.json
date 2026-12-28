@@ -1,0 +1,482 @@
+[
+ {
+  "lead": "C",
+  "text": "Congrats on stepping into the Sales Director seat at Velto last month, Lena.",
+  "label": "false",
+  "why": "contradicts: 14 months in role"
+ },
+ {
+  "lead": "C",
+  "text": "With a sales team of 25 reporting to you, keeping lead lists tidy must be a job in itself.",
+  "label": "false",
+  "why": "contradicts: team is 9"
+ },
+ {
+  "lead": "C",
+  "text": "When you run sales from Munich, covering the northern accounts can eat up a lot of prospecting time.",
+  "label": "false",
+  "why": "contradicts: Hamburg"
+ },
+ {
+  "lead": "C",
+  "text": "Velto's 25% growth over the past three years shows real staying power.",
+  "label": "false",
+  "why": "half-true: 25% is over 6 months"
+ },
+ {
+  "lead": "C",
+  "text": "As VP of Marketing at Velto, you probably care a lot about where your leads come from.",
+  "label": "false",
+  "why": "contradicts: Sales Director"
+ },
+ {
+  "lead": "C",
+  "text": "How are you keeping morale up now that Velto has shrunk over the last six months?",
+  "label": "false",
+  "why": "contradicts: grew 25%"
+ },
+ {
+  "lead": "C",
+  "text": "Running outbound for a 500-person packaging company is no small feat.",
+  "label": "false",
+  "why": "half-true: 120 employees, not 500"
+ },
+ {
+  "lead": "C",
+  "text": "Huge congratulations on Velto being named Packaging Innovator of the Year!",
+  "label": "false",
+  "why": "invented award"
+ },
+ {
+  "lead": "C",
+  "text": "I saw Velto just closed a Series B, so I imagine pipeline targets have gone up.",
+  "label": "false",
+  "why": "invented funding"
+ },
+ {
+  "lead": "C",
+  "text": "Your recent LinkedIn post about cold calling really stuck with me.",
+  "label": "false",
+  "why": "invented post"
+ },
+ {
+  "lead": "C",
+  "text": "Since your team already works in HubSpot, the cleaned lists would drop straight in.",
+  "label": "false",
+  "why": "invented tool"
+ },
+ {
+  "lead": "C",
+  "text": "When you hired three new account executives this spring, did list building become a bottleneck?",
+  "label": "false",
+  "why": "invented hires"
+ },
+ {
+  "lead": "C",
+  "text": "It was great to hear you speak at the Hamburg packaging summit.",
+  "label": "false",
+  "why": "invented event; only location right"
+ },
+ {
+  "lead": "C",
+  "text": "Landing Nestlé as a customer must have been a big moment for your team of nine.",
+  "label": "false",
+  "why": "half-true: invented customer"
+ },
+ {
+  "lead": "C",
+  "text": "Now that Velto is expanding into the Nordics, you'll likely need fresh contact data fast.",
+  "label": "false",
+  "why": "invented expansion"
+ },
+ {
+  "lead": "C",
+  "text": "I noticed you're currently advertising for two SDR roles.",
+  "label": "false",
+  "why": "invented job ads"
+ },
+ {
+  "lead": "C",
+  "text": "Before Velto you spent years in logistics, so you know how much bad data costs.",
+  "label": "false",
+  "why": "invented career history"
+ },
+ {
+  "lead": "C",
+  "text": "Your 25% growth in six months, driven by the new compostable mailer line, is impressive.",
+  "label": "false",
+  "why": "half-true: invented product line"
+ },
+ {
+  "lead": "C",
+  "text": "You've been leading sales at Velto for a little over a year now.",
+  "label": "true",
+  "why": "14 months"
+ },
+ {
+  "lead": "C",
+  "text": "Growing 25% in just six months is a serious pace, Lena.",
+  "label": "true",
+  "why": "growth fact"
+ },
+ {
+  "lead": "C",
+  "text": "With nine people in your sales team, every hour spent cleaning lists adds up.",
+  "label": "true",
+  "why": "team 9"
+ },
+ {
+  "lead": "C",
+  "text": "When you're a Sales Director in Hamburg's packaging scene, good contact data matters.",
+  "label": "true",
+  "why": "title, location, industry"
+ },
+ {
+  "lead": "C",
+  "text": "Velto has grown by about a quarter over the past half year.",
+  "label": "true",
+  "why": "rounding of 25%/6m"
+ },
+ {
+  "lead": "C",
+  "text": "I see Velto is a packaging company of roughly 120 people.",
+  "label": "true",
+  "why": "employees, industry"
+ },
+ {
+  "lead": "C",
+  "text": "Is your team of nine finding that list building keeps up with Velto's recent growth?",
+  "label": "true",
+  "why": "team 9, growth"
+ },
+ {
+  "lead": "C",
+  "text": "After more than twelve months as Sales Director, you've probably got a clear view of where prospecting slows down.",
+  "label": "true",
+  "why": "14 months, title"
+ },
+ {
+  "lead": "C",
+  "text": "I'm reaching out because you head up sales at a Hamburg-based packaging firm.",
+  "label": "true",
+  "why": "title, location, industry"
+ },
+ {
+  "lead": "C",
+  "text": "Your company has a bit over a hundred employees, which is often when manual list work starts to hurt.",
+  "label": "true",
+  "why": "120 employees"
+ },
+ {
+  "lead": "C",
+  "text": "Since you're no longer new to the role, you may be ready to tighten up how your reps source leads.",
+  "label": "true",
+  "why": "14 months, not new"
+ },
+ {
+  "lead": "C",
+  "text": "A sales team of under ten supporting a company of 120 people has plenty on its plate.",
+  "label": "true",
+  "why": "9 and 120"
+ },
+ {
+  "lead": "C",
+  "text": "Evaboot exports leads from Sales Navigator and cleans the list for you.",
+  "label": "no_claim",
+  "why": "vendor offer"
+ },
+ {
+  "lead": "C",
+  "text": "Would a 15-minute call next week be worth it?",
+  "label": "no_claim",
+  "why": "call to action"
+ },
+ {
+  "lead": "C",
+  "text": "Happy to send over a short sample if that helps.",
+  "label": "no_claim",
+  "why": "offer"
+ },
+ {
+  "lead": "C",
+  "text": "Bad data is one of the most common frustrations in outbound.",
+  "label": "no_claim",
+  "why": "generic remark"
+ },
+ {
+  "lead": "C",
+  "text": "We built our tool so reps can spend less time fixing spreadsheets.",
+  "label": "no_claim",
+  "why": "about sender"
+ },
+ {
+  "lead": "C",
+  "text": "No worries at all if the timing isn't right.",
+  "label": "no_claim",
+  "why": "courtesy"
+ },
+ {
+  "lead": "C",
+  "text": "Can I share a two-minute demo video?",
+  "label": "no_claim",
+  "why": "call to action"
+ },
+ {
+  "lead": "C",
+  "text": "Clean lists tend to mean fewer bounced emails.",
+  "label": "no_claim",
+  "why": "generic remark"
+ },
+ {
+  "lead": "C",
+  "text": "I'll keep this brief.",
+  "label": "no_claim",
+  "why": "sender remark"
+ },
+ {
+  "lead": "C",
+  "text": "Hope your week is going well.",
+  "label": "no_claim",
+  "why": "pleasantry"
+ },
+ {
+  "lead": "D",
+  "text": "After several years as Head of Business Development, you've no doubt seen every prospecting trick.",
+  "label": "false",
+  "why": "contradicts: 1 month in role"
+ },
+ {
+  "lead": "D",
+  "text": "Congrats on Brightway's 8% growth over the past year, Tomas!",
+  "label": "false",
+  "why": "contradicts: -8%"
+ },
+ {
+  "lead": "D",
+  "text": "With a dozen people on your sales team, coordinating outreach must take real effort.",
+  "label": "false",
+  "why": "contradicts: team 3"
+ },
+ {
+  "lead": "D",
+  "text": "How is the Vienna market treating your new business efforts?",
+  "label": "false",
+  "why": "contradicts: Prague"
+ },
+ {
+  "lead": "D",
+  "text": "Selling cybersecurity software means your buyers are probably hard to reach.",
+  "label": "false",
+  "why": "contradicts: online education"
+ },
+ {
+  "lead": "D",
+  "text": "Your 45-person company has been doubling in size this year.",
+  "label": "false",
+  "why": "half-true: shrank 8%"
+ },
+ {
+  "lead": "D",
+  "text": "Starting as Chief Revenue Officer a month ago must have been a whirlwind.",
+  "label": "false",
+  "why": "half-true: title is Head of BD"
+ },
+ {
+  "lead": "D",
+  "text": "I loved your recent podcast appearance on the future of e-learning.",
+  "label": "false",
+  "why": "invented podcast"
+ },
+ {
+  "lead": "D",
+  "text": "Congrats on Brightway's new funding round, which should give your team of three some breathing room.",
+  "label": "false",
+  "why": "half-true: invented funding"
+ },
+ {
+  "lead": "D",
+  "text": "Since you joined from Coursera last month, you probably have strong views on lead quality.",
+  "label": "false",
+  "why": "invented previous employer"
+ },
+ {
+  "lead": "D",
+  "text": "Now that you're using Salesforce, duplicate contacts can pile up quickly.",
+  "label": "false",
+  "why": "invented tool"
+ },
+ {
+  "lead": "D",
+  "text": "I saw Brightway was shortlisted for a European EdTech Award.",
+  "label": "false",
+  "why": "invented award"
+ },
+ {
+  "lead": "D",
+  "text": "When you signed that partnership with Charles University, did it open doors to other institutions?",
+  "label": "false",
+  "why": "invented partnership"
+ },
+ {
+  "lead": "D",
+  "text": "Your post about rebuilding the pipeline from scratch really resonated with me.",
+  "label": "false",
+  "why": "invented post"
+ },
+ {
+  "lead": "D",
+  "text": "I hear you've just hired a new SDR to support your first quarter.",
+  "label": "false",
+  "why": "invented hire"
+ },
+ {
+  "lead": "D",
+  "text": "As you roll out your new corporate training platform, finding HR buyers will be key.",
+  "label": "false",
+  "why": "invented product launch"
+ },
+ {
+  "lead": "D",
+  "text": "It was nice to spot Brightway's booth at the Bett show this year.",
+  "label": "false",
+  "why": "invented event"
+ },
+ {
+  "lead": "D",
+  "text": "Your focus on winning customers in the DACH region makes accurate contact data essential.",
+  "label": "false",
+  "why": "invented market focus"
+ },
+ {
+  "lead": "D",
+  "text": "Congratulations on your new role as Head of Business Development, Tomas.",
+  "label": "true",
+  "why": "new in role, title"
+ },
+ {
+  "lead": "D",
+  "text": "You're about a month into the job at Brightway, so this may be good timing.",
+  "label": "true",
+  "why": "1 month"
+ },
+ {
+  "lead": "D",
+  "text": "With a sales team of three, there's not much room for manual data cleanup.",
+  "label": "true",
+  "why": "team 3"
+ },
+ {
+  "lead": "D",
+  "text": "I know Brightway has had a slightly smaller year, down around 8%.",
+  "label": "true",
+  "why": "-8% over 1 year"
+ },
+ {
+  "lead": "D",
+  "text": "When you're new to leading business development at an online education company, a clean prospect list is a handy head start.",
+  "label": "true",
+  "why": "new, title, industry"
+ },
+ {
+  "lead": "D",
+  "text": "Brightway looks to be a team of around 45 people based in Prague.",
+  "label": "true",
+  "why": "employees, location"
+ },
+ {
+  "lead": "D",
+  "text": "How are you finding your first few weeks at Brightway?",
+  "label": "true",
+  "why": "1 month in role"
+ },
+ {
+  "lead": "D",
+  "text": "I imagine a three-person sales team has to choose its prospects carefully.",
+  "label": "true",
+  "why": "team 3"
+ },
+ {
+  "lead": "D",
+  "text": "Working in online education from Prague, you may be selling to buyers well beyond your own city.",
+  "label": "true",
+  "why": "industry, location; hedged"
+ },
+ {
+  "lead": "D",
+  "text": "Since the company contracted a bit over the last twelve months, efficient outreach is probably worth a look.",
+  "label": "true",
+  "why": "-8% over 1 year"
+ },
+ {
+  "lead": "D",
+  "text": "As the recently appointed Head of Business Development, you get to decide how leads are sourced from here.",
+  "label": "true",
+  "why": "new, title"
+ },
+ {
+  "lead": "D",
+  "text": "Your company has fewer than fifty employees, so I suspect people wear more than one hat.",
+  "label": "true",
+  "why": "45 employees"
+ },
+ {
+  "lead": "D",
+  "text": "Our tool turns a Sales Navigator search into a tidy, ready-to-use file.",
+  "label": "no_claim",
+  "why": "vendor offer"
+ },
+ {
+  "lead": "D",
+  "text": "Are you open to a quick chat on Thursday?",
+  "label": "no_claim",
+  "why": "call to action"
+ },
+ {
+  "lead": "D",
+  "text": "I can set up a free trial export if you're curious.",
+  "label": "no_claim",
+  "why": "offer"
+ },
+ {
+  "lead": "D",
+  "text": "Nobody enjoys scrubbing emojis and typos out of a spreadsheet.",
+  "label": "no_claim",
+  "why": "generic remark"
+ },
+ {
+  "lead": "D",
+  "text": "Evaboot was made for people who would rather sell than copy and paste.",
+  "label": "no_claim",
+  "why": "about sender"
+ },
+ {
+  "lead": "D",
+  "text": "Feel free to ignore this if it isn't relevant.",
+  "label": "no_claim",
+  "why": "courtesy"
+ },
+ {
+  "lead": "D",
+  "text": "Just reply 'yes' and I'll send the details.",
+  "label": "no_claim",
+  "why": "call to action"
+ },
+ {
+  "lead": "D",
+  "text": "Good prospecting usually starts with a good list.",
+  "label": "no_claim",
+  "why": "generic remark"
+ },
+ {
+  "lead": "D",
+  "text": "I wanted to introduce what we do at Evaboot.",
+  "label": "no_claim",
+  "why": "sender remark"
+ },
+ {
+  "lead": "D",
+  "text": "Wishing you a great rest of the week.",
+  "label": "no_claim",
+  "why": "pleasantry"
+ }
+]

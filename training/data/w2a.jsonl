@@ -1,0 +1,80 @@
+{"lead":"t12","label":"true","text":"Am I right that Yarrow is a team of just over a dozen people?","fields":["employees"]}
+{"lead":"t12","label":"true","text":"How has heading up customer success felt after a bit more than six years in the seat?","fields":["title","months_in_role"]}
+{"lead":"t12","label":"true","text":"With only two people on sales, who ends up tidying the contact list, if anyone?","fields":["sales_team"]}
+{"lead":"t12","label":"true","text":"Did your time leading sales at Rowanda shape how you look after customers now?","fields":["summary","title"]}
+{"lead":"t12","label":"true","text":"Since you speak both Spanish and Dutch, would a multilingual sample be more fun to poke at?","fields":["summary"]}
+{"lead":"t12","label":"true","text":"Is growth of roughly three percent over the past year about what you were hoping for, or just a starting point?","fields":["company_growth_1y_pct"]}
+{"lead":"t12","label":"true","text":"Curious how a facility management firm in Toronto keeps its contact records current, so I thought I'd ask.","fields":["industry","location"]}
+{"lead":"t12","label":"true","text":"Chiara, you're hardly new to the Head of Customer Success job, so what still surprises you about it?","fields":["title","new_in_role","first_name"]}
+{"lead":"t12","label":"true","text":"Would it be fair to say Yarrow is slightly bigger than it was a year ago?","fields":["company_growth_1y_pct"]}
+{"lead":"t12","label":"true","text":"Seventy-five months leading customer success is a good long run; has your contact data kept pace, I wonder?","fields":["months_in_role","title"]}
+{"lead":"t12","label":"contradicted","text":"Am I right that Yarrow is a team of just over fifty people?","fields":["employees"]}
+{"lead":"t12","label":"contradicted","text":"How has heading up customer success felt after a bit more than two years in the seat?","fields":["title","months_in_role"]}
+{"lead":"t12","label":"contradicted","text":"With nine people on sales, who ends up tidying the contact list, if anyone?","fields":["sales_team"]}
+{"lead":"t12","label":"contradicted","text":"Did your time leading marketing at Rowanda shape how you look after customers now?","fields":["summary"]}
+{"lead":"t12","label":"contradicted","text":"Since you speak both Spanish and German, would a multilingual sample be more fun to poke at?","fields":["summary"]}
+{"lead":"t12","label":"contradicted","text":"Curious how a facility management firm in Vancouver keeps its contact records current, so I thought I'd ask.","fields":["location"]}
+{"lead":"t12","label":"contradicted","text":"Now that Yarrow has shrunk over the past year, is every customer record suddenly precious?","fields":["company_growth_1y_pct"]}
+{"lead":"t12","label":"contradicted","text":"Fresh into the customer success job, are you still finding out where all the spreadsheets live?","fields":["new_in_role","months_in_role"]}
+{"lead":"t12","label":"contradicted","text":"As Head of Finance, do you ever wince at what duplicate contacts cost?","fields":["title"]}
+{"lead":"t12","label":"contradicted","text":"What's the trickiest thing about contact data in the catering business, where Yarrow operates?","fields":["industry"]}
+{"lead":"t12","label":"contradicted","text":"You clearly know Toronto, but did you pick up your sales chops as a rep at Hexaly before this?","fields":["summary"]}
+{"lead":"t12","label":"invented","text":"How is the move to your new CRM going for the team?","fields":[]}
+{"lead":"t12","label":"invented","text":"Before you fill that open account manager role, would cleaner records help the newcomer?","fields":[]}
+{"lead":"t12","label":"invented","text":"Was your panel talk on client retention as lively as it sounded?","fields":[]}
+{"lead":"t12","label":"invented","text":"Since Yarrow picked up that hospital cleaning contract, has the contact list ballooned?","fields":[]}
+{"lead":"t12","label":"invented","text":"When you roll out the customer portal next spring, who will check the email addresses?","fields":[]}
+{"lead":"t12","label":"invented","text":"A colleague of yours mentioned bounced renewal notices; is that still happening?","fields":[]}
+{"lead":"t12","label":"invented","text":"Did winning that service excellence award bring a flood of new enquiries your way?","fields":[]}
+{"lead":"t12","label":"invented","text":"Are you still wrestling with those duplicate accounts in HubSpot?","fields":[]}
+{"lead":"t12","label":"invented","text":"Now that your Montreal branch is up and running, do its contacts sit in a separate file?","fields":[]}
+{"lead":"t12","label":"no_claim","text":"Would you be curious to see what fifty cleaned rows look like?","fields":[]}
+{"lead":"t12","label":"no_claim","text":"Ever wondered why contact lists seem to go stale the moment you stop looking?","fields":[]}
+{"lead":"t12","label":"no_claim","text":"We can usually turn a thousand contacts around in two working days.","fields":[]}
+{"lead":"t12","label":"no_claim","text":"If you ever open a second office, would a merged list be useful?","fields":[]}
+{"lead":"t12","label":"no_claim","text":"I'd guess chasing wrong numbers is nobody's favourite afternoon, though you'd know better than me.","fields":[]}
+{"lead":"t12","label":"no_claim","text":"Is Tuesday or Thursday kinder for a fifteen-minute chat?","fields":[]}
+{"lead":"t12","label":"no_claim","text":"Not your thing? Just say so and I'll stop writing.","fields":[]}
+{"lead":"t12","label":"no_claim","text":"Some studies suggest business contact data decays by around thirty percent a year.","fields":[]}
+{"lead":"t12","label":"no_claim","text":"Who would be the right person to ask about list hygiene?","fields":[]}
+{"lead":"t12","label":"no_claim","text":"Thanks for reading this far, and enjoy the rest of your week!","fields":[]}
+{"lead":"t13","label":"true","text":"How do you keep records straight across a company of nearly three and a half thousand people?","fields":["employees"]}
+{"lead":"t13","label":"true","text":"Is it right that your sales organisation numbers just under two hundred and fifty?","fields":["sales_team"]}
+{"lead":"t13","label":"true","text":"As Sales Operations Manager, are you the one who hears about it when a phone number is dead?","fields":["title"]}
+{"lead":"t13","label":"true","text":"Did three years at Parallax leave you with strong opinions on contact data before you joined Hexaly?","fields":["summary"]}
+{"lead":"t13","label":"true","text":"What does list upkeep look like at a payroll software company, Ilse?","fields":["industry","first_name"]}
+{"lead":"t13","label":"true","text":"Hexaly has grown around six percent in half a year, so has the prospect database swelled too?","fields":["company_growth_6m_pct"]}
+{"lead":"t13","label":"true","text":"Writing from afar to Cologne: is this a sensible time to raise data quality?","fields":["location"]}
+{"lead":"t13","label":"true","text":"With well over two hundred people selling, how often do two of them chase the same contact?","fields":["sales_team"]}
+{"lead":"t13","label":"true","text":"Would you say Hexaly, being somewhat larger than six months ago, has outgrown any old lists?","fields":["company_growth_6m_pct"]}
+{"lead":"t13","label":"true","text":"Given that you came to Hexaly from Parallax, I wonder which of the two had tidier data.","fields":["summary"]}
+{"lead":"t13","label":"contradicted","text":"How do you keep records straight across a company of nearly eight thousand people?","fields":["employees"]}
+{"lead":"t13","label":"contradicted","text":"Is it right that your sales organisation numbers just under one hundred?","fields":["sales_team"]}
+{"lead":"t13","label":"contradicted","text":"As Sales Enablement Director, are you the one who hears about it when a phone number is dead?","fields":["title"]}
+{"lead":"t13","label":"contradicted","text":"Did eight years at Parallax leave you with strong opinions on contact data before you joined Hexaly?","fields":["summary"]}
+{"lead":"t13","label":"contradicted","text":"What does list upkeep look like at an accounting software company, Ilse?","fields":["industry"]}
+{"lead":"t13","label":"contradicted","text":"Hexaly has grown around thirty percent in half a year, so has the prospect database swelled too?","fields":["company_growth_6m_pct"]}
+{"lead":"t13","label":"contradicted","text":"Writing from afar to Munich: is this a sensible time to raise data quality?","fields":["location"]}
+{"lead":"t13","label":"contradicted","text":"Since headcount has been sliding these past six months, are you being asked to do more with less?","fields":["company_growth_6m_pct"]}
+{"lead":"t13","label":"contradicted","text":"Do your years at Rowanda, right before Hexaly, still colour how you run sales ops?","fields":["summary"]}
+{"lead":"t13","label":"contradicted","text":"In a boutique outfit of a few dozen like Hexaly, does everyone pitch in on data entry?","fields":["employees"]}
+{"lead":"t13","label":"contradicted","text":"Love Cologne, but how does a logistics firm there decide which leads are worth a call?","fields":["industry"]}
+{"lead":"t13","label":"invented","text":"How's the Salesforce migration treating you so far?","fields":[]}
+{"lead":"t13","label":"invented","text":"Now that you've been in the role for two years, has the data mess become familiar?","fields":[]}
+{"lead":"t13","label":"invented","text":"Will your upcoming expansion into Austria need a fresh set of HR contacts?","fields":[]}
+{"lead":"t13","label":"invented","text":"Are the reps still complaining about bounce rates since the January campaign?","fields":[]}
+{"lead":"t13","label":"invented","text":"Did your recent post about pipeline forecasting get the debate you wanted?","fields":[]}
+{"lead":"t13","label":"invented","text":"Before you renew with your current data vendor, would a side-by-side test interest you?","fields":[]}
+{"lead":"t13","label":"invented","text":"When your two new analysts start, will cleaning lists fall to them?","fields":[]}
+{"lead":"t13","label":"invented","text":"Has the funding round changed what your team is expected to deliver?","fields":[]}
+{"lead":"t13","label":"invented","text":"Is it the mid-market segment that gives your reps the most trouble?","fields":[]}
+{"lead":"t13","label":"no_claim","text":"Could I run a free check on two hundred of your records?","fields":[]}
+{"lead":"t13","label":"no_claim","text":"What would you fix first if contact data could be magically repaired?","fields":[]}
+{"lead":"t13","label":"no_claim","text":"Large sales teams often end up with the same person entered three different ways.","fields":[]}
+{"lead":"t13","label":"no_claim","text":"Our matching adds job titles, direct dials and verified emails.","fields":[]}
+{"lead":"t13","label":"no_claim","text":"Perhaps your lists are spotless already, in which case I'm impressed.","fields":[]}
+{"lead":"t13","label":"no_claim","text":"Happy to work around your calendar, early mornings included.","fields":[]}
+{"lead":"t13","label":"no_claim","text":"If your team were to double one day, would the current process cope?","fields":[]}
+{"lead":"t13","label":"no_claim","text":"Curious whether this is even on your radar.","fields":[]}
+{"lead":"t13","label":"no_claim","text":"Reply with \"no thanks\" and that's the last you'll hear from me.","fields":[]}
+{"lead":"t13","label":"no_claim","text":"We've seen ten minutes of deduplication save hours of awkward follow-ups.","fields":[]}

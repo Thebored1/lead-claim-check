@@ -1,0 +1,362 @@
+[
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "Hope the move to Accra has gone smoothly and the boxes are finally unpacked.",
+  "why": "he is in Lagos; move invented"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "With only a dozen reps to cover two countries, how do you decide which markets get a visit first?",
+  "why": "sales team is 31"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "Because you sell your card machines outright instead of renting them, every deal starts from a cold contact.",
+  "why": "they rent the machines"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "Congratulations on stepping into the Head of Merchant Sales job last month.",
+  "why": "21 months in role, not new"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "Ferrymead is a good deal smaller today than it was a year ago.",
+  "why": "grew 38% in a year"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "When your customers are all national supermarket chains, one wrong phone number can cost you a whole quarter.",
+  "why": "customers are market traders and small shops"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "After four years in banking before Ferrymead, you'll have seen your share of messy customer records.",
+  "why": "the four years were at a phone network"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "I read that Ferrymead closed its Series B round a few weeks ago.",
+  "why": "funding round invented"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "You rent card machines to small shops in Nigeria, Ghana and, as of this year, Kenya.",
+  "why": "Kenya is not in the record; only Nigeria and Ghana"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "Ferrymead now has roughly nine hundred people on the payroll.",
+  "why": "270 employees"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "Your talk on merchant onboarding at the Cape Town fintech summit was the best of the day.",
+  "why": "talk invented"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "Does mentoring at the nursing college leave you any free evenings?",
+  "why": "he mentors at a coding school"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "Running merchant sales from Lagos with a team of thirteen can't leave much time for checking phone numbers.",
+  "why": "Lagos is right, but the sales team is 31"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "Now that growth has stalled over the past six months, getting more out of the leads you already have matters even more.",
+  "why": "grew 13% in six months"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "One of your reps told us that half of your merchant records are out of date.",
+  "why": "conversation and figure invented"
+ },
+ {
+  "lead": "G1",
+  "label": "false",
+  "text": "I saw your job ad for two data analysts and thought I'd write.",
+  "why": "job ad invented"
+ },
+ {
+  "lead": "G1",
+  "label": "true",
+  "text": "Ferrymead puts rented card machines in the hands of market traders and little shops in two West African countries.",
+  "why": "company description: Nigeria and Ghana"
+ },
+ {
+  "lead": "G1",
+  "label": "true",
+  "text": "You've been heading up merchant sales for getting on for two years now.",
+  "why": "21 months in role"
+ },
+ {
+  "lead": "G1",
+  "label": "true",
+  "text": "Growing by more than a third in twelve months is quite a run for Ferrymead.",
+  "why": "38% in a year"
+ },
+ {
+  "lead": "G1",
+  "label": "true",
+  "text": "How much of the week do the thirty-one people in your sales team lose to dead phone numbers?",
+  "why": "sales team is 31"
+ },
+ {
+  "lead": "G1",
+  "label": "true",
+  "text": "Before you joined Ferrymead, you put in four years at a phone network.",
+  "why": "summary"
+ },
+ {
+  "lead": "G1",
+  "label": "true",
+  "text": "It's good to see a head of sales giving up time to mentor at a coding school.",
+  "why": "title and summary"
+ },
+ {
+  "lead": "G1",
+  "label": "true",
+  "text": "There are around 270 of you at Ferrymead these days.",
+  "why": "270 employees"
+ },
+ {
+  "lead": "G1",
+  "label": "true",
+  "text": "I'm writing to you in Lagos because merchant sales at Ferrymead is your patch.",
+  "why": "location and title"
+ },
+ {
+  "lead": "G1",
+  "label": "true",
+  "text": "Ferrymead has grown by about thirteen percent in the last half year alone.",
+  "why": "13% in six months"
+ },
+ {
+  "lead": "G1",
+  "label": "no_claim",
+  "text": "I can clean up a hundred contacts free of charge so you can judge the result for yourself.",
+  "why": "offer"
+ },
+ {
+  "lead": "G1",
+  "label": "no_claim",
+  "text": "Would a quick call on Thursday morning suit you?",
+  "why": "call to action"
+ },
+ {
+  "lead": "G1",
+  "label": "no_claim",
+  "text": "Contact lists go stale faster than most people expect.",
+  "why": "general remark"
+ },
+ {
+  "lead": "G1",
+  "label": "no_claim",
+  "text": "If this isn't for you, just say so and I won't write again.",
+  "why": "courtesy"
+ },
+ {
+  "lead": "G1",
+  "label": "no_claim",
+  "text": "We fill in missing emails and job titles, and we strip out the duplicates.",
+  "why": "about the sender's service"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "Hope the week has started well over in Prague.",
+  "why": "she is in Brno"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "Microscope makers like Zlatna Optics sell to a small circle of laboratories, so every contact counts.",
+  "why": "they are in camera lenses"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "With Zlatna having grown so quickly over the past twelve months, has your contact list kept up?",
+  "why": "shrank 11% in a year"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "While you're still finding your feet as Export Sales Manager, a clean list would be one less thing to worry about.",
+  "why": "59 months in role"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "You look after export sales at Zlatna Optics, the reading glasses brand.",
+  "why": "title is right, but the industry is camera lenses"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "Six salespeople in a company of four hundred is a lean setup.",
+  "why": "six is right, but there are 88 employees"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "How are the twenty-odd reps on your sales team sharing out the leads at the moment?",
+  "why": "sales team is 6"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "Since your job only covers customers inside the Czech Republic, foreign phone formats won't be a headache for you.",
+  "why": "she is Export Sales Manager"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "Selling contact lenses abroad means keeping track of an awful lot of opticians.",
+  "why": "they are in camera lenses, not contact lenses"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "Congratulations on being named Chief Executive of Zlatna Optics.",
+  "why": "she is Export Sales Manager"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "I read that Zlatna Optics has opened a warehouse in Rotterdam.",
+  "why": "warehouse invented"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "On that podcast in October you said trade fairs no longer pay for themselves.",
+  "why": "podcast and remark invented"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "Zlatna Optics has more than doubled in size since this time last year.",
+  "why": "shrank 11%"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "Your colleague Tomas suggested I drop you a line.",
+  "why": "colleague and referral invented"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "Zlatna Optics is a three-person startup.",
+  "why": "88 employees"
+ },
+ {
+  "lead": "G2",
+  "label": "false",
+  "text": "The news that a Japanese group bought Zlatna Optics in the spring caught my eye.",
+  "why": "acquisition invented"
+ },
+ {
+  "lead": "G2",
+  "label": "true",
+  "text": "You've been Zlatna's Export Sales Manager for almost five years.",
+  "why": "59 months in role"
+ },
+ {
+  "lead": "G2",
+  "label": "true",
+  "text": "Are all half a dozen of your salespeople working from the same contact list?",
+  "why": "sales team is 6"
+ },
+ {
+  "lead": "G2",
+  "label": "true",
+  "text": "Zlatna Optics is in the camera lens business.",
+  "why": "industry"
+ },
+ {
+  "lead": "G2",
+  "label": "true",
+  "text": "The company is roughly a tenth smaller than it was a year ago.",
+  "why": "down 11% in a year"
+ },
+ {
+  "lead": "G2",
+  "label": "true",
+  "text": "Just under ninety people work at Zlatna Optics.",
+  "why": "88 employees"
+ },
+ {
+  "lead": "G2",
+  "label": "true",
+  "text": "As you're in Brno, I've suggested times that suit Central European working hours.",
+  "why": "location is Brno"
+ },
+ {
+  "lead": "G2",
+  "label": "true",
+  "text": "Is reaching the right buyer the hardest part of exporting camera lenses?",
+  "why": "export role and camera lens industry"
+ },
+ {
+  "lead": "G2",
+  "label": "true",
+  "text": "Zlatna has shrunk by eleven percent over the last year, which is never easy to sell through.",
+  "why": "down 11% in a year"
+ },
+ {
+  "lead": "G2",
+  "label": "true",
+  "text": "Of the 88 people at Zlatna, six are in sales.",
+  "why": "88 employees, sales team of 6"
+ },
+ {
+  "lead": "G2",
+  "label": "no_claim",
+  "text": "Send me fifty rows from any spreadsheet and I'll return them checked and completed.",
+  "why": "offer"
+ },
+ {
+  "lead": "G2",
+  "label": "no_claim",
+  "text": "Is it worth a fifteen-minute chat next week?",
+  "why": "call to action"
+ },
+ {
+  "lead": "G2",
+  "label": "no_claim",
+  "text": "Nobody enjoys ringing a number that was disconnected two years ago.",
+  "why": "general remark"
+ },
+ {
+  "lead": "G2",
+  "label": "no_claim",
+  "text": "Thanks for reading this far, and have a lovely afternoon.",
+  "why": "pleasantry"
+ },
+ {
+  "lead": "G2",
+  "label": "no_claim",
+  "text": "Our pricing is per contact, with no contract to sign.",
+  "why": "about the sender's service"
+ }
+]

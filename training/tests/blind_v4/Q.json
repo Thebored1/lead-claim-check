@@ -1,0 +1,182 @@
+[
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "Now that you've had a good year to settle in as Head of Sales Development, is the contact data you inherited holding up?",
+  "why": "Contradicts: he is two months into the role"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "Growing by almost half in a year with a sales team you can count on one hand is no small feat.",
+  "why": "Growth is right, but the sales team is 11, not five or fewer"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "Your brief stop at Portline before Tidemark must have shown you how quickly a prospect list can rot.",
+  "why": "Contradicts: he spent six years at Portline"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "Selling route planning to city bus operators means a small pool of buyers, so every bad record stings.",
+  "why": "Contradicts: Tidemark sells to freight carriers"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "With the Rotterdam office due to open its doors next spring, someone will need Dutch contacts that don't bounce.",
+  "why": "Contradicts: the Rotterdam office opened in 2025"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "It can't be easy to keep reps motivated through a year in which Tidemark has shrunk, and bad phone numbers don't help.",
+  "why": "Contradicts: the company grew 45% in a year"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "I'm over in Bilbao on Thursday, and since that's home turf for you, coffee is on me.",
+  "why": "Contradicts: he is in Valencia"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "Three hundred-odd people on the payroll and just eleven of them in sales: that's a lot riding on one contact list.",
+  "why": "Sales team is right, but the company has 85 employees"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "Now that the dust has settled on the acquisition, are you still working out of two CRMs?",
+  "why": "Invented: no acquisition or two CRMs in the record"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "Your talk in Madrid last month stuck with me, especially the part about dead domains.",
+  "why": "Invented: no talk in the record"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "What made you move the team off HubSpot in the middle of such a strong growth year?",
+  "why": "Growth is right, but the move off HubSpot is invented"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "With a quarter of your team's emails bouncing, even your best copy never gets read.",
+  "why": "Invented: no bounce rate in the record"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "Before the four SDRs you've just hired start dialling, it's worth checking the numbers they'll be given.",
+  "why": "Invented: no recent hires in the record"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "One of your reps told me they lose most of Monday morning to fixing phone numbers by hand.",
+  "why": "Invented: no such conversation or problem in the record"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "Congrats on landing your first carrier in Poland, by the way.",
+  "why": "Invented: no such customer win in the record"
+ },
+ {
+  "lead": "Q",
+  "label": "false",
+  "text": "Does the list vendor you signed with in January still leave you correcting job titles yourselves?",
+  "why": "Invented: no list vendor in the record"
+ },
+ {
+  "lead": "Q",
+  "label": "true",
+  "text": "You're about eight weeks into running sales development at Tidemark, so I'll keep this short.",
+  "why": "Two months in role as Head of Sales Development"
+ },
+ {
+  "lead": "Q",
+  "label": "true",
+  "text": "You spent six years at Portline and put its outbound team together, so I won't explain what a bounced email costs.",
+  "why": "Summary: six years at Portline, built the outbound team"
+ },
+ {
+  "lead": "Q",
+  "label": "true",
+  "text": "Since you write about cold email deliverability, you'll know what stale addresses do to a sending domain.",
+  "why": "Summary: he writes about cold email deliverability"
+ },
+ {
+  "lead": "Q",
+  "label": "true",
+  "text": "Is the office Tidemark opened in Rotterdam in 2025 something I should factor into a sample list?",
+  "why": "Company description: Rotterdam office opened in 2025"
+ },
+ {
+  "lead": "Q",
+  "label": "true",
+  "text": "Tidemark sells route planning software to freight carriers, and carrier contacts are the sort of list we clean every week.",
+  "why": "Company description: route planning software for freight carriers"
+ },
+ {
+  "lead": "Q",
+  "label": "true",
+  "text": "Eleven people in sales at a company of eighty-five means roughly one in eight of you works in sales.",
+  "why": "11 of 85 is about 13%, roughly one in eight"
+ },
+ {
+  "lead": "Q",
+  "label": "true",
+  "text": "Growing by nearly half in twelve months is quick for any logistics software company, yours included.",
+  "why": "45% growth in a year, logistics software"
+ },
+ {
+  "lead": "Q",
+  "label": "true",
+  "text": "Am I right that you're based in Valencia and head up sales development for Tidemark?",
+  "why": "Location and title both match"
+ },
+ {
+  "lead": "Q",
+  "label": "true",
+  "text": "Fewer than a hundred employees and a sales team just into double figures: Tidemark is the size of company we work with most.",
+  "why": "85 employees and a sales team of 11"
+ },
+ {
+  "lead": "Q",
+  "label": "no_claim",
+  "text": "We check every email and phone number on a list, fix what's wrong and fill in what's missing.",
+  "why": "Describes the sender's service only"
+ },
+ {
+  "lead": "Q",
+  "label": "no_claim",
+  "text": "If this isn't for you, just say so and I won't write again.",
+  "why": "Polite opt-out"
+ },
+ {
+  "lead": "Q",
+  "label": "no_claim",
+  "text": "Would a fifteen-minute call on Wednesday or Thursday work?",
+  "why": "Call to action"
+ },
+ {
+  "lead": "Q",
+  "label": "no_claim",
+  "text": "Contact lists go stale faster than most people expect, mainly because people change jobs.",
+  "why": "General remark"
+ },
+ {
+  "lead": "Q",
+  "label": "no_claim",
+  "text": "Send me a hundred rows and I'll return them cleaned the next day, free of charge.",
+  "why": "Offer"
+ }
+]

@@ -1,0 +1,80 @@
+{"lead":"t16","label":"true","text":"How do you brief new SDRs on messy data when you've managed them for over three years?","fields":["title","months_in_role"]}
+{"lead":"t16","label":"true","text":"Is it true Fjordex has a little over two thousand people these days?","fields":["employees"]}
+{"lead":"t16","label":"true","text":"With more than four hundred in sales, how many versions of one buyer are floating around?","fields":["sales_team"]}
+{"lead":"t16","label":"true","text":"Thea, does importing wine mean your buyer lists change with every vintage?","fields":["industry","first_name"]}
+{"lead":"t16","label":"true","text":"Serving roughly nine hundred customers, do you ever find the same restaurant listed twice?","fields":["company_description"]}
+{"lead":"t16","label":"true","text":"What changes in your records from one of Fjordex's three countries to another?","fields":["company_description"]}
+{"lead":"t16","label":"true","text":"Has a year of about ten percent growth left the prospect list struggling to keep up?","fields":["company_growth_1y_pct"]}
+{"lead":"t16","label":"true","text":"Chicago winters are famous; are they good months for scrubbing data, at least?","fields":["location"]}
+{"lead":"t16","label":"true","text":"Forty months as SDR Manager must have taught you which contact sources to distrust, no?","fields":["months_in_role","title"]}
+{"lead":"t16","label":"true","text":"Would one in five of your colleagues being in sales explain a crowded CRM?","fields":["sales_team","employees"]}
+{"lead":"t16","label":"contradicted","text":"How do you brief new SDRs on messy data when you've managed them for under a year?","fields":["months_in_role"]}
+{"lead":"t16","label":"contradicted","text":"Is it true Fjordex has a little over five hundred people these days?","fields":["employees"]}
+{"lead":"t16","label":"contradicted","text":"With fewer than fifty in sales, how many versions of one buyer are floating around?","fields":["sales_team"]}
+{"lead":"t16","label":"contradicted","text":"Thea, does importing coffee mean your buyer lists change with every harvest?","fields":["industry"]}
+{"lead":"t16","label":"contradicted","text":"Serving roughly nine thousand customers, do you ever find the same restaurant listed twice?","fields":["company_description"]}
+{"lead":"t16","label":"contradicted","text":"What changes in your records from one of Fjordex's twelve countries to another?","fields":["company_description"]}
+{"lead":"t16","label":"contradicted","text":"Has a year of about ten percent decline left the prospect list full of ghosts?","fields":["company_growth_1y_pct"]}
+{"lead":"t16","label":"contradicted","text":"Boston winters are famous, so do you hibernate there with your spreadsheets?","fields":["location"]}
+{"lead":"t16","label":"contradicted","text":"As a Regional Sales Director, how often do you peek at your reps' contact lists?","fields":["title"]}
+{"lead":"t16","label":"contradicted","text":"You're still settling into the SDR job, I take it, so has anyone shown you the data?","fields":["new_in_role","months_in_role"]}
+{"lead":"t16","label":"contradicted","text":"Great that Fjordex ships to three countries, but is brewing equipment a hard sell?","fields":["industry"]}
+{"lead":"t16","label":"invented","text":"How's the new Bordeaux supplier deal affecting your outreach?","fields":[]}
+{"lead":"t16","label":"invented","text":"Before you launch the sommelier newsletter, shall we verify those addresses?","fields":[]}
+{"lead":"t16","label":"invented","text":"Did your SDRs take to Apollo, or is it gathering dust?","fields":[]}
+{"lead":"t16","label":"invented","text":"Since the Denver warehouse opened, are you chasing a new crowd of retailers?","fields":[]}
+{"lead":"t16","label":"invented","text":"Was it your time in hospitality that drew you to this line of work?","fields":[]}
+{"lead":"t16","label":"invented","text":"Are tariffs forcing your team to hunt for different buyers right now?","fields":[]}
+{"lead":"t16","label":"invented","text":"When the holiday tasting events wrap up, who logs all those business cards?","fields":[]}
+{"lead":"t16","label":"invented","text":"I saw you're hiring thirty more SDRs; how will you ramp them?","fields":[]}
+{"lead":"t16","label":"invented","text":"Has your team's connect rate recovered since last summer's dip?","fields":[]}
+{"lead":"t16","label":"no_claim","text":"Care to guess how many entries in a typical list are out of date?","fields":[]}
+{"lead":"t16","label":"no_claim","text":"Good data is a bit like good wine, though sadly it doesn't improve with age.","fields":[]}
+{"lead":"t16","label":"no_claim","text":"We can enrich five hundred contacts as a paid trial for less than you might expect.","fields":[]}
+{"lead":"t16","label":"no_claim","text":"Would your reps rather sell than type, as most reps would?","fields":[]}
+{"lead":"t16","label":"no_claim","text":"If you were ever to import from a fourth country, we'd happily help with the contacts.","fields":[]}
+{"lead":"t16","label":"no_claim","text":"Might Wednesday at ten work for a quick look?","fields":[]}
+{"lead":"t16","label":"no_claim","text":"I can only imagine that sales development involves a fair amount of guesswork.","fields":[]}
+{"lead":"t16","label":"no_claim","text":"What's your take on buying lists versus building them?","fields":[]}
+{"lead":"t16","label":"no_claim","text":"One polite line back saying \"stop\" is all it takes.","fields":[]}
+{"lead":"t16","label":"no_claim","text":"Cheers, and may your new year be free of bounce notices.","fields":[]}
+{"lead":"t17","label":"true","text":"Mirela, how has the first year and a bit as Chief Revenue Officer gone?","fields":["title","months_in_role","first_name"]}
+{"lead":"t17","label":"true","text":"Is it hard owning revenue at a company of just under thirty people?","fields":["employees","title"]}
+{"lead":"t17","label":"true","text":"A sales team of two can't have much spare time for checking emails, can it?","fields":["sales_team"]}
+{"lead":"t17","label":"true","text":"Does facility management have buyers who change jobs often, in your experience at Parallax?","fields":["industry","company"]}
+{"lead":"t17","label":"true","text":"Parallax is down by over a third in six months, so where are you hunting for new revenue?","fields":["company_growth_6m_pct","company"]}
+{"lead":"t17","label":"true","text":"What's prospecting like from Dublin when you want every call to count?","fields":["location"]}
+{"lead":"t17","label":"true","text":"Fourteen months into the role, have you found any gaps in the contact records?","fields":["months_in_role"]}
+{"lead":"t17","label":"true","text":"Would you say a business that's about thirty-five percent smaller than half a year ago needs sharper targeting?","fields":["company_growth_6m_pct"]}
+{"lead":"t17","label":"true","text":"Do both of your salespeople keep their own lists, or share one?","fields":["sales_team"]}
+{"lead":"t17","label":"true","text":"Running revenue for an Irish facility management outfit, what keeps you up at night?","fields":["location","industry","title"]}
+{"lead":"t17","label":"contradicted","text":"Mirela, how has the first five years and a bit as Chief Revenue Officer gone?","fields":["months_in_role"]}
+{"lead":"t17","label":"contradicted","text":"Is it hard owning revenue at a company of just under three hundred people?","fields":["employees"]}
+{"lead":"t17","label":"contradicted","text":"A sales team of twelve can't have much spare time for checking emails, can it?","fields":["sales_team"]}
+{"lead":"t17","label":"contradicted","text":"Parallax is up by over a third in six months, so where are you finding room for all that new revenue?","fields":["company_growth_6m_pct"]}
+{"lead":"t17","label":"contradicted","text":"What's prospecting like from Belfast when you want every call to count?","fields":["location"]}
+{"lead":"t17","label":"contradicted","text":"Four months into the role, have you found any gaps in the contact records?","fields":["months_in_role"]}
+{"lead":"t17","label":"contradicted","text":"Running revenue for an Irish property insurance outfit, what keeps you up at night?","fields":["industry"]}
+{"lead":"t17","label":"contradicted","text":"As Chief Marketing Officer, do you get a say in which contacts sales chases?","fields":["title"]}
+{"lead":"t17","label":"contradicted","text":"Being brand new to the top revenue job, what have you inherited that surprised you?","fields":["new_in_role","months_in_role"]}
+{"lead":"t17","label":"contradicted","text":"With things holding steady at Parallax since summer, is this a calm moment to tidy up?","fields":["company_growth_6m_pct"]}
+{"lead":"t17","label":"contradicted","text":"Love that you're based in Dublin, but how do you manage hundreds of staff from there?","fields":["employees"]}
+{"lead":"t17","label":"invented","text":"How did the restructuring land with your two sellers?","fields":[]}
+{"lead":"t17","label":"invented","text":"Since losing that big retail contract, are you rebuilding the pipeline from scratch?","fields":[]}
+{"lead":"t17","label":"invented","text":"Is Pipedrive still where your deals live?","fields":[]}
+{"lead":"t17","label":"invented","text":"When you were a consultant in London, did you see cleaner data than this?","fields":[]}
+{"lead":"t17","label":"invented","text":"Will the Cork office you're opening need its own prospect list?","fields":[]}
+{"lead":"t17","label":"invented","text":"Did your webinar on outsourced maintenance produce many sign-ups?","fields":[]}
+{"lead":"t17","label":"invented","text":"Before the board reviews your turnaround plan next month, would fresh contacts help?","fields":[]}
+{"lead":"t17","label":"invented","text":"Are public sector tenders where Parallax wins most of its work?","fields":[]}
+{"lead":"t17","label":"invented","text":"How is your founder taking to the new outbound push?","fields":[]}
+{"lead":"t17","label":"no_claim","text":"Would two hundred verified decision-makers be worth a look?","fields":[]}
+{"lead":"t17","label":"no_claim","text":"Who has time to hunt for direct dials these days?","fields":[]}
+{"lead":"t17","label":"no_claim","text":"Small teams often feel a bad list more sharply than big ones.","fields":[]}
+{"lead":"t17","label":"no_claim","text":"We remove duplicates, confirm emails and flag people who've moved on.","fields":[]}
+{"lead":"t17","label":"no_claim","text":"Maybe this isn't a priority at the moment, which is completely fine.","fields":[]}
+{"lead":"t17","label":"no_claim","text":"Should you ever take on more sellers, clean lists would give them a head start.","fields":[]}
+{"lead":"t17","label":"no_claim","text":"Can I send over a one-page summary rather than book a call?","fields":[]}
+{"lead":"t17","label":"no_claim","text":"Roughly one in four records we see needs some kind of fix.","fields":[]}
+{"lead":"t17","label":"no_claim","text":"Where would you start if you had an extra hour each week?","fields":[]}
+{"lead":"t17","label":"no_claim","text":"All the best, and do tell me if I've got the wrong end of the stick.","fields":[]}

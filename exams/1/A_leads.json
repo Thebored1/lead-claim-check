@@ -1,0 +1,30 @@
+{
+ "R": {
+  "id": "31",
+  "first_name": "Sigrid",
+  "company": "Halvorsen Marine",
+  "title": "VP Business Development",
+  "employees": 620,
+  "sales_team": 38,
+  "company_growth_1y_pct": 9,
+  "months_in_role": 17,
+  "new_in_role": false,
+  "location": "Bergen, Norway",
+  "industry": "ship repair"
+ },
+ "S": {
+  "id": "32",
+  "first_name": "Dario",
+  "company": "Plenura",
+  "title": "Sales Enablement Manager",
+  "employees": 54,
+  "sales_team": 13,
+  "company_growth_6m_pct": -7,
+  "months_in_role": 3,
+  "new_in_role": true,
+  "location": "Bologna",
+  "industry": "restaurant software",
+  "summary": "Dario ran a pizzeria for eight years before moving into software. He teaches a sales class on weekends.",
+  "company_description": "Plenura makes table booking and payment tools for independent restaurants in Italy and Spain."
+ }
+}

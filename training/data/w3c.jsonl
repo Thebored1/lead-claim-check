@@ -1,0 +1,80 @@
+{"lead":"t22","label":"true","text":"Cartana's dozen-strong crew installs solar, and I'd bet nobody there has spare afternoons for list cleaning.","fields":["employees","industry"]}
+{"lead":"t22","label":"true","text":"One in six of your colleagues sits in sales, which is a lot riding on two people.","fields":["sales_team","employees"]}
+{"lead":"t22","label":"true","text":"You've been Chief Revenue Officer for a little over a year now.","fields":["title","months_in_role"]}
+{"lead":"t22","label":"true","text":"Up about a third on the year and another twelve percent over six months is a strong run.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"t22","label":"true","text":"A family business since 2005 has had two decades and more to pile up old enquiries.","fields":["company_description"]}
+{"lead":"t22","label":"true","text":"I noticed you're hiring in sales, so clean data for the newcomers might help.","fields":["company_description"]}
+{"lead":"t22","label":"true","text":"Are things in Chicago still as busy as that 33% yearly growth suggests?","fields":["location","company_growth_1y_pct"]}
+{"lead":"t22","label":"true","text":"Fourteen months in, you've seen at least one full cycle of quotes come and go stale.","fields":["months_in_role"]}
+{"lead":"t22","label":"true","text":"The last half-year alone added roughly an eighth to Cartana's size.","fields":["company_growth_6m_pct"]}
+{"lead":"t22","label":"true","text":"With only two sellers at present, more reps on the way would be a big change.","fields":["sales_team","company_description"]}
+{"lead":"t22","label":"contradicted","text":"Cartana's hundred-strong crew installs solar, and I'd bet the lists have grown to match.","fields":["employees"]}
+{"lead":"t22","label":"contradicted","text":"Half of your colleagues sit in sales, which is a lot of seats to keep fed.","fields":["sales_team","employees"]}
+{"lead":"t22","label":"contradicted","text":"You've been Chief Revenue Officer for a little over three years now.","fields":["months_in_role"]}
+{"lead":"t22","label":"contradicted","text":"Down about a third on the year and another twelve percent over six months is a hard run.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"t22","label":"contradicted","text":"A venture-backed business since 2005 has had two decades and more to pile up old enquiries.","fields":["company_description"]}
+{"lead":"t22","label":"contradicted","text":"I noticed you've frozen sales hiring, so getting more from the current list might help.","fields":["company_description"]}
+{"lead":"t22","label":"contradicted","text":"Are things in Denver still as busy as that 33% yearly growth suggests?","fields":["location"]}
+{"lead":"t22","label":"contradicted","text":"Roofing firms like yours live and die on callback speed.","fields":["industry"]}
+{"lead":"t22","label":"contradicted","text":"As head of operations for about a year, you probably see where the handoffs break.","fields":["title"]}
+{"lead":"t22","label":"contradicted","text":"Not many family firms can say they've been going since the 1970s.","fields":["company_description"]}
+{"lead":"t22","label":"contradicted","text":"The last half-year alone added roughly forty percent to Cartana's size.","fields":["company_growth_6m_pct"]}
+{"lead":"t22","label":"invented","text":"How is the commercial rooftop side shaping up after those first few big bids?","fields":[]}
+{"lead":"t22","label":"invented","text":"Before you hand the new hires your Pipedrive export, let us scrub it.","fields":[]}
+{"lead":"t22","label":"invented","text":"Since your founder's daughter took over as president, has the sales approach changed?","fields":[]}
+{"lead":"t22","label":"invented","text":"I saw your post about permit delays stretching to nine weeks.","fields":[]}
+{"lead":"t22","label":"invented","text":"Now that you're buying leads from two aggregators, duplicates must be creeping in.","fields":[]}
+{"lead":"t22","label":"invented","text":"When you opened the Milwaukee depot, did the territory lists get split cleanly?","fields":[]}
+{"lead":"t22","label":"invented","text":"Your five-star reviews from homeowners in Evanston say a lot about the installers.","fields":[]}
+{"lead":"t22","label":"invented","text":"With the target of 400 installs next year, two sellers will be stretched.","fields":[]}
+{"lead":"t22","label":"invented","text":"Congratulations on the utility partnership announced a few weeks back.","fields":[]}
+{"lead":"t22","label":"no_claim","text":"We can verify a thousand homeowner phone numbers in about two days.","fields":[]}
+{"lead":"t22","label":"no_claim","text":"Solar quotes often sit for six months before anyone decides, across the trade as a whole.","fields":[]}
+{"lead":"t22","label":"no_claim","text":"Does Friday at 10 your time suit, or is early next week better?","fields":[]}
+{"lead":"t22","label":"no_claim","text":"If headcount ever tops fifty, our team plan would be the cheaper route.","fields":[]}
+{"lead":"t22","label":"no_claim","text":"My guess is that old quotes are worth a second look, but it's only a guess.","fields":[]}
+{"lead":"t22","label":"no_claim","text":"A new rep with a bad list can lose their first three weeks to wrong numbers.","fields":[]}
+{"lead":"t22","label":"no_claim","text":"Warm wishes to you and yours.","fields":[]}
+{"lead":"t22","label":"no_claim","text":"Twelve percent of the fee back if we miss the deadline, in writing.","fields":[]}
+{"lead":"t22","label":"no_claim","text":"Happy to send a one-page example instead of booking a call.","fields":[]}
+{"lead":"t22","label":"no_claim","text":"Family firms, in general, tend to keep customer notes in more places than they realise.","fields":[]}
+{"lead":"t23","label":"true","text":"Half a year into leading account executives at Orlando-Tek, you'll know which lists the reps avoid.","fields":["months_in_role","title"]}
+{"lead":"t23","label":"true","text":"Doubling in twelve months is rare, even in cybersecurity.","fields":["company_growth_1y_pct","industry"]}
+{"lead":"t23","label":"true","text":"Close to a fifth of the company's 186 people are in sales, by my count.","fields":["sales_team","employees"]}
+{"lead":"t23","label":"true","text":"You spent five years at Foxmoor before this, so you've seen another firm's data habits up close.","fields":["summary"]}
+{"lead":"t23","label":"true","text":"The product line for smaller businesses, launched in 2024, presumably means many more small accounts to track.","fields":["company_description"]}
+{"lead":"t23","label":"true","text":"Am I right that Orlando-Tek is twice the size it was a year ago?","fields":["company_growth_1y_pct"]}
+{"lead":"t23","label":"true","text":"Just under two hundred staff, based in Athens, and growing fast: that's a lot of new records.","fields":["employees","location","company_growth_1y_pct"]}
+{"lead":"t23","label":"true","text":"A sales team of nearly forty can burn through a stale list in a week.","fields":["sales_team"]}
+{"lead":"t23","label":"true","text":"As an Account Executive Team Lead, you likely hear about wrong numbers first.","fields":["title"]}
+{"lead":"t23","label":"true","text":"About two years after that smaller-business launch, the prospect list may need a tidy.","fields":["company_description"]}
+{"lead":"t23","label":"contradicted","text":"Three years into leading account executives at Orlando-Tek, you'll know which lists the reps avoid.","fields":["months_in_role"]}
+{"lead":"t23","label":"contradicted","text":"Growing only ten percent in twelve months is typical, even in cybersecurity.","fields":["company_growth_1y_pct"]}
+{"lead":"t23","label":"contradicted","text":"Close to half of the company's 186 people are in sales, by my count.","fields":["sales_team","employees"]}
+{"lead":"t23","label":"contradicted","text":"You spent two years at Foxmoor before this, so you've had a taste of another firm's data habits.","fields":["summary"]}
+{"lead":"t23","label":"contradicted","text":"The product line for large enterprises, launched in 2024, presumably means longer buying committees.","fields":["company_description"]}
+{"lead":"t23","label":"contradicted","text":"Just under two thousand staff, based in Athens: that's a lot of internal directories.","fields":["employees"]}
+{"lead":"t23","label":"contradicted","text":"I hope Thessaloniki is mild this week and your reps are getting a breather.","fields":["location"]}
+{"lead":"t23","label":"contradicted","text":"Selling logistics software, your team surely finds that buyers change jobs often.","fields":["industry"]}
+{"lead":"t23","label":"contradicted","text":"Your move from Northcape to Orlando-Tek must have brought a new set of accounts.","fields":["summary"]}
+{"lead":"t23","label":"contradicted","text":"As VP of Marketing, you probably care where the leads come from.","fields":["title"]}
+{"lead":"t23","label":"contradicted","text":"With around a dozen sellers in all, each bad record lands on someone you know well.","fields":["sales_team"]}
+{"lead":"t23","label":"invented","text":"How is the Outreach rollout going across your pods?","fields":[]}
+{"lead":"t23","label":"invented","text":"Before you onboard the next ten AEs, it's worth fixing the territory data.","fields":[]}
+{"lead":"t23","label":"invented","text":"Since your reps were told to book eight meetings a week, list quality must be under the microscope.","fields":[]}
+{"lead":"t23","label":"invented","text":"Your panel appearance on phishing trends in Limassol was a highlight.","fields":[]}
+{"lead":"t23","label":"invented","text":"Now that the Sofia office handles outbound, are time zones a nuisance?","fields":[]}
+{"lead":"t23","label":"invented","text":"I hear a shipping group became your biggest customer this summer.","fields":[]}
+{"lead":"t23","label":"invented","text":"When you beat quota by 140% at Foxmoor, what did your lists look like?","fields":[]}
+{"lead":"t23","label":"invented","text":"With Orlando-Tek's funding round expected in the spring, clean pipeline reporting will count.","fields":[]}
+{"lead":"t23","label":"invented","text":"Your manager mentioned that connect rates slid for two quarters running.","fields":[]}
+{"lead":"t23","label":"no_claim","text":"Our checks catch job changes within about thirty days.","fields":[]}
+{"lead":"t23","label":"no_claim","text":"Security buyers as a group are famously wary of unsolicited email, this one included.","fields":[]}
+{"lead":"t23","label":"no_claim","text":"Which would be more useful, a sample file or a ten-minute walkthrough?","fields":[]}
+{"lead":"t23","label":"no_claim","text":"If quota season is near, I can wait until February.","fields":[]}
+{"lead":"t23","label":"no_claim","text":"I'd wager some reps keep private spreadsheets; most sales floors do.","fields":[]}
+{"lead":"t23","label":"no_claim","text":"Forty reps losing twenty minutes a day adds up to over sixty hours a week.","fields":[]}
+{"lead":"t23","label":"no_claim","text":"Yamas, and have a lovely New Year's break.","fields":[]}
+{"lead":"t23","label":"no_claim","text":"We've priced the trial at zero for the first 250 contacts.","fields":[]}
+{"lead":"t23","label":"no_claim","text":"Feel free to forward this to whoever owns sales operations, if anyone does.","fields":[]}
+{"lead":"t23","label":"no_claim","text":"Companies that double in size often outgrow their first CRM setup.","fields":[]}

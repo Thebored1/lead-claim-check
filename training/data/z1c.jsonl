@@ -1,0 +1,80 @@
+{"lead":"k10","label":"true","text":"Leon, three months as Area Sales Manager at Kelso is about when the inherited spreadsheets start to grate.","fields":["months_in_role","title","company"]}
+{"lead":"k10","label":"true","text":"Your sales team of two sits within a company of roughly forty, so every hour counts.","fields":["sales_team","employees"]}
+{"lead":"k10","label":"true","text":"Kelso does food packaging out of Pune, have I got that right?","fields":["industry","location"]}
+{"lead":"k10","label":"true","text":"Headcount fell by over a fifth across the year, but the last six months brought a rebound of around an eighth.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"k10","label":"true","text":"The 2025 product line aimed at smaller businesses presumably means a fresh set of names for a new manager to chase.","fields":["company_description","new_in_role"]}
+{"lead":"k10","label":"true","text":"Being fairly new in post, with just a couple of sellers, you may not have time to verify contacts by hand.","fields":["new_in_role","sales_team"]}
+{"lead":"k10","label":"true","text":"A food packaging firm of 43 people reaching out to smaller businesses needs accurate phone numbers.","fields":["industry","employees","company_description"]}
+{"lead":"k10","label":"true","text":"Since Kelso has been growing again over the past half year, your pipeline may need more names.","fields":["company_growth_6m_pct","company"]}
+{"lead":"k10","label":"true","text":"Running area sales in Pune a quarter of a year in, how does the contact list look?","fields":["title","location","months_in_role"]}
+{"lead":"k10","label":"true","text":"Kelso is smaller than it was twelve months ago, yet it has launched something new for small firms.","fields":["company_growth_1y_pct","company_description"]}
+{"lead":"k10","label":"contradicted","text":"Leon, three years as Area Sales Manager at Kelso is about when the old spreadsheets start to grate.","fields":["months_in_role"]}
+{"lead":"k10","label":"contradicted","text":"Your sales team of twelve sits within a company of roughly forty, so every hour counts.","fields":["sales_team"]}
+{"lead":"k10","label":"contradicted","text":"Kelso does food packaging out of Mumbai, have I got that right?","fields":["location"]}
+{"lead":"k10","label":"contradicted","text":"Headcount fell by over a fifth across the year, and the last six months brought a further slide.","fields":["company_growth_6m_pct"]}
+{"lead":"k10","label":"contradicted","text":"The 2025 product line aimed at large enterprises presumably means a fresh set of names for a new manager to chase.","fields":["company_description"]}
+{"lead":"k10","label":"contradicted","text":"A food packaging firm of 430 people reaching out to smaller businesses needs accurate phone numbers.","fields":["employees"]}
+{"lead":"k10","label":"contradicted","text":"Kelso has had a bumper year, up over twenty percent, on top of the new product line.","fields":["company_growth_1y_pct"]}
+{"lead":"k10","label":"contradicted","text":"As National Marketing Manager in your first few months, you're probably still mapping who buys what.","fields":["title"]}
+{"lead":"k10","label":"contradicted","text":"How are textile buyers taking to you, three months into the job?","fields":["industry"]}
+{"lead":"k10","label":"contradicted","text":"After so long in the role, you must know every packaging buyer around Pune by name.","fields":["months_in_role","new_in_role"]}
+{"lead":"k10","label":"contradicted","text":"It's been ages since Kelso, your Pune employer, put out anything new, so reps may be recycling the same names.","fields":["company_description"]}
+{"lead":"k10","label":"invented","text":"How is the Nashik distributor you signed working out for your two sellers?","fields":[]}
+{"lead":"k10","label":"invented","text":"Since your move from field rep to area manager, has the contact list followed you?","fields":[]}
+{"lead":"k10","label":"invented","text":"The compostable trays in your new product line deserve a better prospect list.","fields":[]}
+{"lead":"k10","label":"invented","text":"Before you bring a third salesperson into the Pune team next quarter, clean the database.","fields":[]}
+{"lead":"k10","label":"invented","text":"Congratulations on the ISO certification; smaller food businesses will notice.","fields":[]}
+{"lead":"k10","label":"invented","text":"I noticed your stall at the Delhi packaging expo, just three months into the job.","fields":[]}
+{"lead":"k10","label":"invented","text":"Now that Kelso's headcount is recovering, your Zoho records probably need attention.","fields":[]}
+{"lead":"k10","label":"invented","text":"Your post about cold-calling bakeries made me laugh, and I suspect other area managers felt seen.","fields":[]}
+{"lead":"k10","label":"invented","text":"With the founder asking you to double orders by March, two sellers will need sharp data.","fields":[]}
+{"lead":"k10","label":"no_claim","text":"We can verify a list of 500 contacts in under a week.","fields":[]}
+{"lead":"k10","label":"no_claim","text":"Small sales teams rarely have spare hours for data entry.","fields":[]}
+{"lead":"k10","label":"no_claim","text":"Which day works for a quick chat?","fields":[]}
+{"lead":"k10","label":"no_claim","text":"I'm guessing small bakeries and caterers can be tricky to track down.","fields":[]}
+{"lead":"k10","label":"no_claim","text":"Not the right person? Point me elsewhere and I'll leave you in peace.","fields":[]}
+{"lead":"k10","label":"no_claim","text":"If you ever cover a second region, the same process scales easily.","fields":[]}
+{"lead":"k10","label":"no_claim","text":"Our checks catch closed businesses, changed numbers and contacts who've left.","fields":[]}
+{"lead":"k10","label":"no_claim","text":"Everyone says their CRM is a bit messy, and they're usually being polite.","fields":[]}
+{"lead":"k10","label":"no_claim","text":"Thanks, and have a good one.","fields":[]}
+{"lead":"k10","label":"no_claim","text":"Would it help if I tidied thirty rows so you can judge the quality yourself?","fields":[]}
+{"lead":"k11","label":"true","text":"Vera, a month into heading enterprise sales at Lindqvist, you're likely still learning the account list.","fields":["months_in_role","title","company"]}
+{"lead":"k11","label":"true","text":"Fifty-one salespeople out of some 340 staff is a sizeable slice of the company.","fields":["sales_team","employees"]}
+{"lead":"k11","label":"true","text":"Lindqvist works in education technology and is based in Wroclaw, if I'm not mistaken.","fields":["industry","location","company"]}
+{"lead":"k11","label":"true","text":"You ran sales at Zenbury, which Lindqvist went on to buy in 2024.","fields":["summary","company_description"]}
+{"lead":"k11","label":"true","text":"Speaking both Spanish and Dutch should serve a new enterprise sales head well.","fields":["summary","new_in_role","title"]}
+{"lead":"k11","label":"true","text":"Headcount slipped slightly over the past year, so your fifty-odd sellers probably need every lead to count.","fields":["company_growth_1y_pct","sales_team"]}
+{"lead":"k11","label":"true","text":"Since the Zenbury acquisition brought two sets of contacts under one roof, duplicates seem a natural risk.","fields":["company_description"]}
+{"lead":"k11","label":"true","text":"An edtech firm of over three hundred people, a touch smaller than a year ago, still has plenty to sell.","fields":["industry","employees","company_growth_1y_pct"]}
+{"lead":"k11","label":"true","text":"Am I right that you're only weeks into the role and have more than fifty sellers to look after?","fields":["months_in_role","new_in_role","sales_team"]}
+{"lead":"k11","label":"true","text":"From Wroclaw you head up enterprise selling, after an earlier spell leading sales at Zenbury.","fields":["location","title","summary"]}
+{"lead":"k11","label":"contradicted","text":"Vera, a year and a half into heading enterprise sales at Lindqvist, you surely know the account list.","fields":["months_in_role","new_in_role"]}
+{"lead":"k11","label":"contradicted","text":"Fifty-one salespeople out of some 1,200 staff is a modest slice of the company.","fields":["employees"]}
+{"lead":"k11","label":"contradicted","text":"Lindqvist works in education technology and is based in Krakow, if I'm not mistaken.","fields":["location"]}
+{"lead":"k11","label":"contradicted","text":"You ran sales at Zenbury, which Lindqvist went on to buy in 2021.","fields":["company_description"]}
+{"lead":"k11","label":"contradicted","text":"Speaking both German and Dutch should serve a new enterprise sales head well.","fields":["summary"]}
+{"lead":"k11","label":"contradicted","text":"Headcount shot up over the past year, so your fifty-odd sellers probably have plenty of new colleagues.","fields":["company_growth_1y_pct"]}
+{"lead":"k11","label":"contradicted","text":"Looking after SMB sales for an edtech company, you must get through a huge volume of contacts.","fields":["title"]}
+{"lead":"k11","label":"contradicted","text":"How is the health tech market treating you after your first month?","fields":["industry"]}
+{"lead":"k11","label":"contradicted","text":"With your team of five still getting to know you, a clean list is a kind welcome gift.","fields":["sales_team"]}
+{"lead":"k11","label":"contradicted","text":"Ever since Zenbury bought Lindqvist, I imagine your sellers have juggled two databases.","fields":["company_description"]}
+{"lead":"k11","label":"contradicted","text":"You ran marketing rather than sales at Zenbury, so heading enterprise sales at Lindqvist must be a change.","fields":["summary"]}
+{"lead":"k11","label":"invented","text":"How are you finding the merger of Zenbury's HubSpot into your own CRM?","fields":[]}
+{"lead":"k11","label":"invented","text":"Your panel appearance at the Warsaw edtech forum was impressive for someone a month into the job.","fields":[]}
+{"lead":"k11","label":"invented","text":"Since Lindqvist won the national schools contract, your fifty-one sellers must be stretched.","fields":[]}
+{"lead":"k11","label":"invented","text":"Now that your Madrid office is open, the Spanish will come in handy.","fields":[]}
+{"lead":"k11","label":"invented","text":"Before you restructure the enterprise team into verticals, check who is actually still at each account.","fields":[]}
+{"lead":"k11","label":"invented","text":"I read that university renewals are your biggest worry this year in Wroclaw.","fields":[]}
+{"lead":"k11","label":"invented","text":"You managed eighteen people at Zenbury, so fifty-one is quite a step up.","fields":[]}
+{"lead":"k11","label":"invented","text":"Your new CRO reportedly wants pipeline doubled, which puts pressure on an enterprise lead.","fields":[]}
+{"lead":"k11","label":"invented","text":"When you hire your two Dutch-speaking account executives, clean Benelux data will matter.","fields":[]}
+{"lead":"k11","label":"no_claim","text":"Acquisitions often leave the same buyer listed three different ways.","fields":[]}
+{"lead":"k11","label":"no_claim","text":"We merge duplicates, refresh titles and tell you which contacts have gone quiet for good.","fields":[]}
+{"lead":"k11","label":"no_claim","text":"Might next Tuesday afternoon be free?","fields":[]}
+{"lead":"k11","label":"no_claim","text":"I'd imagine university procurement chains are a maze to map.","fields":[]}
+{"lead":"k11","label":"no_claim","text":"One reply saying \"not now\" is enough, and I'll check back in spring or not at all.","fields":[]}
+{"lead":"k11","label":"no_claim","text":"Were you ever to expand into Asia, we could help with lists there too.","fields":[]}
+{"lead":"k11","label":"no_claim","text":"Roughly one contact in four changes something important each year.","fields":[]}
+{"lead":"k11","label":"no_claim","text":"Who on your side would want to see a sample first?","fields":[]}
+{"lead":"k11","label":"no_claim","text":"Wishing you a calm start to January.","fields":[]}
+{"lead":"k11","label":"no_claim","text":"Enterprise deals can stall for months over one missing name.","fields":[]}

@@ -1,0 +1,80 @@
+{"lead":"n22","label":"true","text":"Piquet is bigger by more than a quarter than it was a year ago, and I'd bet the CRM shows it.","fields":["company_growth_1y_pct"]}
+{"lead":"n22","label":"true","text":"You've been taking on people at quite a clip these past twelve months.","fields":["company_growth_1y_pct"]}
+{"lead":"n22","label":"true","text":"Even in just the last six months, headcount has climbed noticeably.","fields":["company_growth_6m_pct"]}
+{"lead":"n22","label":"true","text":"Growth has continued since the summer, though the half-year rise is under a tenth.","fields":["company_growth_6m_pct"]}
+{"lead":"n22","label":"true","text":"Viktor, north of five hundred people in sales is a lot of address books to keep straight.","fields":["sales_team"]}
+{"lead":"n22","label":"true","text":"Getting on for four thousand employees means the same clinic gets typed in several ways.","fields":["employees"]}
+{"lead":"n22","label":"true","text":"Nearly a decade at Brennick will have shown you what stale territory data does.","fields":["summary"]}
+{"lead":"n22","label":"true","text":"Is Swiss precision any help against duplicate accounts?","fields":["location"]}
+{"lead":"n22","label":"true","text":"My note is bound for the shores of Lake Geneva, so I'll keep it tidy.","fields":["location"]}
+{"lead":"n22","label":"true","text":"Your reps are out on the road, and you're the VP they answer to.","fields":["title"]}
+{"lead":"n22","label":"true","text":"Supplying dentists with their kit means keeping track of thousands of practices, I'd imagine.","fields":["industry"]}
+{"lead":"n22","label":"true","text":"You haven't had half a year in the VP role at Piquet yet.","fields":["months_in_role","title"]}
+{"lead":"n22","label":"contradicted","text":"As VP of Inside Sales, you know how much dialling time bad numbers waste.","fields":["title"]}
+{"lead":"n22","label":"contradicted","text":"Heading field marketing at Piquet, you must hand a lot of event lists to sales.","fields":["title"]}
+{"lead":"n22","label":"contradicted","text":"Field service is your remit as VP, so clinic addresses matter.","fields":["title"]}
+{"lead":"n22","label":"contradicted","text":"Piquet has stayed much the same size all year, which at least keeps territories stable.","fields":["company_growth_1y_pct"]}
+{"lead":"n22","label":"contradicted","text":"Trimming the workforce over the past year will have left some accounts without an owner.","fields":["company_growth_1y_pct"]}
+{"lead":"n22","label":"contradicted","text":"More than doubling your headcount in twelve months is bound to strain the CRM.","fields":["company_growth_1y_pct"]}
+{"lead":"n22","label":"contradicted","text":"In a tiny firm like Piquet, I suppose everyone shares one spreadsheet.","fields":["employees"]}
+{"lead":"n22","label":"contradicted","text":"Your dozen or so field reps probably each keep a private list.","fields":["sales_team"]}
+{"lead":"n22","label":"contradicted","text":"Austrian clinics can be hard to reach, as your home base has no doubt taught you.","fields":["location"]}
+{"lead":"n22","label":"contradicted","text":"Veterinary supply is a relationship game, and yours is no exception.","fields":["industry"]}
+{"lead":"n22","label":"contradicted","text":"Having run field sales at Piquet for years now, you'll remember when the data was clean.","fields":["months_in_role"]}
+{"lead":"n22","label":"invented","text":"As VP Field Sales in Geneva, you're no doubt preparing for the Cologne dental show.","fields":[]}
+{"lead":"n22","label":"invented","text":"Your 28% growth, driven by the new intraoral scanner, must have reps scrambling for leads.","fields":[]}
+{"lead":"n22","label":"invented","text":"The 556 people in sales, split across twelve territories, can't all be tidy record keepers.","fields":[]}
+{"lead":"n22","label":"invented","text":"At Brennick you spent nine years working up from rep, so you know the pain firsthand.","fields":[]}
+{"lead":"n22","label":"invented","text":"Four months in, you've reportedly been asked to rebuild the pipeline at Piquet.","fields":[]}
+{"lead":"n22","label":"invented","text":"Since Piquet's move to Dynamics, I suspect your 3,712 colleagues have met a few duplicates.","fields":[]}
+{"lead":"n22","label":"invented","text":"Saw you're hiring forty more reps; dental equipment must be booming for you.","fields":[]}
+{"lead":"n22","label":"invented","text":"You left Brennick after nine years alongside your old CEO, I understand.","fields":[]}
+{"lead":"n22","label":"invented","text":"With France now under your field team, Viktor, the Geneva lists will need company.","fields":[]}
+{"lead":"n22","label":"no_claim","text":"Gleanmark pulls a Sales Navigator search into a CSV your reps can actually sort.","fields":[]}
+{"lead":"n22","label":"no_claim","text":"We designed Ferrule to catch the same account entered three different ways.","fields":[]}
+{"lead":"n22","label":"no_claim","text":"Our service, Winnowell, checks every email in an Excel sheet before a campaign goes out.","fields":[]}
+{"lead":"n22","label":"no_claim","text":"Databarrow keeps HubSpot contacts current without anyone lifting a finger.","fields":[]}
+{"lead":"n22","label":"no_claim","text":"Subject: territory lists that don't lie","fields":[]}
+{"lead":"n22","label":"no_claim","text":"Could I borrow ten minutes on Thursday?","fields":[]}
+{"lead":"n22","label":"no_claim","text":"Field reps would rather drive two hours than fix a spreadsheet.","fields":[]}
+{"lead":"n22","label":"no_claim","text":"Cheers, and safe travels to whoever is on the road.","fields":[]}
+{"lead":"n23","label":"true","text":"Zelkova has shrunk by nearly a tenth over the past year.","fields":["company_growth_1y_pct"]}
+{"lead":"n23","label":"true","text":"Giulia, with rather fewer people around than twelve months ago, who's minding the contact data?","fields":["company_growth_1y_pct"]}
+{"lead":"n23","label":"true","text":"A noticeable but not drastic drop in headcount this year, if my notes are right.","fields":["company_growth_1y_pct"]}
+{"lead":"n23","label":"true","text":"Roughly one in eleven seats that were filled a year ago has gone.","fields":["company_growth_1y_pct"]}
+{"lead":"n23","label":"true","text":"Close to two hundred colleagues can leave a lot of half-updated client records behind.","fields":["employees"]}
+{"lead":"n23","label":"true","text":"Half a dozen or so people selling is a tight group.","fields":["sales_team"]}
+{"lead":"n23","label":"true","text":"You've barely had time to find the kettle in your new role.","fields":["months_in_role","new_in_role"]}
+{"lead":"n23","label":"true","text":"I hope the Kenyan capital is treating you well.","fields":["location"]}
+{"lead":"n23","label":"true","text":"East Africa is new territory for my outreach, so bear with me.","fields":["location"]}
+{"lead":"n23","label":"true","text":"Your biggest clients are your patch, and their org charts never sit still.","fields":["title"]}
+{"lead":"n23","label":"true","text":"Offices and retail space change hands, and so do the people who lease them, as anyone in your line knows.","fields":["industry"]}
+{"lead":"n23","label":"true","text":"Looking after major accounts with a compact sales team leaves little room for data chores.","fields":["title","sales_team"]}
+{"lead":"n23","label":"contradicted","text":"As head of new business, you're probably hungry for fresh names.","fields":["title"]}
+{"lead":"n23","label":"contradicted","text":"You lead customer success at Zelkova, so tenant contacts are presumably your daily bread.","fields":["title"]}
+{"lead":"n23","label":"contradicted","text":"Channel accounts are yours to run, which means other firms' data becomes your problem.","fields":["title"]}
+{"lead":"n23","label":"contradicted","text":"Zelkova's been on a hiring run this past year, hasn't it?","fields":["company_growth_1y_pct"]}
+{"lead":"n23","label":"contradicted","text":"Shrinking by well over half in a year must have gutted your account records.","fields":["company_growth_1y_pct"]}
+{"lead":"n23","label":"contradicted","text":"A year of healthy expansion probably filled the CRM faster than anyone could check it.","fields":["company_growth_1y_pct"]}
+{"lead":"n23","label":"contradicted","text":"Coordinating a vast army of salespeople around key clients takes discipline.","fields":["sales_team"]}
+{"lead":"n23","label":"contradicted","text":"Zelkova being a five-person boutique, you likely know every contact by heart.","fields":["employees"]}
+{"lead":"n23","label":"contradicted","text":"Tanzanian property contacts can be elusive, as your local team will know.","fields":["location"]}
+{"lead":"n23","label":"contradicted","text":"Residential lettings generate a mountain of enquiries, and that's your world.","fields":["industry"]}
+{"lead":"n23","label":"contradicted","text":"You've held the key accounts brief for ages, so none of this will be news.","fields":["months_in_role","new_in_role"]}
+{"lead":"n23","label":"invented","text":"As Head of Key Accounts in Nairobi, you're likely busy with the Westlands tower leasing.","fields":[]}
+{"lead":"n23","label":"invented","text":"Congrats on the new role; moving over from a rival brokerage can't have been a small step.","fields":[]}
+{"lead":"n23","label":"invented","text":"With headcount down 9% after the restructure, you've probably absorbed extra accounts.","fields":[]}
+{"lead":"n23","label":"invented","text":"Your seven salespeople, all working out of Salesforce, deserve cleaner records.","fields":[]}
+{"lead":"n23","label":"invented","text":"Zelkova's 192 staff managing industrial parks across the region must produce plenty of contacts.","fields":[]}
+{"lead":"n23","label":"invented","text":"You were promoted a month ago to win back the banking clients, I gather.","fields":[]}
+{"lead":"n23","label":"invented","text":"Giulia, your Italian clients and your Nairobi ones probably live in separate spreadsheets.","fields":[]}
+{"lead":"n23","label":"invented","text":"Since Zelkova opened in Kampala, keeping commercial property contacts straight has surely got harder.","fields":[]}
+{"lead":"n23","label":"invented","text":"I read that your top ten accounts bring in most of the revenue; as head of them, you'd know.","fields":[]}
+{"lead":"n23","label":"no_claim","text":"Husklight reads a CSV of client contacts and tells you which ones have changed jobs.","fields":[]}
+{"lead":"n23","label":"no_claim","text":"We built Tamsel to spare account teams the copy-and-paste from LinkedIn.","fields":[]}
+{"lead":"n23","label":"no_claim","text":"Rowanfile cleans, enriches and returns your Excel list, usually the same day.","fields":[]}
+{"lead":"n23","label":"no_claim","text":"Plug Kestrelist into HubSpot and missing phone numbers start filling themselves in.","fields":[]}
+{"lead":"n23","label":"no_claim","text":"One idea about your client list","fields":[]}
+{"lead":"n23","label":"no_claim","text":"No rush; this can wait until your inbox calms down.","fields":[]}
+{"lead":"n23","label":"no_claim","text":"Key relationships tend to outlast the records that describe them.","fields":[]}
+{"lead":"n23","label":"no_claim","text":"All the best from our small corner of the data world.","fields":[]}

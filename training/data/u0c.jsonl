@@ -1,0 +1,80 @@
+{"lead":"u4","label":"no_claim","text":"Reliable contact lists for Eskmere","fields":[]}
+{"lead":"u4","label":"no_claim","text":"Thea, may I check a list for you?","fields":[]}
+{"lead":"u4","label":"no_claim","text":"Only pay for numbers that work","fields":[]}
+{"lead":"u4","label":"no_claim","text":"From LinkedIn search to finished list in minutes","fields":[]}
+{"lead":"u4","label":"no_claim","text":"Can we find ten minutes before the end of the month?","fields":[]}
+{"lead":"u4","label":"no_claim","text":"Pick a day that suits you and I'll show you how it works on a real list.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"Is this something you'd want to look at yourself, or would a colleague be the better contact?","fields":[]}
+{"lead":"u4","label":"no_claim","text":"Reply with the word sample and you'll have 30 verified contacts in your inbox today.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"Contactry finds the right person in a company, checks the phone number and writes both into your CRM.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"Your reps would get a ready list every morning at eight.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"When someone leaves a company, we update the record within seven days.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"We cover 48 countries, including all of Scandinavia.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"Contactry replaces the usual mix of browser tabs, copy and paste, and guesswork with one search box.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"The first 250 contacts are free, and there's no card needed.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"One dashboard would show you how many contacts are verified, outdated or missing.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"More of your team's calls would end in a conversation, which is the whole point.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"Old Excel lists are no problem: upload them and we bring them up to date.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"We do one thing, which is keep sales contact lists correct and complete.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"Rolling out Contactry at Eskmere would take a day, including a one-hour training session for your reps and a test import that you can check before anything goes live.","fields":[]}
+{"lead":"u4","label":"no_claim","text":"A pipeline built on checked contacts is easier to forecast, and that's what your team would get.","fields":[]}
+{"lead":"u4","label":"invented","text":"Your reps waste one call in three on a number that's been disconnected.","fields":[]}
+{"lead":"u4","label":"invented","text":"Eskmere's customer list still lives in Excel, and that's where mistakes creep in.","fields":[]}
+{"lead":"u4","label":"invented","text":"You check lead lists yourself in the evenings, and Contactry would give you that time back.","fields":[]}
+{"lead":"u4","label":"invented","text":"Nobody at Eskmere has been updating contacts since you let your last data supplier go.","fields":[]}
+{"lead":"u4","label":"invented","text":"Your CRM holds around 40,000 contacts, and most of them have no direct dial.","fields":[]}
+{"lead":"u4","label":"invented","text":"Now that you're expanding into Germany, your SDRs need German numbers that work.","fields":[]}
+{"lead":"u4","label":"invented","text":"Eskmere employs 600 people, so a central contact database would save a lot of double work.","fields":[]}
+{"lead":"u4","label":"invented","text":"Your sales team has asked for better lists more than once.","fields":[]}
+{"lead":"u4","label":"invented","text":"The Salesforce licences you bought last year aren't paying off because the data is poor.","fields":[]}
+{"lead":"u4","label":"invented","text":"Eskmere loses deals because its reps reach the buyer too late.","fields":[]}
+{"lead":"u4","label":"true","text":"With 135 people in sales, one bad list at Eskmere could get expensive very quickly.","fields":["sales_team"]}
+{"lead":"u4","label":"true","text":"Eskmere is down 35 percent over six months, and Contactry could take the list work off the people who are still there.","fields":["company_growth_6m_pct"]}
+{"lead":"u4","label":"true","text":"Over the past year Eskmere has grown by more than half, and contact data tends to fall behind at that speed.","fields":["company_growth_1y_pct"]}
+{"lead":"u4","label":"true","text":"We hold verified contacts for garages and wholesalers, which should be useful to an automotive parts company like yours.","fields":["industry"]}
+{"lead":"u4","label":"true","text":"You're the founder of Eskmere, so here's the price up front: 40 cents per verified contact.","fields":["title"]}
+{"lead":"u4","label":"true","text":"Our Norwegian-speaking support team would look after you, given that you're in Trondheim.","fields":["location"]}
+{"lead":"u4","label":"contradicted","text":"Twelve salespeople can't afford to chase dead numbers, and that's the size of your team at Eskmere.","fields":["sales_team"]}
+{"lead":"u4","label":"contradicted","text":"Eskmere has lost 20 percent of its staff over the past year, so every working number counts.","fields":["company_growth_1y_pct"]}
+{"lead":"u4","label":"contradicted","text":"I'm contacting you as Eskmere's payroll manager, because we only charge for contacts we can verify.","fields":["title"]}
+{"lead":"u4","label":"contradicted","text":"Food wholesalers like Eskmere get a ready-made list of restaurant buyers from us on day one.","fields":["industry"]}
+{"lead":"u5","label":"no_claim","text":"Tidy contact data for Foxglove","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Henrik, a data check at no cost","fields":[]}
+{"lead":"u5","label":"no_claim","text":"CRM clean-up without the spreadsheet","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Enriched leads, synced every night","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Does Monday at ten work for a first conversation?","fields":[]}
+{"lead":"u5","label":"no_claim","text":"I can run a free check on 1,000 of your records if you'd like to see results first.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Let me know if you'd prefer the technical details in writing.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Happy to set up a sandbox so you can test it without touching live data.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Recordwise finds duplicates, merges them by your rules and keeps a full log.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"You decide which fields may be overwritten, and everything else stays as it is.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Our API returns an enriched contact in less than two seconds.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Clean records make territory planning and reporting easier, whichever CRM you use.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Recordwise syncs with Salesforce and HubSpot in both directions, every 15 minutes.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Your SDRs could pull a list from Sales Navigator and find it in the CRM, already checked.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Every phone number gets a status: verified, unverified or out of service.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"We'd agree a target with you up front, for example 95 percent complete records after 60 days, and if we miss it you don't pay for the second month.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Any new hire in your sales team would start with a call list they can use on the first day.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Recordwise costs the same whether two or two hundred reps use it.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"Somebody has to keep contact data tidy, and we think software should do it.","fields":[]}
+{"lead":"u5","label":"no_claim","text":"The result for Foxglove would be one contact list that sales and marketing can both rely on.","fields":[]}
+{"lead":"u5","label":"invented","text":"Every Friday your team exports from Salesforce to Excel just to remove duplicates.","fields":[]}
+{"lead":"u5","label":"invented","text":"Foxglove's reps don't log their calls because the contact records are wrong.","fields":[]}
+{"lead":"u5","label":"invented","text":"You have one full-time person doing nothing but data entry.","fields":[]}
+{"lead":"u5","label":"invented","text":"Only 60 percent of the accounts in your CRM have an owner, and Recordwise can assign the rest.","fields":[]}
+{"lead":"u5","label":"invented","text":"Your contract with your data provider runs out in March, so now is the time to compare.","fields":[]}
+{"lead":"u5","label":"invented","text":"Your reps have gone back to their own private spreadsheets.","fields":[]}
+{"lead":"u5","label":"invented","text":"The board wants better forecasts from you this year, and that starts with cleaner contacts.","fields":[]}
+{"lead":"u5","label":"invented","text":"Your SDRs each make 80 dials a day, and a good share of them go nowhere.","fields":[]}
+{"lead":"u5","label":"invented","text":"Foxglove's email domain has been flagged for spam, which is what happens when lists aren't verified.","fields":[]}
+{"lead":"u5","label":"invented","text":"You've already tried to clean the CRM twice, and the duplicates came back.","fields":[]}
+{"lead":"u5","label":"true","text":"22 salespeople is a manageable number: Foxglove could have everyone on Recordwise within a week.","fields":["sales_team"]}
+{"lead":"u5","label":"true","text":"Sales operations is your area, so I'll skip the slogans and tell you how the matching works.","fields":["title"]}
+{"lead":"u5","label":"true","text":"Foxglove works with customers in 9 countries, and we can check phone numbers in all of them.","fields":["company_description"]}
+{"lead":"u5","label":"true","text":"Foxglove has grown 24 percent in half a year, and that's often when duplicate records start to pile up.","fields":["company_growth_6m_pct"]}
+{"lead":"u5","label":"true","text":"After a little over a year as Director of Sales Operations, you can probably name the fields that matter most, and we'd start with those.","fields":["months_in_role","title"]}
+{"lead":"u5","label":"true","text":"Our template for makers of e-commerce tools would give Foxglove a head start on lead scoring.","fields":["industry"]}
+{"lead":"u5","label":"contradicted","text":"Foxglove looks after some 3,000 customers, and Recordwise would keep every one of those contacts up to date.","fields":["company_description"]}
+{"lead":"u5","label":"contradicted","text":"You took over as Director of Sales Operations only last week, so an audit of the contact data would be a sensible first step.","fields":["months_in_role","new_in_role"]}
+{"lead":"u5","label":"contradicted","text":"Foxglove got 30 percent smaller in the last six months, and automation can cover for some of the missing hands.","fields":["company_growth_6m_pct"]}
+{"lead":"u5","label":"contradicted","text":"Seeing that you live and work in Glasgow, I'd suggest our Scottish user meeting as a place to talk.","fields":["location"]}

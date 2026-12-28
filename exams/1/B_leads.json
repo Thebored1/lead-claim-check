@@ -1,0 +1,30 @@
+{
+ "T": {
+  "id": "33",
+  "first_name": "Mwende",
+  "company": "Kilifi Grid",
+  "title": "Chief Revenue Officer",
+  "employees": 1450,
+  "sales_team": 95,
+  "company_growth_6m_pct": 21,
+  "months_in_role": 44,
+  "new_in_role": false,
+  "location": "Nairobi",
+  "industry": "off-grid solar",
+  "company_description": "Kilifi Grid leases solar kits to rural households and shops. It raised a Series C in 2025 and works in four East African countries."
+ },
+ "U": {
+  "id": "34",
+  "first_name": "Callum",
+  "company": "Fenwright",
+  "title": "Inside Sales Team Lead",
+  "employees": 19,
+  "sales_team": 4,
+  "company_growth_1y_pct": -24,
+  "months_in_role": 8,
+  "new_in_role": false,
+  "location": "Dundee",
+  "industry": "laboratory glassware",
+  "summary": "Callum moved over from customer support at the same company."
+ }
+}

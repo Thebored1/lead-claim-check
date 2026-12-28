@@ -1,0 +1,80 @@
+{"lead":"t2","label":"true","text":"Oksana, six months into the VP Marketing job is a sensible time to audit the database.","fields":["months_in_role","title"]}
+{"lead":"t2","label":"true","text":"Doubling in a year puts real strain on any contact list.","fields":["company_growth_1y_pct"]}
+{"lead":"t2","label":"true","text":"With around forty people, Upstream Nine probably can't spare anyone for data entry.","fields":["employees"]}
+{"lead":"t2","label":"true","text":"A two-person sales team needs every lead to count.","fields":["sales_team"]}
+{"lead":"t2","label":"true","text":"Founded back in 1974 and still in automotive parts today, your company must have gathered a great many contacts over the years, some of whom have surely retired by now.","fields":["company_description","industry"]}
+{"lead":"t2","label":"true","text":"I read that you opened a Cologne office last year, hence this note.","fields":["company_description"]}
+{"lead":"t2","label":"true","text":"Your guide to discovery calls suggests you care about asking the right people the right questions.","fields":["summary"]}
+{"lead":"t2","label":"true","text":"Mid-market accounts are your focus, as I understand it.","fields":["summary"]}
+{"lead":"t2","label":"true","text":"Half a year in post, and marketing for a Milan firm that's twice its size of a year ago.","fields":["months_in_role","location","company_growth_1y_pct","title"]}
+{"lead":"t2","label":"true","text":"Upstream Nine has been around for over fifty years, which is a lot of old contacts.","fields":["company_description"]}
+{"lead":"t2","label":"contradicted","text":"Oksana, three years into the VP Marketing job is a sensible time to audit the database.","fields":["months_in_role"]}
+{"lead":"t2","label":"contradicted","text":"Halving in a year puts real strain on any contact list.","fields":["company_growth_1y_pct"]}
+{"lead":"t2","label":"contradicted","text":"With around four hundred people, Upstream Nine probably can't spare anyone for data entry.","fields":["employees"]}
+{"lead":"t2","label":"contradicted","text":"A twenty-person sales team needs every lead to count.","fields":["sales_team"]}
+{"lead":"t2","label":"contradicted","text":"Founded back in 2004, your company is still young for the automotive parts trade.","fields":["company_description"]}
+{"lead":"t2","label":"contradicted","text":"I read that you opened a Vienna office last year, hence this note.","fields":["company_description"]}
+{"lead":"t2","label":"contradicted","text":"Your guide to cold calling scripts suggests you care about how conversations start.","fields":["summary"]}
+{"lead":"t2","label":"contradicted","text":"Enterprise giants are your focus, as I understand it, not the middle of the market.","fields":["summary"]}
+{"lead":"t2","label":"contradicted","text":"Since you head up sales as VP, I thought this would land on the right desk.","fields":["title"]}
+{"lead":"t2","label":"contradicted","text":"Greetings to Turin, and I hope the VP Marketing role is treating you well.","fields":["location"]}
+{"lead":"t2","label":"contradicted","text":"Aerospace components are a demanding market, so your contact data has to be sharp.","fields":["industry"]}
+{"lead":"t2","label":"invented","text":"How did the Cologne team take to your new CRM?","fields":[]}
+{"lead":"t2","label":"invented","text":"Your panel appearance at Automechanika caught my eye.","fields":[]}
+{"lead":"t2","label":"invented","text":"Since bringing on a demand generation manager, you've no doubt stepped up campaigns.","fields":[]}
+{"lead":"t2","label":"invented","text":"Before you launch the spring email campaign, let's verify those addresses.","fields":[]}
+{"lead":"t2","label":"invented","text":"I know your Marketo database has been giving you trouble.","fields":[]}
+{"lead":"t2","label":"invented","text":"Congratulations on winning that large distributor contract in Spain.","fields":[]}
+{"lead":"t2","label":"invented","text":"When you were at your previous agency, you probably bought lists like these.","fields":[]}
+{"lead":"t2","label":"invented","text":"Now that the rebrand is done, the contact records deserve the same polish.","fields":[]}
+{"lead":"t2","label":"invented","text":"Your CEO's comments about expanding into Poland got me thinking.","fields":[]}
+{"lead":"t2","label":"no_claim","text":"We verify every email address before it goes back to you.","fields":[]}
+{"lead":"t2","label":"no_claim","text":"Pricing starts per record, so small lists stay cheap.","fields":[]}
+{"lead":"t2","label":"no_claim","text":"Good marketing rarely survives a bad mailing list.","fields":[]}
+{"lead":"t2","label":"no_claim","text":"Are you the right person to ask about this?","fields":[]}
+{"lead":"t2","label":"no_claim","text":"No pressure at all, and feel free to ignore this.","fields":[]}
+{"lead":"t2","label":"no_claim","text":"Perhaps your list is already spotless, in which case I envy you.","fields":[]}
+{"lead":"t2","label":"no_claim","text":"If you ever write a second guide, clean data might earn a chapter.","fields":[]}
+{"lead":"t2","label":"no_claim","text":"I can do Thursday morning or Friday after lunch.","fields":[]}
+{"lead":"t2","label":"no_claim","text":"We've trimmed lists of 10,000 names down to the ones worth emailing.","fields":[]}
+{"lead":"t2","label":"no_claim","text":"Best wishes from all of us here.","fields":[]}
+{"lead":"t3","label":"true","text":"Pavel, congratulations on the fairly recent move into sales operations at Vaxley; I know the first stretch is busy, so I will keep this short and come straight to the point.","fields":["new_in_role","title"]}
+{"lead":"t3","label":"true","text":"Two months in, you're probably still finding out what's hiding in the CRM.","fields":["months_in_role"]}
+{"lead":"t3","label":"true","text":"Supporting a sales team of nearly ninety is a big brief.","fields":["sales_team"]}
+{"lead":"t3","label":"true","text":"You spent nine years at Pinnar, so you've seen how lists age.","fields":["summary"]}
+{"lead":"t3","label":"true","text":"Vaxley serves roughly three thousand customers, which means plenty of contacts to keep straight.","fields":["company_description"]}
+{"lead":"t3","label":"true","text":"With customers spread over nine countries, formatting phone numbers alone must be fun.","fields":["company_description"]}
+{"lead":"t3","label":"true","text":"Am I right that Vaxley is in travel booking and you're based in Manchester?","fields":["industry","location"]}
+{"lead":"t3","label":"true","text":"Six percent growth over half a year is steady going.","fields":["company_growth_6m_pct"]}
+{"lead":"t3","label":"true","text":"After almost a decade at Pinnar, a fresh start must be energising.","fields":["summary"]}
+{"lead":"t3","label":"true","text":"The company is slightly larger than it was six months ago, I gather.","fields":["company_growth_6m_pct"]}
+{"lead":"t3","label":"contradicted","text":"Pavel, congratulations on the fairly recent move into revenue marketing at Vaxley.","fields":["title"]}
+{"lead":"t3","label":"contradicted","text":"Two years in, you've probably found out what's hiding in the CRM.","fields":["months_in_role"]}
+{"lead":"t3","label":"contradicted","text":"Supporting a sales team of nearly nine hundred is a big brief.","fields":["sales_team"]}
+{"lead":"t3","label":"contradicted","text":"You spent three years at Pinnar, so you've seen how lists age.","fields":["summary"]}
+{"lead":"t3","label":"contradicted","text":"Vaxley serves roughly thirty thousand customers, which means plenty of contacts to keep straight.","fields":["company_description"]}
+{"lead":"t3","label":"contradicted","text":"With customers spread over nineteen countries, formatting phone numbers alone must be fun.","fields":["company_description"]}
+{"lead":"t3","label":"contradicted","text":"Am I right that Vaxley is in travel booking and you're based in Leeds?","fields":["location"]}
+{"lead":"t3","label":"contradicted","text":"Having been a fixture in your current role for ages, you'll know its quirks.","fields":["months_in_role","new_in_role"]}
+{"lead":"t3","label":"contradicted","text":"Insurance broking moves quickly, and I expect Vaxley's records do too.","fields":["industry"]}
+{"lead":"t3","label":"contradicted","text":"Your time before Vaxley, all those years at Corvid, must have taught you plenty.","fields":["summary"]}
+{"lead":"t3","label":"contradicted","text":"It can't be easy running sales ops while the company is shrinking.","fields":["company_growth_6m_pct"]}
+{"lead":"t3","label":"invented","text":"How is the rollout of Outreach going?","fields":[]}
+{"lead":"t3","label":"invented","text":"Since your new VP of Sales arrived, I expect reporting has been under scrutiny.","fields":[]}
+{"lead":"t3","label":"invented","text":"I heard you're planning to merge two CRM instances in the spring.","fields":[]}
+{"lead":"t3","label":"invented","text":"Your LinkedIn comment about lead routing struck a chord with me.","fields":[]}
+{"lead":"t3","label":"invented","text":"Before you renew ZoomInfo, give our sample a try.","fields":[]}
+{"lead":"t3","label":"invented","text":"The Dublin office you just opened will need its own prospect list.","fields":[]}
+{"lead":"t3","label":"invented","text":"When you hired that data analyst, was cleanup part of the job?","fields":[]}
+{"lead":"t3","label":"invented","text":"I understand your reps have been complaining about wrong numbers.","fields":[]}
+{"lead":"t3","label":"invented","text":"Loved Vaxley's announcement about the airline partnership.","fields":[]}
+{"lead":"t3","label":"no_claim","text":"Our team removes duplicates, fixes formatting and fills the gaps.","fields":[]}
+{"lead":"t3","label":"no_claim","text":"Try us on a hundred records before deciding anything.","fields":[]}
+{"lead":"t3","label":"no_claim","text":"Sales operations people tend to inherit everyone else's spreadsheet habits.","fields":[]}
+{"lead":"t3","label":"no_claim","text":"Is data quality on your list for this quarter?","fields":[]}
+{"lead":"t3","label":"no_claim","text":"Happy to work around your diary.","fields":[]}
+{"lead":"t3","label":"no_claim","text":"I suspect nobody joins a company hoping to deduplicate contacts.","fields":[]}
+{"lead":"t3","label":"no_claim","text":"If a tenth of your records were wrong, would anyone notice?","fields":[]}
+{"lead":"t3","label":"no_claim","text":"A clean list can save each rep an hour or more a week.","fields":[]}
+{"lead":"t3","label":"no_claim","text":"Tell me to go away and I will, politely.","fields":[]}
+{"lead":"t3","label":"no_claim","text":"All the very best.","fields":[]}

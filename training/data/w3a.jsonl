@@ -1,0 +1,80 @@
+{"lead":"t18","label":"true","text":"Running an eleven-person company like Rowanda probably leaves little slack, so I'll keep this short.","fields":["employees","company"]}
+{"lead":"t18","label":"true","text":"Am I right that two of your eleven people are in sales?","fields":["sales_team","employees"]}
+{"lead":"t18","label":"true","text":"You're just shy of two years into the CEO seat, which is usually when old contact lists start to grate.","fields":["months_in_role","title"]}
+{"lead":"t18","label":"true","text":"Ten percent growth over the past year is a tidy result for an e-commerce tools business.","fields":["company_growth_1y_pct","industry"]}
+{"lead":"t18","label":"true","text":"Someone who started out as an SDR knows what a bad phone number costs.","fields":["summary"]}
+{"lead":"t18","label":"true","text":"Since Rowanda dates back to 1996, it has roughly three decades behind it.","fields":["company_description"]}
+{"lead":"t18","label":"true","text":"With the Helsinki office having opened only last year, I thought contact data might be on your mind.","fields":["company_description"]}
+{"lead":"t18","label":"true","text":"Fewer than a dozen staff, based in Austin: did I get that right?","fields":["employees","location"]}
+{"lead":"t18","label":"true","text":"Your engineering training suggests you'd rather see the numbers than hear a pitch.","fields":["summary"]}
+{"lead":"t18","label":"true","text":"Sales makes up a bit under a fifth of Rowanda's headcount, a lean ratio.","fields":["sales_team","employees"]}
+{"lead":"t18","label":"contradicted","text":"Running a forty-person company like Rowanda probably leaves little slack, so I'll keep this short.","fields":["employees"]}
+{"lead":"t18","label":"contradicted","text":"Am I right that seven of your eleven people are in sales?","fields":["sales_team"]}
+{"lead":"t18","label":"contradicted","text":"You're just shy of five years into the CEO seat, which is usually when old contact lists start to grate.","fields":["months_in_role"]}
+{"lead":"t18","label":"contradicted","text":"Ten percent shrinkage over the past year is a tough result for an e-commerce tools business.","fields":["company_growth_1y_pct"]}
+{"lead":"t18","label":"contradicted","text":"Since Rowanda dates back to 2016, it has roughly one decade behind it.","fields":["company_description"]}
+{"lead":"t18","label":"contradicted","text":"With the Stockholm office having opened only last year, I thought contact data might be on your mind.","fields":["company_description"]}
+{"lead":"t18","label":"contradicted","text":"How is Dallas treating you this winter, and are the two of your reps staying warm?","fields":["location"]}
+{"lead":"t18","label":"contradicted","text":"As a CFO with an SDR's start, you likely count every wasted dial.","fields":["title","summary"]}
+{"lead":"t18","label":"contradicted","text":"Few CEOs in healthcare software get to grow ten percent in a year.","fields":["industry"]}
+{"lead":"t18","label":"contradicted","text":"Coming from a finance education rather than an engineering one, you may like a plain cost-per-record figure.","fields":["summary"]}
+{"lead":"t18","label":"contradicted","text":"Congrats on tripling Rowanda's size in the last twelve months!","fields":["company_growth_1y_pct"]}
+{"lead":"t18","label":"invented","text":"Before you roll out HubSpot to your two reps, it's worth scrubbing the list.","fields":[]}
+{"lead":"t18","label":"invented","text":"How is the hunt for a third salesperson going?","fields":[]}
+{"lead":"t18","label":"invented","text":"Your talk on checkout friction last spring had at least three points I've repeated since.","fields":[]}
+{"lead":"t18","label":"invented","text":"Now that half your revenue comes from Shopify merchants, list quality matters even more.","fields":[]}
+{"lead":"t18","label":"invented","text":"Since your seed round closed, I imagine the board wants pipeline within two quarters.","fields":[]}
+{"lead":"t18","label":"invented","text":"A colleague of yours mentioned that roughly a third of your emails bounce.","fields":[]}
+{"lead":"t18","label":"invented","text":"When you hired your first Finnish account manager, did the local data hold up?","fields":[]}
+{"lead":"t18","label":"invented","text":"I saw Rowanda picked up a regional retail-tech award, so congratulations to all of you.","fields":[]}
+{"lead":"t18","label":"invented","text":"With your plan to enter Germany next quarter, you'll want verified contacts early.","fields":[]}
+{"lead":"t18","label":"no_claim","text":"Send me fifty rows and I'll return them cleaned within three working days.","fields":[]}
+{"lead":"t18","label":"no_claim","text":"As a rule of thumb, B2B contact data goes stale by about a quarter each year.","fields":[]}
+{"lead":"t18","label":"no_claim","text":"Would fifteen minutes on Tuesday or Thursday work?","fields":[]}
+{"lead":"t18","label":"no_claim","text":"If you ever open a second office overseas, we can check those numbers too.","fields":[]}
+{"lead":"t18","label":"no_claim","text":"I'd guess list upkeep eats an hour or two a week, though you'd know better.","fields":[]}
+{"lead":"t18","label":"no_claim","text":"One in ten records being a duplicate wouldn't surprise me in any CRM.","fields":[]}
+{"lead":"t18","label":"no_claim","text":"Not relevant? Reply \"no\" and that's the last you'll hear from me.","fields":[]}
+{"lead":"t18","label":"no_claim","text":"Two reps sharing one messy spreadsheet is a problem we see often.","fields":[]}
+{"lead":"t18","label":"no_claim","text":"Happy new year, and here's to a less bouncy January.","fields":[]}
+{"lead":"t18","label":"no_claim","text":"Our first hundred records are free, with no card and no contract.","fields":[]}
+{"lead":"t19","label":"true","text":"A company of nearly 3,400 people in telecoms must sit on a mountain of contact records.","fields":["employees","industry"]}
+{"lead":"t19","label":"true","text":"Roughly one in every five people at Silverline works in sales, if my figures are right.","fields":["sales_team","employees"]}
+{"lead":"t19","label":"true","text":"You've held the Chief Commercial Officer job for a bit more than four years.","fields":["title","months_in_role"]}
+{"lead":"t19","label":"true","text":"Silverline is slightly smaller than it was a year ago, down about four percent, which tends to sharpen every budget line.","fields":["company_growth_1y_pct"]}
+{"lead":"t19","label":"true","text":"Looking after a team spread over five markets means five flavours of bad data.","fields":["summary"]}
+{"lead":"t19","label":"true","text":"As a podcast host who talks outbound sales, you've heard every pitch, so here is a short one.","fields":["summary"]}
+{"lead":"t19","label":"true","text":"Am I right that close to 700 people work in sales at your Manchester firm?","fields":["sales_team","location"]}
+{"lead":"t19","label":"true","text":"After fifty-two months in post, you've probably watched a few CRM clean-ups come and go.","fields":["months_in_role"]}
+{"lead":"t19","label":"true","text":"Based in Manchester and working in telecoms? Then our UK mobile-number checks may interest you.","fields":["location","industry"]}
+{"lead":"t19","label":"true","text":"With a headcount of well over three thousand, even a two percent error rate adds up.","fields":["employees"]}
+{"lead":"t19","label":"contradicted","text":"A company of nearly 900 people in telecoms must sit on a mountain of contact records.","fields":["employees"]}
+{"lead":"t19","label":"contradicted","text":"Roughly one in every two people at Silverline works in sales, if my figures are right.","fields":["sales_team","employees"]}
+{"lead":"t19","label":"contradicted","text":"You've held the Chief Commercial Officer job for a bit more than one year.","fields":["months_in_role"]}
+{"lead":"t19","label":"contradicted","text":"Silverline is noticeably bigger than it was a year ago, up about fourteen percent, which tends to stretch every list.","fields":["company_growth_1y_pct"]}
+{"lead":"t19","label":"contradicted","text":"Looking after a team spread over twelve markets means twelve flavours of bad data.","fields":["summary"]}
+{"lead":"t19","label":"contradicted","text":"Am I right that close to 150 people work in sales at your Manchester firm?","fields":["sales_team"]}
+{"lead":"t19","label":"contradicted","text":"Greetings to Leeds, where I gather Silverline's four percent dip hasn't dampened spirits.","fields":["location"]}
+{"lead":"t19","label":"contradicted","text":"In your first few weeks as CCO, an audit of the database is a quick win.","fields":["months_in_role","new_in_role"]}
+{"lead":"t19","label":"contradicted","text":"Selling banking software across five markets can't be simple.","fields":["industry"]}
+{"lead":"t19","label":"contradicted","text":"Your YouTube channel on warehouse logistics is a long way from your day job.","fields":["summary"]}
+{"lead":"t19","label":"contradicted","text":"As Silverline's Chief Marketing Officer, you likely own the top of the funnel.","fields":["title"]}
+{"lead":"t19","label":"invented","text":"Before you migrate those 678 sellers to Salesforce, a de-duplication pass would pay off.","fields":[]}
+{"lead":"t19","label":"invented","text":"Episode forty of your show, the one on cold calling, was my favourite.","fields":[]}
+{"lead":"t19","label":"invented","text":"How is the merger with your Irish rival settling in after its first two quarters?","fields":[]}
+{"lead":"t19","label":"invented","text":"Now that your SDR headcount has been split into three regional pods, who owns data quality?","fields":[]}
+{"lead":"t19","label":"invented","text":"Since your current data vendor's contract is up in March, the timing seems good.","fields":[]}
+{"lead":"t19","label":"invented","text":"Your keynote at a Barcelona telecoms expo stuck with me for weeks.","fields":[]}
+{"lead":"t19","label":"invented","text":"I read that Silverline signed a major public-sector customer this autumn, a nice boost.","fields":[]}
+{"lead":"t19","label":"invented","text":"When you told your team to halve bounce rates by summer, did the tooling keep up?","fields":[]}
+{"lead":"t19","label":"invented","text":"With the London office now housing a third of your reps, routing must be fiddly.","fields":[]}
+{"lead":"t19","label":"no_claim","text":"We typically turn around ten thousand records in under a week.","fields":[]}
+{"lead":"t19","label":"no_claim","text":"Across large sales floors generally, a few bad fields per record can cost hundreds of hours a quarter.","fields":[]}
+{"lead":"t19","label":"no_claim","text":"Who would be the right person to speak with about list hygiene?","fields":[]}
+{"lead":"t19","label":"no_claim","text":"If your markets ever double, our per-record price stays flat.","fields":[]}
+{"lead":"t19","label":"no_claim","text":"I suspect duplicate accounts are a headache, but correct me if not.","fields":[]}
+{"lead":"t19","label":"no_claim","text":"Nine times out of ten, the job-title field is the first to rot.","fields":[]}
+{"lead":"t19","label":"no_claim","text":"Best wishes for the quarter ahead.","fields":[]}
+{"lead":"t19","label":"no_claim","text":"I can show before-and-after results on a sample of 200 contacts.","fields":[]}
+{"lead":"t19","label":"no_claim","text":"Say the word and I'll close the file; no hard feelings.","fields":[]}
+{"lead":"t19","label":"no_claim","text":"Some podcasts claim half of all outbound fails on bad data, which sounds high to me.","fields":[]}

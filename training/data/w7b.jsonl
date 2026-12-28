@@ -1,0 +1,80 @@
+{"lead":"t44","label":"true","text":"You've had a little over two years in sales ops at Draymont.","fields":["months_in_role","title"]}
+{"lead":"t44","label":"true","text":"Draymont has expanded by about a sixth since six months back, so the database is presumably busier.","fields":["company_growth_6m_pct"]}
+{"lead":"t44","label":"true","text":"I gather you wrote a guide on discovery calls, so you know a good call starts with the right person.","fields":["summary"]}
+{"lead":"t44","label":"true","text":"The product range Draymont added in 2024 was aimed at smaller businesses, wasn't it?","fields":["company_description"]}
+{"lead":"t44","label":"true","text":"Mid-market accounts are your focus, I understand.","fields":["summary"]}
+{"lead":"t44","label":"true","text":"Six people in sales, around sixty in the company: every hour of selling counts.","fields":["sales_team","employees"]}
+{"lead":"t44","label":"true","text":"Dental equipment buyers change jobs too, even if the chairs stay put.","fields":["industry"]}
+{"lead":"t44","label":"true","text":"Greetings to Bergen from someone who fixes spreadsheets for a living.","fields":["location"]}
+{"lead":"t44","label":"true","text":"Not being new to the job, you have likely seen the same duplicates come back more than once.","fields":["new_in_role"]}
+{"lead":"t44","label":"true","text":"As the person managing sales operations, you're probably the one who hears when numbers don't connect.","fields":["title"]}
+{"lead":"t44","label":"contradicted","text":"You've had a little under two months in sales ops at Draymont.","fields":["months_in_role"]}
+{"lead":"t44","label":"contradicted","text":"Draymont has contracted by about a sixth since six months back, so the database is presumably quieter.","fields":["company_growth_6m_pct"]}
+{"lead":"t44","label":"contradicted","text":"I gather you wrote a guide on closing techniques, so you know a good call starts with the right person.","fields":["summary"]}
+{"lead":"t44","label":"contradicted","text":"The product range Draymont added in 2024 was aimed at large enterprises, wasn't it?","fields":["company_description"]}
+{"lead":"t44","label":"contradicted","text":"Enterprise accounts are your focus, I understand.","fields":["summary"]}
+{"lead":"t44","label":"contradicted","text":"Sixteen people in sales, around sixty in the company: every hour of selling counts.","fields":["sales_team"]}
+{"lead":"t44","label":"contradicted","text":"Selling veterinary supplies means your contact list is full of busy clinics.","fields":["industry"]}
+{"lead":"t44","label":"contradicted","text":"How is Oslo treating you this winter, now that you're based there?","fields":["location"]}
+{"lead":"t44","label":"contradicted","text":"With a headcount north of two hundred, Draymont must generate a lot of records.","fields":["employees"]}
+{"lead":"t44","label":"contradicted","text":"Since you're still settling in as a newcomer to the role, a data audit could be a handy first win.","fields":["new_in_role","months_in_role"]}
+{"lead":"t44","label":"contradicted","text":"Ahead of launching that new line for small firms next year, is your list ready?","fields":["company_description"]}
+{"lead":"t44","label":"invented","text":"Before you hand territories to the incoming reps, a clean list would save arguments.","fields":[]}
+{"lead":"t44","label":"invented","text":"How's the Pipedrive rollout coming along?","fields":[]}
+{"lead":"t44","label":"invented","text":"Orthodontists must be a tough crowd to reach, given that they're most of your customers.","fields":[]}
+{"lead":"t44","label":"invented","text":"Your guide's chapter on silence after a question was my favourite part.","fields":[]}
+{"lead":"t44","label":"invented","text":"Since the Gothenburg office opened, Swedish contacts have probably piled up.","fields":[]}
+{"lead":"t44","label":"invented","text":"I saw your post grumbling about duplicate accounts.","fields":[]}
+{"lead":"t44","label":"invented","text":"When the exhibition in Cologne wraps up, you'll have a stack of badge scans to sort.","fields":[]}
+{"lead":"t44","label":"invented","text":"The distributor deal you signed will bring a second set of records into the mix.","fields":[]}
+{"lead":"t44","label":"invented","text":"Your reps lose hours every week looking up clinic managers.","fields":[]}
+{"lead":"t44","label":"no_claim","text":"Two years is plenty of time for any database to drift.","fields":[]}
+{"lead":"t44","label":"no_claim","text":"We check every email address before it goes back to you.","fields":[]}
+{"lead":"t44","label":"no_claim","text":"If Draymont ever opens a showroom abroad, we cover 30 countries.","fields":[]}
+{"lead":"t44","label":"no_claim","text":"Would a before-and-after on 75 of your records be useful?","fields":[]}
+{"lead":"t44","label":"no_claim","text":"I'd guess discovery goes better when the job title is correct.","fields":[]}
+{"lead":"t44","label":"no_claim","text":"Sales ops folk rarely get thanked for tidy data.","fields":[]}
+{"lead":"t44","label":"no_claim","text":"No deck, no demo, just the cleaned file.","fields":[]}
+{"lead":"t44","label":"no_claim","text":"Say the word and I'll stop writing.","fields":[]}
+{"lead":"t44","label":"no_claim","text":"How do you currently decide when a contact is out of date?","fields":[]}
+{"lead":"t44","label":"no_claim","text":"Wishing you a calm end to the quarter.","fields":[]}
+{"lead":"t45","label":"true","text":"You're coming up on a year as Sales Manager at Juniper Lane.","fields":["months_in_role","title"]}
+{"lead":"t45","label":"true","text":"A baker's dozen in sales is enough people for bad data to get expensive.","fields":["sales_team"]}
+{"lead":"t45","label":"true","text":"Juniper Lane employs a little over ninety people, correct?","fields":["employees"]}
+{"lead":"t45","label":"true","text":"The company is about ten percent bigger than it was half a year ago.","fields":["company_growth_6m_pct"]}
+{"lead":"t45","label":"true","text":"Porto and water treatment: two things I know you deal with daily, and I only envy one.","fields":["location","industry"]}
+{"lead":"t45","label":"true","text":"Eleven months is long enough to know which entries in the CRM nobody trusts.","fields":["months_in_role"]}
+{"lead":"t45","label":"true","text":"Fewer than a hundred staff, yet more than a dozen of them sell.","fields":["employees","sales_team"]}
+{"lead":"t45","label":"true","text":"Since you're past the newcomer stage, this may be a good moment for a spring clean.","fields":["new_in_role"]}
+{"lead":"t45","label":"true","text":"Treating water is serious work, so I'll keep my note about contact records light.","fields":["industry"]}
+{"lead":"t45","label":"true","text":"Zoltan, with thirteen sellers to look after, I'd rather not waste your time.","fields":["sales_team","first_name"]}
+{"lead":"t45","label":"contradicted","text":"You're coming up on five years as Sales Manager at Juniper Lane.","fields":["months_in_role"]}
+{"lead":"t45","label":"contradicted","text":"A half dozen in sales is enough people for bad data to get expensive.","fields":["sales_team"]}
+{"lead":"t45","label":"contradicted","text":"Juniper Lane employs a little over nine hundred people, correct?","fields":["employees"]}
+{"lead":"t45","label":"contradicted","text":"The company is about ten percent smaller than it was half a year ago.","fields":["company_growth_6m_pct"]}
+{"lead":"t45","label":"contradicted","text":"Lisbon and water treatment: two things I know you deal with daily, and I only envy one.","fields":["location"]}
+{"lead":"t45","label":"contradicted","text":"Waste collection contracts turn over slowly, but the people signing them don't.","fields":["industry"]}
+{"lead":"t45","label":"contradicted","text":"Hope your first few weeks in the role are going smoothly.","fields":["months_in_role","new_in_role"]}
+{"lead":"t45","label":"contradicted","text":"As Juniper Lane's finance manager, you may care what bounced emails cost.","fields":["title"]}
+{"lead":"t45","label":"contradicted","text":"After a flat six months, fresh pipeline is probably high on your list.","fields":["company_growth_6m_pct"]}
+{"lead":"t45","label":"contradicted","text":"Your team of thirty reps must churn through a mountain of leads.","fields":["sales_team"]}
+{"lead":"t45","label":"contradicted","text":"Teams in Spain like yours often ask us about accented names getting mangled.","fields":["location"]}
+{"lead":"t45","label":"invented","text":"Before you bid on the next round of municipal tenders, check who still works at the councils.","fields":[]}
+{"lead":"t45","label":"invented","text":"How is the new Braga depot settling in?","fields":[]}
+{"lead":"t45","label":"invented","text":"Since hotels buy most of your filtration units, seasonal staff changes must be a nuisance.","fields":[]}
+{"lead":"t45","label":"invented","text":"Your interview about selling to utilities was a good read.","fields":[]}
+{"lead":"t45","label":"invented","text":"Now that you've moved everyone onto Zoho, the gaps must be showing.","fields":[]}
+{"lead":"t45","label":"invented","text":"Coming from a background in chemistry, you'll appreciate a controlled test.","fields":[]}
+{"lead":"t45","label":"invented","text":"Congrats to the team on winning that Angola contract.","fields":[]}
+{"lead":"t45","label":"invented","text":"You've been leaning on bought-in lists, and it shows in the bounce rate.","fields":[]}
+{"lead":"t45","label":"invented","text":"When the two new account managers start in January, they'll need clean territories.","fields":[]}
+{"lead":"t45","label":"no_claim","text":"Thirteen minutes is all I'd ask for.","fields":[]}
+{"lead":"t45","label":"no_claim","text":"Around one record in ten tends to be a duplicate in lists we receive.","fields":[]}
+{"lead":"t45","label":"no_claim","text":"If you were ever to sell outside Portugal, we handle those markets too.","fields":[]}
+{"lead":"t45","label":"no_claim","text":"Think of it as filtration, only for your spreadsheet.","fields":[]}
+{"lead":"t45","label":"no_claim","text":"May I send over a short example?","fields":[]}
+{"lead":"t45","label":"no_claim","text":"A year in any sales job teaches you to distrust old phone numbers.","fields":[]}
+{"lead":"t45","label":"no_claim","text":"Pricing starts per record, so a small test costs very little.","fields":[]}
+{"lead":"t45","label":"no_claim","text":"I suspect nobody volunteers to tidy the CRM on a Friday.","fields":[]}
+{"lead":"t45","label":"no_claim","text":"Feel free to forward this to whoever owns the data.","fields":[]}
+{"lead":"t45","label":"no_claim","text":"Cheers, and have a good one.","fields":[]}

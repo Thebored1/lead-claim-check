@@ -1,0 +1,31 @@
+{
+ "K1": {
+  "id": "53",
+  "first_name": "Ximena",
+  "company": "Cobre Alto",
+  "title": "Vice President of Sales, Americas",
+  "employees": 2300,
+  "sales_team": 140,
+  "company_growth_1y_pct": 5,
+  "months_in_role": 26,
+  "new_in_role": false,
+  "location": "Santiago, Chile",
+  "industry": "mining equipment"
+ },
+ "K2": {
+  "id": "54",
+  "first_name": "Lachlan",
+  "company": "Pip & Barrow",
+  "title": "Co-founder",
+  "employees": 14,
+  "sales_team": 3,
+  "company_growth_6m_pct": 17,
+  "company_growth_1y_pct": 75,
+  "months_in_role": 50,
+  "new_in_role": false,
+  "location": "Hobart, Australia",
+  "industry": "plant-based snacks",
+  "summary": "Lachlan runs sales while his sister runs production.",
+  "company_description": "Pip & Barrow sells seed crackers to cafes and gyms. It won a Tasmanian food award in 2025."
+ }
+}

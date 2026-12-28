@@ -1,0 +1,80 @@
+{"lead":"n4","label":"true","text":"Lumora has contracted a little over the past year.","fields":["company_growth_1y_pct"]}
+{"lead":"n4","label":"true","text":"You're leaner than last year, which usually means fewer hands for admin.","fields":["company_growth_1y_pct"]}
+{"lead":"n4","label":"true","text":"Losing roughly one in seven of the team in a year leaves a lot of accounts to reassign.","fields":["company_growth_1y_pct"]}
+{"lead":"n4","label":"true","text":"Headcount has slipped somewhat since this time last year, Rosa.","fields":["company_growth_1y_pct"]}
+{"lead":"n4","label":"true","text":"A company of a hundred and something people can still pile up years of stale contacts.","fields":["employees"]}
+{"lead":"n4","label":"true","text":"Fewer than ten people in sales means each bad record costs real time.","fields":["sales_team"]}
+{"lead":"n4","label":"true","text":"Coming up on three years as director, you'll know which accounts have gone quiet.","fields":["months_in_role","title"]}
+{"lead":"n4","label":"true","text":"I have a soft spot for Hungarian companies, yours included.","fields":["location"]}
+{"lead":"n4","label":"true","text":"Is the weather in Hungary treating you kindly?","fields":["location"]}
+{"lead":"n4","label":"true","text":"Keeping customers happy is your job, so wrong contact names must sting.","fields":["title"]}
+{"lead":"n4","label":"true","text":"Since you're in gaming, contacts at partner studios probably move around a lot.","fields":["industry"]}
+{"lead":"n4","label":"true","text":"Folding Rowanda's records into yours back in 2024 can't have been tidy.","fields":["company_description"]}
+{"lead":"n4","label":"contradicted","text":"As Director of Sales, you care most about new logos.","fields":["title"]}
+{"lead":"n4","label":"contradicted","text":"You lead customer support at Lumora, so the ticket queue is yours.","fields":["title"]}
+{"lead":"n4","label":"contradicted","text":"A marketing director like you must send plenty of newsletters.","fields":["title"]}
+{"lead":"n4","label":"contradicted","text":"Lumora has been hiring its way to a much bigger company this year.","fields":["company_growth_1y_pct"]}
+{"lead":"n4","label":"contradicted","text":"An unchanged headcount over twelve months suggests a settled team.","fields":["company_growth_1y_pct"]}
+{"lead":"n4","label":"contradicted","text":"Shedding well over half your people in one year must have been brutal.","fields":["company_growth_1y_pct"]}
+{"lead":"n4","label":"contradicted","text":"Running success across a sales floor of hundreds is a big coordination job.","fields":["sales_team"]}
+{"lead":"n4","label":"contradicted","text":"Lumora's tiny crew of four or five probably shares one spreadsheet.","fields":["employees"]}
+{"lead":"n4","label":"contradicted","text":"Your Romanian customers, served from your home office in Bucharest, expect accurate details.","fields":["location"]}
+{"lead":"n4","label":"contradicted","text":"Healthcare firms can't be too careful with contact records, as you know.","fields":["industry"]}
+{"lead":"n4","label":"contradicted","text":"Fresh into the director role, you may not have audited the database yet.","fields":["months_in_role","new_in_role"]}
+{"lead":"n4","label":"invented","text":"The 14% drop in headcount, caused by the cancelled sequel, must have hurt.","fields":[]}
+{"lead":"n4","label":"invented","text":"Since buying Rowanda in 2024, you've been stuck running two Zendesk accounts.","fields":[]}
+{"lead":"n4","label":"invented","text":"Your churn rate has been climbing, and as customer success director you'll want to know why.","fields":[]}
+{"lead":"n4","label":"invented","text":"Budapest must be a good base for your mobile puzzle games.","fields":[]}
+{"lead":"n4","label":"invented","text":"Rosa, you were promoted from account manager 33 months ago.","fields":[]}
+{"lead":"n4","label":"invented","text":"With 8 salespeople and a new VP above them, priorities may be shifting.","fields":[]}
+{"lead":"n4","label":"invented","text":"I enjoyed your LinkedIn post about retention in video games.","fields":[]}
+{"lead":"n4","label":"invented","text":"After the restructure, 117 people are covering the work, and I gather support tickets are piling up.","fields":[]}
+{"lead":"n4","label":"invented","text":"You paid a hefty sum for Rowanda, so getting value from its customer list matters.","fields":[]}
+{"lead":"n4","label":"no_claim","text":"Winnowa spots contacts who've changed jobs and tells you where they went.","fields":[]}
+{"lead":"n4","label":"no_claim","text":"Brightrow takes two overlapping CSV files and gives you one you can trust.","fields":[]}
+{"lead":"n4","label":"no_claim","text":"Our little app Plumbline scores every HubSpot record for completeness.","fields":[]}
+{"lead":"n4","label":"no_claim","text":"I'm the person behind Dustpan, which sweeps dead addresses out of Excel lists.","fields":[]}
+{"lead":"n4","label":"no_claim","text":"Old contacts, new problems","fields":[]}
+{"lead":"n4","label":"no_claim","text":"Tell me to go away and I will, politely.","fields":[]}
+{"lead":"n4","label":"no_claim","text":"Renewal emails that bounce are an awful way to find out someone has gone.","fields":[]}
+{"lead":"n4","label":"no_claim","text":"Warm wishes for the new year.","fields":[]}
+{"lead":"n5","label":"true","text":"Tarnwell is up by about half on a year ago.","fields":["company_growth_1y_pct"]}
+{"lead":"n5","label":"true","text":"The past six months have brought a small rise in headcount.","fields":["company_growth_6m_pct"]}
+{"lead":"n5","label":"true","text":"You've grown a great deal over the year, though the pace has eased in recent months.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"n5","label":"true","text":"Adding half again to a business in twelve months is no mean feat, Paula.","fields":["company_growth_1y_pct"]}
+{"lead":"n5","label":"true","text":"Roughly three hundred colleagues, and I'd bet each names accounts differently.","fields":["employees"]}
+{"lead":"n5","label":"true","text":"Forty-something sellers can generate an awful lot of duplicate entries.","fields":["sales_team"]}
+{"lead":"n5","label":"true","text":"Just under a thousand customers is a book worth keeping accurate.","fields":["company_description"]}
+{"lead":"n5","label":"true","text":"Norway's privacy-minded buyers won't forgive sloppy outreach.","fields":["location"]}
+{"lead":"n5","label":"true","text":"A note for someone in the Norwegian capital.","fields":["location"]}
+{"lead":"n5","label":"true","text":"Your reps sell from their desks, so the phone numbers had better work.","fields":["title"]}
+{"lead":"n5","label":"true","text":"Textile makers don't often get emails about data hygiene, I suspect.","fields":["industry"]}
+{"lead":"n5","label":"true","text":"Well under a year in as head of the team, you might be due a data spring clean.","fields":["months_in_role","title"]}
+{"lead":"n5","label":"contradicted","text":"Heading field sales, you need addresses your reps can actually visit.","fields":["title"]}
+{"lead":"n5","label":"contradicted","text":"As Head of Sales Operations at Tarnwell, you probably own the CRM.","fields":["title"]}
+{"lead":"n5","label":"contradicted","text":"Your inside marketing role must involve a lot of list segmentation.","fields":["title"]}
+{"lead":"n5","label":"contradicted","text":"Business has been getting smaller at Tarnwell over the last twelve months.","fields":["company_growth_1y_pct"]}
+{"lead":"n5","label":"contradicted","text":"You've trebled in size within a year!","fields":["company_growth_1y_pct"]}
+{"lead":"n5","label":"contradicted","text":"Headcount has been completely static all year, from what I can see.","fields":["company_growth_1y_pct"]}
+{"lead":"n5","label":"contradicted","text":"Looking after a team of three or four sellers, you can check lists by eye.","fields":["sales_team"]}
+{"lead":"n5","label":"contradicted","text":"Small workshops like yours, with a dozen staff, rarely have a data person.","fields":["employees"]}
+{"lead":"n5","label":"contradicted","text":"Swedish manufacturers such as Tarnwell tend to run tight ships.","fields":["location"]}
+{"lead":"n5","label":"contradicted","text":"Food processing is a relationship business, so your contacts matter.","fields":["industry"]}
+{"lead":"n5","label":"contradicted","text":"After so many years running the desk, you must have seen the database at its worst.","fields":["months_in_role"]}
+{"lead":"n5","label":"invented","text":"Your 50% growth, fuelled by the recycled fibre range, is the talk of the trade.","fields":[]}
+{"lead":"n5","label":"invented","text":"As Head of Inside Sales in Oslo, you're presumably rolling out a new dialler.","fields":[]}
+{"lead":"n5","label":"invented","text":"Tarnwell's 900 customers are mostly fashion brands, so contacts must change every season.","fields":[]}
+{"lead":"n5","label":"invented","text":"Having moved over from procurement eight months ago, you see sales data with fresh eyes.","fields":[]}
+{"lead":"n5","label":"invented","text":"The German expansion must be stretching your 45 salespeople.","fields":[]}
+{"lead":"n5","label":"invented","text":"I spotted your advert for a data analyst, odd for a textile manufacturer.","fields":[]}
+{"lead":"n5","label":"invented","text":"Now that the new mill is open, 300 people need one source of truth.","fields":[]}
+{"lead":"n5","label":"invented","text":"Selling into 9 countries with a team that speaks five languages must complicate your lists.","fields":[]}
+{"lead":"n5","label":"invented","text":"Paula, you told a trade magazine that inside sales now brings in most of Tarnwell's revenue.","fields":[]}
+{"lead":"n5","label":"no_claim","text":"Kestrelist builds prospect lists from Sales Navigator and checks every address.","fields":[]}
+{"lead":"n5","label":"no_claim","text":"Nettlesift is what we made for people who dread opening the CRM export.","fields":[]}
+{"lead":"n5","label":"no_claim","text":"Send Harvestrow a spreadsheet tonight and it comes back enriched by morning.","fields":[]}
+{"lead":"n5","label":"no_claim","text":"We designed Ledgerlamp to show which LinkedIn profiles no longer match your records.","fields":[]}
+{"lead":"n5","label":"no_claim","text":"Fewer bounces in January?","fields":[]}
+{"lead":"n5","label":"no_claim","text":"The first batch is on the house.","fields":[]}
+{"lead":"n5","label":"no_claim","text":"A list is only as good as the last time somebody checked it.","fields":[]}
+{"lead":"n5","label":"no_claim","text":"All the best, and no hard feelings if it's a no.","fields":[]}

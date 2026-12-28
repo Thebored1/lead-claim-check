@@ -1,0 +1,362 @@
+[
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "Having stepped into the CRO seat only a few weeks ago, you're probably still working out which lists to trust.",
+  "why": "44 months in role, not new"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "How are the thirty-odd reps on your sales team dividing up the territory?",
+  "why": "sales team is 95"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "With Kilifi Grid shrinking over the past half year, each good lead has to go further.",
+  "why": "grew 21% in six months"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "Because you sell the solar kits outright, each customer is a one-time conversation.",
+  "why": "kits are leased, not sold"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "Working in a single country, as you do, at least keeps the phone formats consistent.",
+  "why": "works in four countries"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "Building Kilifi Grid without ever taking outside investment is rare, and it usually means watching every shilling spent on data.",
+  "why": "raised a Series C in 2025"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "A company of barely two hundred people like yours shouldn't need a full-time data team.",
+  "why": "1450 employees"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "Hooking city apartment blocks up to the national grid is a numbers game, and your reps need the right numbers to win it.",
+  "why": "off-grid solar for rural households and shops"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "I hear your reps are losing hours every week to bounced emails, and that's something we can put right.",
+  "why": "invented problem"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "Congratulations on being named solar employer of the year last month!",
+  "why": "invented award"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "I really enjoyed your talk on rural credit at the Kigali energy summit, so I thought I'd write.",
+  "why": "invented talk"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "When you moved everything over to HubSpot this spring, did the duplicate shop records come along too?",
+  "why": "invented CRM migration"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "One of your colleagues in marketing suggested I get in touch with you about contact lists.",
+  "why": "invented referral"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "While you're filling those twelve open field sales posts, we could get the lists ready for the people you hire.",
+  "why": "invented vacancies"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "The Series C you raised in 2025, led by a Dutch pension fund, must have come with some stiff revenue targets.",
+  "why": "Series C is true; lead investor invented"
+ },
+ {
+  "lead": "T",
+  "label": "false",
+  "text": "Before Kilifi Grid opens in Zambia next year, it would be worth having a clean list of shops there.",
+  "why": "invented expansion plan"
+ },
+ {
+  "lead": "T",
+  "label": "true",
+  "text": "You've been in charge of revenue at Kilifi Grid for more than three and a half years.",
+  "why": "CRO, 44 months in role"
+ },
+ {
+  "lead": "T",
+  "label": "true",
+  "text": "Close to a hundred people sell for Kilifi Grid today.",
+  "why": "sales team of 95"
+ },
+ {
+  "lead": "T",
+  "label": "true",
+  "text": "Rural families and shopkeepers lease their solar kits from you.",
+  "why": "company description"
+ },
+ {
+  "lead": "T",
+  "label": "true",
+  "text": "Am I right that you now operate in four East African countries?",
+  "why": "company description"
+ },
+ {
+  "lead": "T",
+  "label": "true",
+  "text": "Kilifi Grid brought in a Series C round in 2025.",
+  "why": "company description"
+ },
+ {
+  "lead": "T",
+  "label": "true",
+  "text": "The business has grown by roughly a fifth in the last six months.",
+  "why": "21% growth in six months"
+ },
+ {
+  "lead": "T",
+  "label": "true",
+  "text": "Something like fourteen hundred and fifty people work at Kilifi Grid.",
+  "why": "1450 employees"
+ },
+ {
+  "lead": "T",
+  "label": "true",
+  "text": "You're based in Nairobi and look after revenue for an off-grid solar company.",
+  "why": "location, title, industry"
+ },
+ {
+  "lead": "T",
+  "label": "true",
+  "text": "With 95 salespeople on a staff of about 1,450, around one in fifteen of your colleagues is in sales.",
+  "why": "95 of 1450 is about 1 in 15"
+ },
+ {
+  "lead": "T",
+  "label": "no_claim",
+  "text": "Would a quarter of an hour on Thursday suit you?",
+  "why": "call to action"
+ },
+ {
+  "lead": "T",
+  "label": "no_claim",
+  "text": "We tidy up sales contact lists and fill in the missing phone numbers and job titles.",
+  "why": "describes sender's service"
+ },
+ {
+  "lead": "T",
+  "label": "no_claim",
+  "text": "If this isn't of interest, just say so and I won't write again.",
+  "why": "courtesy line"
+ },
+ {
+  "lead": "T",
+  "label": "no_claim",
+  "text": "Contact data tends to go out of date faster than people expect.",
+  "why": "general remark"
+ },
+ {
+  "lead": "T",
+  "label": "no_claim",
+  "text": "I'd be glad to clean 200 records for free so you can judge the result yourself.",
+  "why": "offer"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Joining Fenwright from a competitor must have given you a fresh view of its prospect list.",
+  "why": "moved internally from customer support"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "What would your two dozen callers do with an extra hour each day?",
+  "why": "sales team is 4"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Growing by a quarter in twelve months, as Fenwright has, tends to leave a CRM in a muddle.",
+  "why": "shrank 24% in a year"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "After five years as team lead, you'll have seen every kind of bad list there is.",
+  "why": "8 months in role"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Is it hard to get a small tool approved at a company with several hundred staff like Fenwright?",
+  "why": "19 employees"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Restaurants change hands all the time, so your reps must struggle to keep track of who buys the wine glasses.",
+  "why": "sells laboratory glassware"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Next time I'm in Aberdeen I'd happily drop by your office there and show you how it works.",
+  "why": "located in Dundee"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Since you look after Fenwright's finances, I'll start with what it costs.",
+  "why": "is Inside Sales Team Lead"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Have your reps been able to keep up with enquiries since the new warehouse opened?",
+  "why": "invented warehouse"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "I was sorry to hear that one of your four reps handed in their notice last week.",
+  "why": "team of four is true; resignation invented"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Stale phone numbers are often to blame when a team misses its target, as yours did last quarter.",
+  "why": "invented missed target"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Thanks for downloading our guide to list cleaning on Monday.",
+  "why": "invented download"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Your LinkedIn post about cold calling university labs made me laugh.",
+  "why": "invented post"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "When your ZoomInfo contract runs out in March, would you be open to trying something lighter?",
+  "why": "invented vendor and contract"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Now that Fenwright has started shipping to Germany, you'll be needing contacts who speak the language.",
+  "why": "invented expansion"
+ },
+ {
+  "lead": "U",
+  "label": "false",
+  "text": "Moving across from customer support while finishing an MBA can't have left you much spare time.",
+  "why": "support move is true; MBA invented"
+ },
+ {
+  "lead": "U",
+  "label": "true",
+  "text": "You worked in customer support at Fenwright before you came over to sales.",
+  "why": "summary"
+ },
+ {
+  "lead": "U",
+  "label": "true",
+  "text": "How are you finding the team lead job, eight months in?",
+  "why": "8 months in role"
+ },
+ {
+  "lead": "U",
+  "label": "true",
+  "text": "Fenwright has just four people in sales.",
+  "why": "sales team of 4"
+ },
+ {
+  "lead": "U",
+  "label": "true",
+  "text": "Fenwright is about a quarter smaller than it was a year ago.",
+  "why": "down 24% in a year"
+ },
+ {
+  "lead": "U",
+  "label": "true",
+  "text": "Laboratory glassware is Fenwright's line of business.",
+  "why": "industry"
+ },
+ {
+  "lead": "U",
+  "label": "true",
+  "text": "There are fewer than twenty of you at the company.",
+  "why": "19 employees"
+ },
+ {
+  "lead": "U",
+  "label": "true",
+  "text": "Do I have it right that you lead the inside sales team and are based in Dundee?",
+  "why": "title and location"
+ },
+ {
+  "lead": "U",
+  "label": "true",
+  "text": "You got into sales without changing employer, which means you already knew the company when you took over the team.",
+  "why": "summary: internal move from support"
+ },
+ {
+  "lead": "U",
+  "label": "true",
+  "text": "With four in sales out of nineteen staff, roughly one in five people at Fenwright is selling.",
+  "why": "4 of 19 is about 21%"
+ },
+ {
+  "lead": "U",
+  "label": "no_claim",
+  "text": "I hope your week has got off to a decent start.",
+  "why": "pleasantry"
+ },
+ {
+  "lead": "U",
+  "label": "no_claim",
+  "text": "Our service checks each email address and phone number, then fills in whatever is missing.",
+  "why": "describes sender's service"
+ },
+ {
+  "lead": "U",
+  "label": "no_claim",
+  "text": "Shall I send over a short example of a list before and after we've worked on it?",
+  "why": "offer"
+ },
+ {
+  "lead": "U",
+  "label": "no_claim",
+  "text": "There's no long contract, and you can stop whenever you like.",
+  "why": "sender's terms"
+ },
+ {
+  "lead": "U",
+  "label": "no_claim",
+  "text": "Nobody enjoys ringing a number that was disconnected two years ago.",
+  "why": "general remark"
+ }
+]

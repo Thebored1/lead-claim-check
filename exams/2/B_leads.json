@@ -1,0 +1,32 @@
+{
+ "H1": {
+  "id": "43",
+  "first_name": "Tadhg",
+  "company": "Corrib Cold Chain",
+  "title": "Director of Commercial Accounts",
+  "employees": 905,
+  "sales_team": 44,
+  "company_growth_6m_pct": -3,
+  "company_growth_1y_pct": 6,
+  "months_in_role": 2,
+  "new_in_role": true,
+  "location": "Galway, Ireland",
+  "industry": "refrigerated transport",
+  "company_description": "Corrib Cold Chain moves chilled food and medicines for supermarkets and hospitals. It bought a Belfast depot in 2024."
+ },
+ "H2": {
+  "id": "44",
+  "first_name": "Noemi",
+  "company": "Quietwave",
+  "title": "Growth Lead",
+  "employees": 33,
+  "sales_team": 5,
+  "company_growth_1y_pct": 65,
+  "months_in_role": 12,
+  "new_in_role": false,
+  "location": "Szeged, Hungary",
+  "industry": "hearing aids",
+  "summary": "Noemi trained as an audiologist. She was the third person to join Quietwave.",
+  "company_description": "Quietwave sells hearing aids online, straight to customers, without clinics."
+ }
+}

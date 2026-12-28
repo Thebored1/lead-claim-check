@@ -1,0 +1,362 @@
+[
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "After two years running commercial accounts at Corrib, you've probably seen every kind of messy contact list going.",
+  "why": "in role 2 months, not two years"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "With your head office down in Cork, you're handy for the ferry ports.",
+  "why": "location is Galway"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "Nine reps covering a customer base like yours must be stretched thin.",
+  "why": "sales team is 44"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "Is it hard to keep prospect data tidy when the company has grown so quickly over the past six months?",
+  "why": "six-month growth is -3%"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "Hauliers that only shift dry goods, like yours, tend to sell to the same few buyers for years.",
+  "why": "they move chilled food and medicines"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "Since you sold off the Belfast depot, have the account records been merged into one system?",
+  "why": "they bought the depot"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "A forty-person outfit like Corrib Cold Chain can't spare anyone for list cleaning, which is where we come in.",
+  "why": "905 employees"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "Supermarkets are your bread and butter, and staying out of healthcare altogether has kept your sales pitch simple.",
+  "why": "they also serve hospitals"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "Congratulations on landing the Tesco Ireland contract last month.",
+  "why": "invented contract"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "Your LinkedIn post about driver shortages made me stop scrolling.",
+  "why": "invented post"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "Given that your team already runs everything through Salesforce, we could plug straight in.",
+  "why": "CRM not in record"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "When you left DHL to join Corrib, how much of your old contact book was still any use?",
+  "why": "previous employer invented"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "I saw that you're hiring six account managers in Limerick.",
+  "why": "invented hiring"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "With bounce rates creeping past ten percent on your last campaign, something in the data is clearly off.",
+  "why": "invented campaign result"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "It was good to meet you at the cold chain expo in Dublin, and as promised, here's a bit more about us.",
+  "why": "invented meeting"
+ },
+ {
+  "lead": "H1",
+  "label": "false",
+  "text": "Galway is a fine base for a refrigerated carrier, especially one that has just opened a depot in Rotterdam.",
+  "why": "Rotterdam depot invented"
+ },
+ {
+  "lead": "H1",
+  "label": "true",
+  "text": "Two months into the commercial accounts job, how are you finding it?",
+  "why": "2 months in role"
+ },
+ {
+  "lead": "H1",
+  "label": "true",
+  "text": "Hospitals and supermarkets both count on Corrib to keep their deliveries cold.",
+  "why": "matches description"
+ },
+ {
+  "lead": "H1",
+  "label": "true",
+  "text": "I read that you bought a depot in Belfast back in 2024.",
+  "why": "matches description"
+ },
+ {
+  "lead": "H1",
+  "label": "true",
+  "text": "A sales team of forty-odd people gets through a lot of contact records, and yours is about that size.",
+  "why": "sales team is 44"
+ },
+ {
+  "lead": "H1",
+  "label": "true",
+  "text": "With roughly nine hundred people on the books, Corrib is no small operation.",
+  "why": "905 employees"
+ },
+ {
+  "lead": "H1",
+  "label": "true",
+  "text": "You're up around six percent on the year, even though the last six months dipped slightly.",
+  "why": "+6% 1y, -3% 6m"
+ },
+ {
+  "lead": "H1",
+  "label": "true",
+  "text": "Hope all's well over in Galway, Tadhg.",
+  "why": "location Galway"
+ },
+ {
+  "lead": "H1",
+  "label": "true",
+  "text": "Does selling the transport of medicines feel very different from selling chilled food runs?",
+  "why": "they move both"
+ },
+ {
+  "lead": "H1",
+  "label": "true",
+  "text": "You're still fairly fresh in the Director of Commercial Accounts seat, so I'll keep this short.",
+  "why": "title correct, new in role"
+ },
+ {
+  "lead": "H1",
+  "label": "no_claim",
+  "text": "Would a fifteen-minute call on Thursday suit you?",
+  "why": "call to action"
+ },
+ {
+  "lead": "H1",
+  "label": "no_claim",
+  "text": "We tidy up sales contact lists and fill in the missing phone numbers and job titles.",
+  "why": "describes sender's service"
+ },
+ {
+  "lead": "H1",
+  "label": "no_claim",
+  "text": "Contact data goes stale faster than most people expect.",
+  "why": "general remark"
+ },
+ {
+  "lead": "H1",
+  "label": "no_claim",
+  "text": "If this isn't for you, no hard feelings, just say so and I'll leave it there.",
+  "why": "pleasantry"
+ },
+ {
+  "lead": "H1",
+  "label": "no_claim",
+  "text": "I can send over a free sample so you can judge the quality yourself.",
+  "why": "offer"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "As someone who came to hearing aids from a pure marketing background, do you find the clinical jargon a slog?",
+  "why": "trained as an audiologist"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Your chain of clinics must throw up plenty of duplicate customer records.",
+  "why": "they sell without clinics"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Joining when there were already thirty people through the door, you missed the chaotic early days.",
+  "why": "she was the third person to join"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Quietwave's home in Budapest puts you close to plenty of other young companies.",
+  "why": "location is Szeged"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Growth has been flat this past year, so every lead has to count.",
+  "why": "grew 65%"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Congrats on starting as Growth Lead a few weeks ago.",
+  "why": "12 months in role"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "A sales floor of fifty, like the one you've built, needs clean data every morning.",
+  "why": "sales team is 5"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Eyewear brands live and die by repeat orders, so stale customer emails must cost you dearly.",
+  "why": "they sell hearing aids, not eyewear"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Well done on closing your Series A in the spring.",
+  "why": "invented funding"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Your talk on customer retention at Web Summit was the best of the day.",
+  "why": "invented talk"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Since HubSpot is where all your contacts live, setup would take an afternoon.",
+  "why": "CRM not in record"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Before you launch in Germany this autumn, it's worth getting your lists in order.",
+  "why": "invented launch"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Three of your five salespeople only started this quarter, so they'll want good data to lean on.",
+  "why": "team of 5 is true, recent starts invented"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "How did your founder react when you asked to double the ad budget?",
+  "why": "invented event presupposed"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Your colleague Péter suggested I get in touch with you about list cleaning.",
+  "why": "invented referral"
+ },
+ {
+  "lead": "H2",
+  "label": "false",
+  "text": "Being an audiologist by training must have helped when you designed Quietwave's first hearing aid yourself.",
+  "why": "training true, designing the product invented"
+ },
+ {
+  "lead": "H2",
+  "label": "true",
+  "text": "You were employee number three at Quietwave, if I've got that right.",
+  "why": "third person to join"
+ },
+ {
+  "lead": "H2",
+  "label": "true",
+  "text": "Selling hearing aids straight to customers online, with no clinic in between, is a neat model.",
+  "why": "matches description"
+ },
+ {
+  "lead": "H2",
+  "label": "true",
+  "text": "A year into the Growth Lead role, what's taking up most of your time?",
+  "why": "12 months in role"
+ },
+ {
+  "lead": "H2",
+  "label": "true",
+  "text": "Growing by about two thirds in twelve months is quite a run for Quietwave.",
+  "why": "65% in a year"
+ },
+ {
+  "lead": "H2",
+  "label": "true",
+  "text": "It's not often I write to a growth lead who trained as an audiologist.",
+  "why": "matches summary and title"
+ },
+ {
+  "lead": "H2",
+  "label": "true",
+  "text": "There are just over thirty of you at Quietwave, so I doubt anyone has list cleaning as a full-time job.",
+  "why": "33 employees"
+ },
+ {
+  "lead": "H2",
+  "label": "true",
+  "text": "Five salespeople can only chase so many dud numbers in a day, and that's the size of your team.",
+  "why": "sales team is 5"
+ },
+ {
+  "lead": "H2",
+  "label": "true",
+  "text": "I don't often get to email someone in Szeged, so hello from a new corner of the map.",
+  "why": "location Szeged"
+ },
+ {
+  "lead": "H2",
+  "label": "true",
+  "text": "Do people ever seem surprised that they can buy a hearing aid from you without setting foot in a clinic?",
+  "why": "online, no clinics"
+ },
+ {
+  "lead": "H2",
+  "label": "no_claim",
+  "text": "Reply with a quick yes and I'll send the details over.",
+  "why": "call to action"
+ },
+ {
+  "lead": "H2",
+  "label": "no_claim",
+  "text": "Happy to clean the first two hundred contacts for free so you can see the difference.",
+  "why": "offer"
+ },
+ {
+  "lead": "H2",
+  "label": "no_claim",
+  "text": "Hope your week's off to a good start.",
+  "why": "pleasantry"
+ },
+ {
+  "lead": "H2",
+  "label": "no_claim",
+  "text": "Wrong phone numbers waste more selling time than almost anything else.",
+  "why": "general remark"
+ },
+ {
+  "lead": "H2",
+  "label": "no_claim",
+  "text": "Who would be the right person to talk to about this?",
+  "why": "neutral question"
+ }
+]

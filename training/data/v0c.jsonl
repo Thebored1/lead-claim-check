@@ -1,0 +1,80 @@
+{"lead":"v4","label":"true","text":"Thirteen people sell for you, spread over a wine business that dates back to 1991.","fields":["sales_team","industry","company_description"]}
+{"lead":"v4","label":"true","text":"You talk about outbound on your own podcast, so I expect this email will be graded.","fields":["summary"]}
+{"lead":"v4","label":"true","text":"How is the Krakow office settling in after its first stretch?","fields":["company_description"]}
+{"lead":"v4","label":"true","text":"Edgerton has been around for more than three decades.","fields":["company_description"]}
+{"lead":"v4","label":"true","text":"Five markets means five sets of dialling codes, job titles and privacy rules for your team to deal with.","fields":["summary"]}
+{"lead":"v4","label":"true","text":"A 9% rise in the last six months is a fine vintage for a wine importer.","fields":["company_growth_6m_pct","industry"]}
+{"lead":"v4","label":"true","text":"Over the full year Edgerton is up 6%, though the last two quarters were stronger than that.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"v4","label":"true","text":"Writing to founders is always a gamble, but you host a show on outbound sales, so I like my odds.","fields":["title","summary"]}
+{"lead":"v4","label":"true","text":"Is Trondheim cold enough to store the Burgundy outdoors yet?","fields":["location"]}
+{"lead":"v4","label":"true","text":"Last year you added a Polish office.","fields":["company_description"]}
+{"lead":"v4","label":"true","text":"Your sales team would fit around one long dinner table, at thirteen people.","fields":["sales_team"]}
+{"lead":"v4","label":"true","text":"Bringing foreign bottles to new customers with just over a dozen sellers takes sharp targeting.","fields":["industry","sales_team"]}
+{"lead":"v4","label":"true","text":"From Trondheim you lead people across five different markets, and I'd love to know which one has the messiest contact data.","fields":["location","summary"]}
+{"lead":"v4","label":"true","text":"Edgerton is your company, Zoltan, so I'd sooner hear a no from you than a maybe from anyone else.","fields":["title"]}
+{"lead":"v4","label":"contradicted","text":"Sticking to a single market, as your team does, at least keeps the phone formats consistent.","fields":["summary"]}
+{"lead":"v4","label":"contradicted","text":"Shutting the Krakow office last year can't have been an easy call.","fields":["company_description"]}
+{"lead":"v4","label":"contradicted","text":"As a hired sales manager you may need the founder's sign-off for this, and I'm glad to help you make the case.","fields":["title"]}
+{"lead":"v4","label":"contradicted","text":"I realise a startup founded in 2019 has bigger worries than old contact records.","fields":["company_description"]}
+{"lead":"v4","label":"contradicted","text":"Twenty-six salespeople is about the size where shared lists begin to fall apart, and that's where you are.","fields":["sales_team"]}
+{"lead":"v4","label":"contradicted","text":"Edgerton has slipped backwards over the last six months, so this may be a bad moment.","fields":["company_growth_6m_pct"]}
+{"lead":"v4","label":"contradicted","text":"Your podcast is all about winemaking and never touches sales, but I'll risk a sales question anyway.","fields":["summary"]}
+{"lead":"v4","label":"contradicted","text":"Say hello to Oslo for me, I miss the walk along the fjord near where you work.","fields":["location"]}
+{"lead":"v4","label":"contradicted","text":"Importing olive oil, the way Edgerton does, puts you in front of a lot of chefs.","fields":["industry"]}
+{"lead":"v4","label":"invented","text":"When we met for lunch in September you said the contact list was held together with tape.","fields":[]}
+{"lead":"v4","label":"invented","text":"Your daughter's ski race looked freezing, I hope she did well.","fields":[]}
+{"lead":"v4","label":"invented","text":"Each of your sellers sends two hundred cold emails a week.","fields":[]}
+{"lead":"v4","label":"invented","text":"Edgerton smashed its revenue goal for the year by the end of October.","fields":[]}
+{"lead":"v4","label":"invented","text":"Your head of operations described the customer list to me as a museum.","fields":[]}
+{"lead":"v4","label":"invented","text":"I noticed that Edgerton keeps its contacts in Pipedrive, which our cleanup plugs straight into.","fields":[]}
+{"lead":"v4","label":"invented","text":"The tasting you put on for restaurant buyers in Copenhagen got a lovely write-up.","fields":[]}
+{"lead":"v4","label":"invented","text":"You intend to sell the company within three years, and buyers do look at the CRM.","fields":[]}
+{"lead":"v4","label":"invented","text":"Edgerton opened in Krakow last year and already has twenty people working there.","fields":[]}
+{"lead":"v4","label":"no_claim","text":"Small teams feel a bad list sooner than big ones, because there's nobody to hide behind.","fields":[]}
+{"lead":"v4","label":"no_claim","text":"Dialling a dead number forty times a day would wear anybody out.","fields":[]}
+{"lead":"v4","label":"no_claim","text":"Can I show you what we'd fix first?","fields":[]}
+{"lead":"v4","label":"no_claim","text":"Cold outreach isn't dead, it's just being sent to the wrong addresses.","fields":[]}
+{"lead":"v4","label":"no_claim","text":"Our team verifies job titles, direct lines and email addresses, then hands back one tidy file.","fields":[]}
+{"lead":"v4","label":"no_claim","text":"If this isn't for you, a one-word reply is plenty and I'll leave you in peace.","fields":[]}
+{"lead":"v4","label":"no_claim","text":"Companies that sell across borders often find that half their trouble is a missing country code.","fields":[]}
+{"lead":"v4","label":"no_claim","text":"What would an extra hour of real conversations per day be worth to a sales team?","fields":[]}
+{"lead":"v5","label":"true","text":"Nine years in sales operations at Finchley means you've watched a lot of contact records grow old.","fields":["title","months_in_role"]}
+{"lead":"v5","label":"true","text":"Finchley has bounced back by 10% in the last six months, even though the year as a whole is still down.","fields":["company_growth_6m_pct","company_growth_1y_pct"]}
+{"lead":"v5","label":"true","text":"There are 69 people selling dental equipment at your company.","fields":["sales_team","industry"]}
+{"lead":"v5","label":"true","text":"Every dentist needs equipment, and that's the line of business Finchley is in.","fields":["industry"]}
+{"lead":"v5","label":"true","text":"Compared with a year ago, Finchley is about a twentieth smaller.","fields":["company_growth_1y_pct"]}
+{"lead":"v5","label":"true","text":"Do you still enjoy sales operations after the best part of a decade in the role, Wim?","fields":["title","months_in_role"]}
+{"lead":"v5","label":"true","text":"Nearly 350 people work at Finchley.","fields":["employees"]}
+{"lead":"v5","label":"true","text":"Of everyone on the Finchley payroll, a fifth or so are sellers, and you're the one who keeps their operation running.","fields":["employees","sales_team","title"]}
+{"lead":"v5","label":"true","text":"I'll be brief, since a Director of Sales Operations in Birmingham surely gets plenty of these.","fields":["title","location"]}
+{"lead":"v5","label":"true","text":"Has the recent upturn, 10% in two quarters, put extra strain on your CRM?","fields":["company_growth_6m_pct"]}
+{"lead":"v5","label":"true","text":"Just short of seventy sellers is an awkward size: too many for a spreadsheet, too few for a dedicated data team in most firms.","fields":["sales_team"]}
+{"lead":"v5","label":"true","text":"You were already in this job in 2018, which makes you the ideal person to ask how the contact database got to where it is.","fields":["months_in_role"]}
+{"lead":"v5","label":"true","text":"Selling to dentists from Birmingham, does your team ever get past the receptionist on the first try?","fields":["industry","location"]}
+{"lead":"v5","label":"true","text":"Down over twelve months, up over six. Finchley's chart must have made for some interesting board meetings.","fields":["company_growth_1y_pct","company_growth_6m_pct"]}
+{"lead":"v5","label":"contradicted","text":"Finchley grew 10% over the past year, so I'd guess the contact list grew with it.","fields":["company_growth_1y_pct"]}
+{"lead":"v5","label":"contradicted","text":"These last six months of decline at Finchley must have made every lead feel precious.","fields":["company_growth_6m_pct"]}
+{"lead":"v5","label":"contradicted","text":"You've been at the helm of sales operations for about a year now, so the honeymoon is probably over.","fields":["months_in_role"]}
+{"lead":"v5","label":"contradicted","text":"Finchley's 346 salespeople deserve numbers that actually ring.","fields":["sales_team"]}
+{"lead":"v5","label":"contradicted","text":"Fitting braces and filling cavities all day, Finchley's own dental surgeries can't have much time for CRM work.","fields":["industry"]}
+{"lead":"v5","label":"contradicted","text":"I'm in Manchester next week, which I believe is where you're based too.","fields":["location"]}
+{"lead":"v5","label":"contradicted","text":"Since you head up finance and have nothing to do with sales operations, I'll lead with the cost savings.","fields":["title"]}
+{"lead":"v5","label":"contradicted","text":"At 69 employees in the whole company, Finchley is small enough to fix its data in an afternoon.","fields":["employees"]}
+{"lead":"v5","label":"contradicted","text":"Starting a new role is the perfect moment to clean house, and you've only just begun yours.","fields":["new_in_role","months_in_role"]}
+{"lead":"v5","label":"invented","text":"You opened my last three emails, so I'm taking that as mild curiosity.","fields":[]}
+{"lead":"v5","label":"invented","text":"As a lifelong Aston Villa supporter, you know a thing or two about patience.","fields":[]}
+{"lead":"v5","label":"invented","text":"Reps at Finchley update barely one record in ten after a call.","fields":[]}
+{"lead":"v5","label":"invented","text":"Finchley came in just under its sales plan for the third quarter running.","fields":[]}
+{"lead":"v5","label":"invented","text":"Your sales director Priya calls the CRM a graveyard, and she wasn't smiling when she said it.","fields":[]}
+{"lead":"v5","label":"invented","text":"The Lusha licence you're paying for runs out in February.","fields":[]}
+{"lead":"v5","label":"invented","text":"I sat two rows behind you at the dental trade fair in Cologne.","fields":[]}
+{"lead":"v5","label":"invented","text":"Merging the two customer databases is your big project for the new year, I understand from the announcement.","fields":[]}
+{"lead":"v5","label":"invented","text":"In your nine years running sales operations, you've replaced the CRM four times.","fields":[]}
+{"lead":"v5","label":"no_claim","text":"Duplicate records have a way of multiplying when nobody is looking.","fields":[]}
+{"lead":"v5","label":"no_claim","text":"The average rep spends more time looking for a number than talking to whoever picks up.","fields":[]}
+{"lead":"v5","label":"no_claim","text":"Would a free audit of a few hundred records be of any use?","fields":[]}
+{"lead":"v5","label":"no_claim","text":"Forecasts built on dead contacts are just guesses with decimals.","fields":[]}
+{"lead":"v5","label":"no_claim","text":"One client of ours cut its bounced emails in half in under three weeks.","fields":[]}
+{"lead":"v5","label":"no_claim","text":"It takes us two days to check a list, and you keep the results whether or not we work together.","fields":[]}
+{"lead":"v5","label":"no_claim","text":"By Friday afternoon, even the keenest rep stops trusting a list that has been wrong since Monday.","fields":[]}
+{"lead":"v5","label":"no_claim","text":"Tell me to go away and I will, politely.","fields":[]}

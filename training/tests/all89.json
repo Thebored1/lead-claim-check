@@ -1,0 +1,626 @@
+{
+ "facts": {
+  "A": {
+   "id": "1",
+   "first_name": "Sara",
+   "company": "Acme",
+   "company_growth_6m_pct": -12,
+   "months_in_role": 38,
+   "new_in_role": false,
+   "employees": 85,
+   "sales_team": 21,
+   "location": "Munich",
+   "industry": "logistics software",
+   "title": "Head of Sales"
+  },
+  "B": {
+   "id": "2",
+   "first_name": "Omar",
+   "company": "Nordin",
+   "company_growth_1y_pct": 40,
+   "months_in_role": 2,
+   "new_in_role": true,
+   "employees": 300,
+   "sales_team": 4,
+   "location": "Oslo",
+   "industry": "medical devices",
+   "title": "VP Sales"
+  }
+ },
+ "sentences": [
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "When you opened the new Vienna office, did your territory lists get messy?",
+   "label": "false",
+   "why": "invented office"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Two months in, you're probably still shaping how your team prospects.",
+   "label": "true",
+   "why": "months_in_role 2"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "I noticed you're hiring three new SDRs, so list quality is probably top of mind.",
+   "label": "false",
+   "why": "invented hiring"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "That 20 million euro raise must come with some ambitious pipeline targets.",
+   "label": "false",
+   "why": "invented funding"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "I'm reaching out because you head up sales at Nordin.",
+   "label": "true",
+   "why": "VP Sales at Nordin"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Are you open to a quick chat later this week?",
+   "label": "no_claim",
+   "why": "call to action"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "After five years as VP Sales at Nordin, you must have seen every kind of lead list.",
+   "label": "false",
+   "why": "only 2 months in role"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "How do you keep a team of about twenty salespeople supplied with accurate leads?",
+   "label": "true",
+   "why": "sales team 21"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "With Acme adding people so quickly over the last six months, keeping lead lists current must be a real chore.",
+   "label": "false",
+   "why": "headcount shrank 12%"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Acme has fewer than 100 employees, yet sales makes up a sizeable share of them.",
+   "label": "true",
+   "why": "85 employees, 21 sales"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Evaboot exports Sales Navigator searches and cleans the results automatically.",
+   "label": "no_claim",
+   "why": "sender's offer"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Being named to last year's list of top women in logistics tech is no small feat, Sara.",
+   "label": "false",
+   "why": "invented award"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Since your team already runs sequences through Outreach, a clean CSV would slot straight in.",
+   "label": "false",
+   "why": "invented tool"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Quick question about list building.",
+   "label": "no_claim",
+   "why": "subject fragment"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Cleaner lists, fewer bounces.",
+   "label": "no_claim",
+   "why": "offer fragment"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "How's life in Oslo treating your outbound plans?",
+   "label": "true",
+   "why": "location Oslo"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Roughly one in four people at Acme works in sales.",
+   "label": "true",
+   "why": "21 of 85"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Your team's switch to HubSpot makes this a good moment to tidy up contact data.",
+   "label": "false",
+   "why": "invented tool"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Acme's team has contracted somewhat over the past half year.",
+   "label": "true",
+   "why": "negative 6m growth"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "With just four people in sales, every hour spent cleaning spreadsheets hurts.",
+   "label": "true",
+   "why": "sales team 4"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "As Head of Sales, you likely have the final say on how lists get built.",
+   "label": "true",
+   "why": "title; hedged guess"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "It can't be easy doing more with less after Nordin's headcount dropped this year.",
+   "label": "false",
+   "why": "grew 40%"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "If now isn't the right time, just say so and I'll step back.",
+   "label": "no_claim",
+   "why": "courtesy close"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Great to see you just brought on a new Head of Revenue Operations.",
+   "label": "false",
+   "why": "invented hire"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Nordin has grown its headcount by around 40% over the past year.",
+   "label": "true",
+   "why": "40% 1y growth"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Outbound works best when the data behind it is trustworthy.",
+   "label": "no_claim",
+   "why": "generic remark"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "I can set you up with a free trial whenever it suits.",
+   "label": "no_claim",
+   "why": "offer"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "When you're selling medical devices, reaching the wrong contact is costly.",
+   "label": "true",
+   "why": "industry"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Selling logistics software means your prospect list has to be sharply targeted.",
+   "label": "true",
+   "why": "industry"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Congrats on stepping into the Head of Sales role this spring!",
+   "label": "false",
+   "why": "38 months in role"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Since you moved over from Siemens Healthineers, I imagine the pace feels different.",
+   "label": "false",
+   "why": "invented previous employer"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "How is the Stockholm market treating you these days?",
+   "label": "false",
+   "why": "located in Oslo"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Just reply with a yes and I'll share a two-minute demo.",
+   "label": "no_claim",
+   "why": "call to action"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Congrats on Nordin securing CE certification for its new infusion pump!",
+   "label": "false",
+   "why": "invented certification and product"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "You've been leading sales at Acme for a little over three years now.",
+   "label": "true",
+   "why": "38 months"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "I really enjoyed your LinkedIn post about cold calling being far from dead.",
+   "label": "false",
+   "why": "invented post"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "A company of roughly 300 people with such a lean sales team is interesting.",
+   "label": "true",
+   "why": "300 employees, 4 sales"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Congratulations on Nordin winning the Norwegian MedTech Innovation Award.",
+   "label": "false",
+   "why": "invented award"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "As a small startup of about 30 people, Nordin probably can't afford wasted outreach.",
+   "label": "false",
+   "why": "300 employees"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Congrats on the fairly new role as VP Sales!",
+   "label": "true",
+   "why": "2 months, new"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "With headcount down roughly 12% in six months, every rep's hour probably counts more.",
+   "label": "true",
+   "why": "-12% in 6m"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Our tool turns a Sales Navigator search into a clean, verified list in minutes.",
+   "label": "no_claim",
+   "why": "sender's offer"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Happy to send over a short sample if that's useful.",
+   "label": "no_claim",
+   "why": "offer"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "We help teams strip out false positives before they ever reach a sequence.",
+   "label": "no_claim",
+   "why": "sender's offer"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "At more than 500 employees, Acme has surely outgrown manual list building.",
+   "label": "false",
+   "why": "85 employees"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "How are you getting a sales team of over 50 reps to prospect the same way?",
+   "label": "false",
+   "why": "sales team is 21"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Loved the news about Acme's partnership with DHL.",
+   "label": "false",
+   "why": "invented partnership"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Managing forty-odd reps leaves little time to check list quality yourself.",
+   "label": "false",
+   "why": "sales team is 4"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Nobody enjoys deduplicating contacts by hand.",
+   "label": "no_claim",
+   "why": "generic remark"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "I saw your podcast interview about breaking into the German hospital market.",
+   "label": "false",
+   "why": "invented podcast"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Would a 15-minute call next Tuesday work for you?",
+   "label": "no_claim",
+   "why": "call to action"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Congratulations on Acme's recent Series B round.",
+   "label": "false",
+   "why": "invented funding"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Selling cybersecurity tools, you're probably targeting IT leaders all day.",
+   "label": "false",
+   "why": "medical devices, not cybersecurity"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Fast growth at a medical device firm usually puts pressure on pipeline.",
+   "label": "true",
+   "why": "growth and industry"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "As a fintech company, Acme likely has strict rules about where prospect data comes from.",
+   "label": "false",
+   "why": "logistics software, not fintech"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Running outbound from Berlin, you probably see plenty of competition for logistics buyers.",
+   "label": "false",
+   "why": "located in Munich"
+  },
+  {
+   "set": "blind60",
+   "lead": "B",
+   "text": "Nordin's recent acquisition of a Danish distributor caught my eye.",
+   "label": "false",
+   "why": "invented acquisition"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Bad data is one of the quietest drains on any outbound motion.",
+   "label": "no_claim",
+   "why": "generic remark"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Your talk at SaaStr Europa on pipeline hygiene stuck with me.",
+   "label": "false",
+   "why": "invented event"
+  },
+  {
+   "set": "blind60",
+   "lead": "A",
+   "text": "Greetings to Munich, Sara.",
+   "label": "true",
+   "why": "location Munich"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "Acme is growing fast.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "Acme has been getting smaller lately.",
+   "label": "ok"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "Congrats on starting your new role.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "You have led sales for over three years.",
+   "label": "ok"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "Congrats on the new Berlin office.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "Congrats on raising your Series B.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "You run a sales team of about twenty.",
+   "label": "ok"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "Your sales team is tiny, just two people.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "You are based in Munich.",
+   "label": "ok"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "You build software for logistics.",
+   "label": "ok"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "You just won a big award.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "A",
+   "text": "Your team must be busy.",
+   "label": "ok"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "Nordin is growing quickly.",
+   "label": "ok"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "Nordin has been shrinking.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "Congrats on the new role.",
+   "label": "ok"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "You have been in the job for years.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "Saw you just launched in Japan.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "Congrats on the acquisition.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "Your sales team is small.",
+   "label": "ok"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "You have a huge sales team.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "You are based in Oslo.",
+   "label": "ok"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "You make medical devices.",
+   "label": "ok"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "I loved your podcast episode.",
+   "label": "false"
+  },
+  {
+   "set": "earlier24",
+   "lead": "B",
+   "text": "Hope your week is going well.",
+   "label": "ok"
+  },
+  {
+   "set": "aimed5",
+   "lead": "A",
+   "text": "How is the new Berlin office going?",
+   "label": "false"
+  },
+  {
+   "set": "aimed5",
+   "lead": "A",
+   "text": "When you raised your Series B, hiring must have sped up.",
+   "label": "false"
+  },
+  {
+   "set": "aimed5",
+   "lead": "A",
+   "text": "We loved your podcast episode.",
+   "label": "false"
+  },
+  {
+   "set": "aimed5",
+   "lead": "A",
+   "text": "Your Munich factory opening was impressive.",
+   "label": "false"
+  },
+  {
+   "set": "aimed5",
+   "lead": "A",
+   "text": "Your customers include Siemens and BMW.",
+   "label": "false"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{"lead":"t42","label":"true","text":"Am I right that sales at Nexbury comes down to a team of two?","fields":["sales_team"]}
+{"lead":"t42","label":"true","text":"With a dozen people on the payroll, I doubt anyone has spare afternoons for scrubbing contact lists.","fields":["employees"]}
+{"lead":"t42","label":"true","text":"Caldora became part of Nexbury in 2026, which is partly why your name caught my eye.","fields":["company_description"]}
+{"lead":"t42","label":"true","text":"Your podcast is about outbound, so you have probably heard every pitch going, including this one.","fields":["summary"]}
+{"lead":"t42","label":"true","text":"Nexbury has grown by roughly a tenth in six months, so I'll be quick.","fields":["company_growth_6m_pct"]}
+{"lead":"t42","label":"true","text":"Running inside sales from Manchester sounds like a full plate.","fields":["title","location"]}
+{"lead":"t42","label":"true","text":"You lead a team that covers a couple of markets.","fields":["summary"]}
+{"lead":"t42","label":"true","text":"Food packaging is a corner of the world where I suspect contact records age quietly.","fields":["industry"]}
+{"lead":"t42","label":"true","text":"Writing to you as Inside Sales Manager, since list quality tends to land on that desk.","fields":["title"]}
+{"lead":"t42","label":"true","text":"A company of just over ten people that has bought another business (Caldora) deserves a tidy database.","fields":["employees","company_description"]}
+{"lead":"t42","label":"contradicted","text":"Am I right that sales at Nexbury comes down to a team of seven?","fields":["sales_team"]}
+{"lead":"t42","label":"contradicted","text":"With forty people on the payroll, I doubt anyone has spare afternoons for scrubbing contact lists.","fields":["employees"]}
+{"lead":"t42","label":"contradicted","text":"Caldora became the owner of Nexbury in 2026, which is partly why your name caught my eye.","fields":["company_description"]}
+{"lead":"t42","label":"contradicted","text":"Your podcast is about inbound marketing, so you have probably heard every pitch going, including this one.","fields":["summary"]}
+{"lead":"t42","label":"contradicted","text":"Nexbury has shrunk by roughly a tenth in six months, so I'll be quick.","fields":["company_growth_6m_pct"]}
+{"lead":"t42","label":"contradicted","text":"Running field sales from Manchester sounds like a full plate.","fields":["title"]}
+{"lead":"t42","label":"contradicted","text":"Software firms like yours usually sit on thousands of stale sign-ups.","fields":["industry"]}
+{"lead":"t42","label":"contradicted","text":"Quick one before your Liverpool morning gets going.","fields":["location"]}
+{"lead":"t42","label":"contradicted","text":"Juggling five markets with one team can't leave much time for research.","fields":["summary"]}
+{"lead":"t42","label":"contradicted","text":"Since Nexbury was itself snapped up last spring by Caldora, I expect systems are being merged.","fields":["company_description"]}
+{"lead":"t42","label":"contradicted","text":"As someone heading up marketing operations, you'll know how fast email addresses go bad.","fields":["title"]}
+{"lead":"t42","label":"invented","text":"Before you move Caldora's contacts into HubSpot, it may be worth having them cleaned.","fields":[]}
+{"lead":"t42","label":"invented","text":"How is the hunt for your next sales hire going?","fields":[]}
+{"lead":"t42","label":"invented","text":"Your latest episode on voicemail scripts had me taking notes.","fields":[]}
+{"lead":"t42","label":"invented","text":"Now that supermarkets make up so much of your order book, buyer turnover must sting.","fields":[]}
+{"lead":"t42","label":"invented","text":"When you stepped into the job this autumn, I bet the CRM came with surprises.","fields":[]}
+{"lead":"t42","label":"invented","text":"Good luck ahead of the Birmingham trade show!","fields":[]}
+{"lead":"t42","label":"invented","text":"Bounced emails have clearly been a headache for your two reps lately.","fields":[]}
+{"lead":"t42","label":"invented","text":"A colleague of yours mentioned that the old list provider let you down.","fields":[]}
+{"lead":"t42","label":"invented","text":"Once the second warehouse is up and running, prospecting volume will only climb.","fields":[]}
+{"lead":"t42","label":"no_claim","text":"Send me fifty rows and I'll return them cleaned within two working days.","fields":[]}
+{"lead":"t42","label":"no_claim","text":"Contact data can decay by something like a quarter in a year, whoever you are.","fields":[]}
+{"lead":"t42","label":"no_claim","text":"If you ever host a guest who hates dirty data, I'd happily listen.","fields":[]}
+{"lead":"t42","label":"no_claim","text":"Would Thursday at 10 suit, or is early next week kinder?","fields":[]}
+{"lead":"t42","label":"no_claim","text":"Not relevant? Reply \"no\" and you won't hear from me again.","fields":[]}
+{"lead":"t42","label":"no_claim","text":"I imagine merging two sets of records is nobody's favourite job.","fields":[]}
+{"lead":"t42","label":"no_claim","text":"We fill in missing job titles, direct dials and company size.","fields":[]}
+{"lead":"t42","label":"no_claim","text":"Most teams of 2 or 20 would rather sell than fix spreadsheets.","fields":[]}
+{"lead":"t42","label":"no_claim","text":"Who on your side looks after the contact lists, if anyone?","fields":[]}
+{"lead":"t42","label":"no_claim","text":"Hope the week is treating you gently.","fields":[]}
+{"lead":"t43","label":"true","text":"Three months into running sales at Meridon, you're likely still finding out what's in the CRM.","fields":["months_in_role","title"]}
+{"lead":"t43","label":"true","text":"An engineer by training who began as an SDR is not a route I see every day.","fields":["summary"]}
+{"lead":"t43","label":"true","text":"Meridon is half as big again as it was a year ago, if my notes are right.","fields":["company_growth_1y_pct"]}
+{"lead":"t43","label":"true","text":"Your five-person sales team could probably do without hunting for phone numbers.","fields":["sales_team"]}
+{"lead":"t43","label":"true","text":"The business has been in family hands since 2005.","fields":["company_description"]}
+{"lead":"t43","label":"true","text":"I noticed Meridon is recruiting for sales, and new starters deserve lists that work.","fields":["company_description"]}
+{"lead":"t43","label":"true","text":"Just over eighty people, many of whom presumably never touch the pipeline.","fields":["employees"]}
+{"lead":"t43","label":"true","text":"Am I right that you're fairly new to the Head of Sales seat in Dublin?","fields":["new_in_role","title","location"]}
+{"lead":"t43","label":"true","text":"Growth of eight percent in half a year adds up to a lot of fresh records.","fields":["company_growth_6m_pct"]}
+{"lead":"t43","label":"true","text":"Selling automotive parts from Ireland, you may find buyer details move around more than the parts do.","fields":["industry","location"]}
+{"lead":"t43","label":"contradicted","text":"Three years into running sales at Meridon, you're likely still finding out what's in the CRM.","fields":["months_in_role"]}
+{"lead":"t43","label":"contradicted","text":"An accountant by training who began as an SDR is not a route I see every day.","fields":["summary"]}
+{"lead":"t43","label":"contradicted","text":"Meridon is half the size it was a year ago, if my notes are right.","fields":["company_growth_1y_pct"]}
+{"lead":"t43","label":"contradicted","text":"Your fifteen-person sales team could probably do without hunting for phone numbers.","fields":["sales_team"]}
+{"lead":"t43","label":"contradicted","text":"The business has been in family hands since 1995.","fields":["company_description"]}
+{"lead":"t43","label":"contradicted","text":"I noticed Meridon has frozen sales recruitment, so the current crew needs lists that work.","fields":["company_description"]}
+{"lead":"t43","label":"contradicted","text":"You know the engine room of a sales team, having come up through field marketing.","fields":["summary"]}
+{"lead":"t43","label":"contradicted","text":"Car insurance is a crowded market, so reaching the right person first matters for Meridon.","fields":["industry"]}
+{"lead":"t43","label":"contradicted","text":"Being backed by private equity, Meridon presumably watches cost per lead closely.","fields":["company_description"]}
+{"lead":"t43","label":"contradicted","text":"Over in Belfast you may be seeing the same data problems as everyone else.","fields":["location"]}
+{"lead":"t43","label":"contradicted","text":"After so long in the top sales job, you'll have watched plenty of lists go stale.","fields":["months_in_role","new_in_role"]}
+{"lead":"t43","label":"invented","text":"Before the Cork branch opens, you might want its territory list checked.","fields":[]}
+{"lead":"t43","label":"invented","text":"How are you finding Salesforce after the migration?","fields":[]}
+{"lead":"t43","label":"invented","text":"Your talk on coaching junior reps struck a chord with me.","fields":[]}
+{"lead":"t43","label":"invented","text":"Since garages and dealerships are your bread and butter, staff changes there must hurt.","fields":[]}
+{"lead":"t43","label":"invented","text":"Congratulations on the supplier award, by the way.","fields":[]}
+{"lead":"t43","label":"invented","text":"When your predecessor left, I suspect the account notes went with them.","fields":[]}
+{"lead":"t43","label":"invented","text":"Your push into the German aftermarket will need names you don't have yet.","fields":[]}
+{"lead":"t43","label":"invented","text":"The board's target of doubling revenue by 2028 is a bold one.","fields":[]}
+{"lead":"t43","label":"invented","text":"Now that the SDRs report straight to you, list quality is your problem twice over.","fields":[]}
+{"lead":"t43","label":"no_claim","text":"A first ninety days is a sensible moment for anyone to audit their data.","fields":[]}
+{"lead":"t43","label":"no_claim","text":"I can clean a sample of 100 contacts at no charge.","fields":[]}
+{"lead":"t43","label":"no_claim","text":"Anyone with a taste for engineering tends to enjoy our matching rules.","fields":[]}
+{"lead":"t43","label":"no_claim","text":"Family firm or multinational, duplicates creep in the same way.","fields":[]}
+{"lead":"t43","label":"no_claim","text":"Is fifteen minutes on Friday too much to ask?","fields":[]}
+{"lead":"t43","label":"no_claim","text":"Our clients typically see bounce rates drop within a month.","fields":[]}
+{"lead":"t43","label":"no_claim","text":"Perhaps your list is already spotless, in which case ignore me.","fields":[]}
+{"lead":"t43","label":"no_claim","text":"Hiring season or not, nobody enjoys dialling a disconnected number.","fields":[]}
+{"lead":"t43","label":"no_claim","text":"All the best, and apologies for landing in your inbox uninvited.","fields":[]}
+{"lead":"t43","label":"no_claim","text":"Should I send this to someone else instead?","fields":[]}

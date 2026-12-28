@@ -1,0 +1,80 @@
+{"lead":"n18","label":"true","text":"Wexcombe is a shade smaller than it was a year ago, so every campaign contact probably has to earn its keep.","fields":["company_growth_1y_pct"]}
+{"lead":"n18","label":"true","text":"Jorge, a slight dip in headcount over the past twelve months tends to leave list hygiene orphaned.","fields":["company_growth_1y_pct"]}
+{"lead":"n18","label":"true","text":"I gather the company has contracted a little since this time last year.","fields":["company_growth_1y_pct"]}
+{"lead":"n18","label":"true","text":"Not a big cut by any means, but your payroll is down a few percent on the year.","fields":["company_growth_1y_pct"]}
+{"lead":"n18","label":"true","text":"With well over a hundred people selling, one bad import gets felt quickly.","fields":["sales_team"]}
+{"lead":"n18","label":"true","text":"Some three quarters of a thousand colleagues, and I'd guess nobody volunteers to dedupe contacts.","fields":["employees"]}
+{"lead":"n18","label":"true","text":"You're not quite a year into the CMO chair.","fields":["months_in_role","title"]}
+{"lead":"n18","label":"true","text":"Writing to someone on the Baltic coast about spreadsheets feels unromantic, but here goes.","fields":["location"]}
+{"lead":"n18","label":"true","text":"Do your Polish colleagues keep their own contact lists on the side?","fields":["location"]}
+{"lead":"n18","label":"true","text":"As the person who ultimately answers for marketing at Wexcombe, you may care where leads go stale.","fields":["title","company"]}
+{"lead":"n18","label":"true","text":"Making water fit to use is serious work; chasing bounced emails shouldn't be.","fields":["industry"]}
+{"lead":"n18","label":"true","text":"Your stint of half a decade at Upstream Nine must have shown you a few messy databases.","fields":["summary"]}
+{"lead":"n18","label":"contradicted","text":"As Wexcombe's Chief Revenue Officer, you'll feel every bounced address in the forecast.","fields":["title"]}
+{"lead":"n18","label":"contradicted","text":"Running marketing operations there, you're presumably the one who gets the duplicate complaints.","fields":["title"]}
+{"lead":"n18","label":"contradicted","text":"Since you're Chief Commercial Officer, I'll skip the marketing jargon.","fields":["title"]}
+{"lead":"n18","label":"contradicted","text":"Wexcombe has been adding people over the last year, and new starters inherit old lists.","fields":["company_growth_1y_pct"]}
+{"lead":"n18","label":"contradicted","text":"Losing something like a third of your colleagues in a year must have left plenty of records ownerless.","fields":["company_growth_1y_pct"]}
+{"lead":"n18","label":"contradicted","text":"A year of brisk expansion at Wexcombe usually means a CRM full of half-filled rows.","fields":["company_growth_1y_pct"]}
+{"lead":"n18","label":"contradicted","text":"With just a handful of salespeople to feed, list quality matters even more.","fields":["sales_team"]}
+{"lead":"n18","label":"contradicted","text":"At a little firm like yours, the CMO probably cleans the spreadsheet personally.","fields":["employees"]}
+{"lead":"n18","label":"contradicted","text":"Marketing out of the Czech Republic as you do, you may get exports in all sorts of encodings.","fields":["location"]}
+{"lead":"n18","label":"contradicted","text":"Selling into the wastewater world is one thing; being in oil refining, as you are, is another.","fields":["industry"]}
+{"lead":"n18","label":"contradicted","text":"After all these years as CMO at Wexcombe, you've likely seen every flavour of dirty data.","fields":["months_in_role"]}
+{"lead":"n18","label":"invented","text":"As CMO in Gdansk, you're no doubt deep in the HubSpot migration.","fields":[]}
+{"lead":"n18","label":"invented","text":"The new Hamburg office can't be easy to run alongside marketing for 765 people.","fields":[]}
+{"lead":"n18","label":"invented","text":"Your team of 114 sellers, most of them hired from distributors, needs clean contacts.","fields":[]}
+{"lead":"n18","label":"invented","text":"After five years at Upstream Nine running demand generation, this will sound familiar.","fields":[]}
+{"lead":"n18","label":"invented","text":"Wexcombe slipped about 4% this past year after losing a municipal contract.","fields":[]}
+{"lead":"n18","label":"invented","text":"Loved your recent LinkedIn post about attribution, especially coming eight months into the job.","fields":[]}
+{"lead":"n18","label":"invented","text":"Ahead of your spring rebrand, a water treatment marketer might want a tidier database.","fields":[]}
+{"lead":"n18","label":"invented","text":"Since the board asked you to double pipeline, Jorge, the 114-strong sales team will want better data.","fields":[]}
+{"lead":"n18","label":"invented","text":"You manage a seven-figure budget from Gdansk, so I'll be brief.","fields":[]}
+{"lead":"n18","label":"no_claim","text":"Tidewell takes a Sales Navigator search and hands back a CSV without the duplicates.","fields":[]}
+{"lead":"n18","label":"no_claim","text":"Our tool, Scourly, fills missing job titles in your HubSpot records overnight.","fields":[]}
+{"lead":"n18","label":"no_claim","text":"We made Brindlepick for anyone who has ever fought Excel over a column of half-names.","fields":[]}
+{"lead":"n18","label":"no_claim","text":"Upload a messy export to Quillsift and it flags the addresses likely to bounce.","fields":[]}
+{"lead":"n18","label":"no_claim","text":"Subject: your lists, minus the junk","fields":[]}
+{"lead":"n18","label":"no_claim","text":"Would a free cleanup of 200 rows be of any use?","fields":[]}
+{"lead":"n18","label":"no_claim","text":"Contact data goes off faster than most people expect.","fields":[]}
+{"lead":"n18","label":"no_claim","text":"Either way, have a good rest of the week.","fields":[]}
+{"lead":"n19","label":"true","text":"Dunmore has shed roughly a third of its people in half a year, which usually leaves lists with no owner.","fields":["company_growth_6m_pct"]}
+{"lead":"n19","label":"true","text":"Ravi, you're a much leaner outfit than you were six months back.","fields":["company_growth_6m_pct"]}
+{"lead":"n19","label":"true","text":"Headcount has fallen sharply since the middle of the year.","fields":["company_growth_6m_pct"]}
+{"lead":"n19","label":"true","text":"For every three people at Dunmore six months ago, there are now only about two.","fields":["company_growth_6m_pct"]}
+{"lead":"n19","label":"true","text":"Fewer than a dozen salespeople means nobody can spare an afternoon for spreadsheet repair.","fields":["sales_team"]}
+{"lead":"n19","label":"true","text":"At getting on for a hundred and fifty staff, stray duplicates add up.","fields":["employees"]}
+{"lead":"n19","label":"true","text":"Your five or so years with Altiro probably taught you what a bad list costs.","fields":["summary"]}
+{"lead":"n19","label":"true","text":"How is prospecting data holding up down in New Zealand?","fields":["location"]}
+{"lead":"n19","label":"true","text":"I rarely get to email anyone in the City of Sails.","fields":["location"]}
+{"lead":"n19","label":"true","text":"You run outbound, so wrong numbers land on your desk first.","fields":["title"]}
+{"lead":"n19","label":"true","text":"Security vendors tend to get filtered hard, and I imagine your own cold emails can't afford bounces.","fields":["industry"]}
+{"lead":"n19","label":"true","text":"With a small sales crew at Dunmore, each dead contact stings.","fields":["sales_team","company"]}
+{"lead":"n19","label":"contradicted","text":"As inbound team lead, you must see plenty of half-filled demo forms.","fields":["title"]}
+{"lead":"n19","label":"contradicted","text":"You head up customer success at Dunmore, so stale renewal contacts are probably your headache.","fields":["title"]}
+{"lead":"n19","label":"contradicted","text":"Leading the field sales team, you likely want addresses that are right before anyone drives out.","fields":["title"]}
+{"lead":"n19","label":"contradicted","text":"Dunmore's headcount has held remarkably steady since mid-year.","fields":["company_growth_6m_pct"]}
+{"lead":"n19","label":"contradicted","text":"Only a slight trim at Dunmore these past six months, so I imagine the lists have mostly kept their owners.","fields":["company_growth_6m_pct"]}
+{"lead":"n19","label":"contradicted","text":"Hiring at your pace lately, new reps will need territory lists from day one.","fields":["company_growth_6m_pct"]}
+{"lead":"n19","label":"contradicted","text":"Keeping dozens upon dozens of reps supplied with contacts is no joke.","fields":["sales_team"]}
+{"lead":"n19","label":"contradicted","text":"A company of several thousand like Dunmore must be drowning in CRM records.","fields":["employees"]}
+{"lead":"n19","label":"contradicted","text":"Greetings to an Australian outbound team from a fellow list sufferer.","fields":["location"]}
+{"lead":"n19","label":"contradicted","text":"Fintech buyers change jobs constantly, and being in fintech yourselves you'll know it.","fields":["industry"]}
+{"lead":"n19","label":"contradicted","text":"You only had a year or so at Altiro, but that's long enough to meet a terrible spreadsheet.","fields":["summary"]}
+{"lead":"n19","label":"invented","text":"As outbound lead in Auckland, you're probably knee-deep in the switch to Salesloft.","fields":[]}
+{"lead":"n19","label":"invented","text":"Your nine-person sales team now covers Singapore too, I hear.","fields":[]}
+{"lead":"n19","label":"invented","text":"The 35% drop at Dunmore since spring followed that acquisition, didn't it?","fields":[]}
+{"lead":"n19","label":"invented","text":"Having been an SDR during your five years at Altiro, you know the drill.","fields":[]}
+{"lead":"n19","label":"invented","text":"Congrats on stepping up to team lead this March; cybersecurity is a tough patch to start in.","fields":[]}
+{"lead":"n19","label":"invented","text":"With your endpoint protection product selling into banks, clean contacts matter.","fields":[]}
+{"lead":"n19","label":"invented","text":"Saw that Dunmore, all 142 of you, is targeting healthcare next quarter.","fields":[]}
+{"lead":"n19","label":"invented","text":"Ravi, your reps' 80 dials a day in Auckland deserve numbers that connect.","fields":[]}
+{"lead":"n19","label":"invented","text":"Since you report to the CRO and run outbound, a quick word on list quality.","fields":[]}
+{"lead":"n19","label":"no_claim","text":"Gristmill turns a LinkedIn search into a call sheet with verified emails.","fields":[]}
+{"lead":"n19","label":"no_claim","text":"With Ledgerleaf, your CSV gets deduplicated before it ever touches the CRM.","fields":[]}
+{"lead":"n19","label":"no_claim","text":"We built Nettlo so reps stop retyping names from Sales Navigator.","fields":[]}
+{"lead":"n19","label":"no_claim","text":"Parsnip Data syncs with HubSpot and quietly repairs job titles.","fields":[]}
+{"lead":"n19","label":"no_claim","text":"Quick question about list building","fields":[]}
+{"lead":"n19","label":"no_claim","text":"Worth fifteen minutes next week?","fields":[]}
+{"lead":"n19","label":"no_claim","text":"Most outbound problems I hear about start in the spreadsheet, not the script.","fields":[]}
+{"lead":"n19","label":"no_claim","text":"If this isn't your area, just say and I'll leave you in peace.","fields":[]}

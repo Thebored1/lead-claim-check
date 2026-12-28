@@ -1,0 +1,80 @@
+{"lead":"n10","label":"true","text":"Umar, Kestrelo is up by better than a quarter on last year. Feeling the squeeze yet?","fields":["company_growth_1y_pct"]}
+{"lead":"n10","label":"true","text":"A year of solid growth, something like thirty percent! What's been the hardest bit?","fields":["company_growth_1y_pct"]}
+{"lead":"n10","label":"true","text":"You're noticeably bigger than this time last year, aren't you?","fields":["company_growth_1y_pct"]}
+{"lead":"n10","label":"true","text":"Adding more than one new head for every four over twelve months keeps HR busy, I bet.","fields":["company_growth_1y_pct"]}
+{"lead":"n10","label":"true","text":"Getting on for three hundred people is a fair old crowd.","fields":["employees"]}
+{"lead":"n10","label":"true","text":"You've had your feet under the desk for over three years, so what still bugs you?","fields":["months_in_role"]}
+{"lead":"n10","label":"true","text":"Somewhere under three hundred staff and climbing: does the contact database keep pace?","fields":["employees","company_growth_1y_pct"]}
+{"lead":"n10","label":"true","text":"Is the traffic in Nigeria's biggest city as legendary as everyone says?","fields":["location"]}
+{"lead":"n10","label":"true","text":"Selling out of West Africa, do you find off-the-shelf lists a bit patchy?","fields":["location"]}
+{"lead":"n10","label":"true","text":"You look after the reps who go out and meet people face to face, don't you?","fields":["title"]}
+{"lead":"n10","label":"true","text":"In the hiring business, contacts go stale faster than bread, right?","fields":["industry"]}
+{"lead":"n10","label":"true","text":"Spanish and Dutch under your belt? That's handy for prospecting!","fields":["summary"]}
+{"lead":"n10","label":"contradicted","text":"Running inside sales, your lot must practically live on the phones from their desks, yeah?","fields":["title"]}
+{"lead":"n10","label":"contradicted","text":"As VP of Marketing, how fussed are you about lead quality?","fields":["title"]}
+{"lead":"n10","label":"contradicted","text":"Since customer success is your domain, I wondered how you track who's left a client.","fields":["title"]}
+{"lead":"n10","label":"contradicted","text":"Kestrelo's been treading water for a year, hasn't it?","fields":["company_growth_1y_pct"]}
+{"lead":"n10","label":"contradicted","text":"A smaller team than twelve months ago means everyone's doubling up, surely?","fields":["company_growth_1y_pct"]}
+{"lead":"n10","label":"contradicted","text":"Tripling in a single year! Have you had a chance to breathe?","fields":["company_growth_1y_pct"]}
+{"lead":"n10","label":"contradicted","text":"In a teeny outfit of half a dozen people, you probably wear every hat going.","fields":["employees"]}
+{"lead":"n10","label":"contradicted","text":"What's it like steering sales inside a giant with tens of thousands of staff?","fields":["employees"]}
+{"lead":"n10","label":"contradicted","text":"How's Nairobi been this week?","fields":["location"]}
+{"lead":"n10","label":"contradicted","text":"Construction firms like Kestrelo often sit on years of crusty contacts.","fields":["industry"]}
+{"lead":"n10","label":"contradicted","text":"Only a fortnight into the VP role, are you still hunting for the coffee machine?","fields":["months_in_role","new_in_role"]}
+{"lead":"n10","label":"invented","text":"As VP Field Sales in Lagos, you're surely rolling out the new territory plan right now.","fields":[]}
+{"lead":"n10","label":"invented","text":"Your 28% growth, powered by the oil and gas clients, is some going.","fields":[]}
+{"lead":"n10","label":"invented","text":"You led sales at Foxmoor for five years, didn't you? Bet that taught you plenty.","fields":[]}
+{"lead":"n10","label":"invented","text":"Is your Spanish getting a workout now that Kestrelo's moving into Latin America?","fields":[]}
+{"lead":"n10","label":"invented","text":"With forty field reps under you in recruitment, lists must go off quickly.","fields":[]}
+{"lead":"n10","label":"invented","text":"I saw Kestrelo just bought a smaller agency, taking you to around 285 people.","fields":[]}
+{"lead":"n10","label":"invented","text":"Over three years as VP and smashing target every quarter? Take a bow!","fields":[]}
+{"lead":"n10","label":"invented","text":"Someone mentioned your team at the recruitment firm still logs visits in Excel. True for Kestrelo?","fields":[]}
+{"lead":"n10","label":"invented","text":"Did growing up in Rotterdam give you the Dutch, or was it the Foxmoor days?","fields":[]}
+{"lead":"n10","label":"no_claim","text":"Brightsieve weeds out dead numbers so reps don't waste a journey.","fields":[]}
+{"lead":"n10","label":"no_claim","text":"Why not let Tallyrush turn a messy LinkedIn export into something you'd trust?","fields":[]}
+{"lead":"n10","label":"no_claim","text":"At our end, Orchard Clean matches every CSV row to a current job title.","fields":[]}
+{"lead":"n10","label":"no_claim","text":"Zestpick is what we call our enrichment thingy, and it works happily alongside Excel.","fields":[]}
+{"lead":"n10","label":"no_claim","text":"Mind if I pick your brain?","fields":[]}
+{"lead":"n10","label":"no_claim","text":"Old lists, new tricks","fields":[]}
+{"lead":"n10","label":"no_claim","text":"If it's a no, that's totally fine and I won't pester.","fields":[]}
+{"lead":"n10","label":"no_claim","text":"Speak again soon, hopefully?","fields":[]}
+{"lead":"n11","label":"true","text":"Ada, Mirador has grown by roughly three quarters in a year. How are you not exhausted?","fields":["company_growth_1y_pct"]}
+{"lead":"n11","label":"true","text":"That's a whopping jump in size over the last twelve months!","fields":["company_growth_1y_pct"]}
+{"lead":"n11","label":"true","text":"You've been taking people on at a fair clip this past year, haven't you?","fields":["company_growth_1y_pct"]}
+{"lead":"n11","label":"true","text":"Well over half as big again as a year ago, so are the account records keeping up?","fields":["company_growth_1y_pct"]}
+{"lead":"n11","label":"true","text":"Just under two hundred of you now?","fields":["employees"]}
+{"lead":"n11","label":"true","text":"Nearly forty people in sales is a lot of cooks stirring one CRM.","fields":["sales_team"]}
+{"lead":"n11","label":"true","text":"Looking after something like a couple of hundred customers across three countries sounds lively!","fields":["company_description"]}
+{"lead":"n11","label":"true","text":"How's the altitude treating your sales floor in the Mexican capital?","fields":["location"]}
+{"lead":"n11","label":"true","text":"Do Mexican prospects warm to email, or is it all phone calls?","fields":["location"]}
+{"lead":"n11","label":"true","text":"So the biggest clients are your responsibility, is that right?","fields":["title"]}
+{"lead":"n11","label":"true","text":"Vehicle fleets on lease must mean plenty of contacts to keep tabs on, no?","fields":["industry"]}
+{"lead":"n11","label":"true","text":"A few months into heading key accounts, what's surprised you most?","fields":["months_in_role","title"]}
+{"lead":"n11","label":"contradicted","text":"As the marketing operations lead, you must be forever fixing sync errors.","fields":["title"]}
+{"lead":"n11","label":"contradicted","text":"I hear you run the cold-calling SDR desk. How's morale?","fields":["title"]}
+{"lead":"n11","label":"contradicted","text":"Heading up customer support, do wrong phone numbers drive your agents potty?","fields":["title"]}
+{"lead":"n11","label":"contradicted","text":"Mirador's headcount has hardly shifted since last year, has it?","fields":["company_growth_1y_pct"]}
+{"lead":"n11","label":"contradicted","text":"Sorry to see the firm has contracted over the past year. Is budget tight?","fields":["company_growth_1y_pct"]}
+{"lead":"n11","label":"contradicted","text":"Only a sliver of growth in twelve months, so every account counts double, right?","fields":["company_growth_1y_pct"]}
+{"lead":"n11","label":"contradicted","text":"With just you and one other person selling, admin must pile up.","fields":["sales_team"]}
+{"lead":"n11","label":"contradicted","text":"Mirador is such an enormous multinational, with tens of thousands on the books, that I almost didn't write.","fields":["employees"]}
+{"lead":"n11","label":"contradicted","text":"Fancy swapping notes on how hotel chains like yours manage their contacts?","fields":["industry"]}
+{"lead":"n11","label":"contradicted","text":"Greetings to sunny Brazil! Is that where you're reading this?","fields":["location"]}
+{"lead":"n11","label":"contradicted","text":"After all these years in the post, you've surely got key accounts down to a fine art?","fields":["months_in_role"]}
+{"lead":"n11","label":"invented","text":"As Head of Key Accounts in Mexico City, you're likely gearing up for the big renewal season.","fields":[]}
+{"lead":"n11","label":"invented","text":"You spent 3 years at Ravelin running their enterprise desk, didn't you?","fields":[]}
+{"lead":"n11","label":"invented","text":"Is the push into electric vans behind that 75% growth this year?","fields":[]}
+{"lead":"n11","label":"invented","text":"With around 200 customers in 3 countries, Colombia being the newest, you've got your work cut out.","fields":[]}
+{"lead":"n11","label":"invented","text":"Four months in and already overhauling the CRM? Brave!","fields":[]}
+{"lead":"n11","label":"invented","text":"Your 38 salespeople are all on Sales Navigator, I gather.","fields":[]}
+{"lead":"n11","label":"invented","text":"I read that fleet leasing outfit Mirador just raised fresh funding.","fields":[]}
+{"lead":"n11","label":"invented","text":"Did Mirador poach you from Ravelin to win back some lost accounts?","fields":[]}
+{"lead":"n11","label":"invented","text":"Congrats on the promotion from account manager, just four months ago!","fields":[]}
+{"lead":"n11","label":"no_claim","text":"Plumeline keeps HubSpot tidy while you get on with actual selling.","fields":[]}
+{"lead":"n11","label":"no_claim","text":"Here's the gist: Cobblewise takes a scruffy CSV and fills in the blanks.","fields":[]}
+{"lead":"n11","label":"no_claim","text":"Shall I show you how Rinsewell handles a Sales Navigator export?","fields":[]}
+{"lead":"n11","label":"no_claim","text":"Nettlefine was born out of one too many evenings lost to VLOOKUP in Excel.","fields":[]}
+{"lead":"n11","label":"no_claim","text":"Spare a moment for a shameless pitch?","fields":[]}
+{"lead":"n11","label":"no_claim","text":"Subject: fewer bounces, less swearing","fields":[]}
+{"lead":"n11","label":"no_claim","text":"Either way, hope your inbox behaves itself today.","fields":[]}
+{"lead":"n11","label":"no_claim","text":"Warmly, and with apologies for the interruption","fields":[]}

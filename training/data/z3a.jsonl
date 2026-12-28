@@ -1,0 +1,80 @@
+{"lead":"k18","label":"true","text":"Am I right that you've been Saltmarsh's Chief Commercial Officer for just under two years?","fields":["title","months_in_role"]}
+{"lead":"k18","label":"true","text":"With a sales team of nearly forty, bad contact records add up fast.","fields":["sales_team"]}
+{"lead":"k18","label":"true","text":"Saltmarsh has grown by more than a quarter over the past year, so I'll keep this short.","fields":["company_growth_1y_pct"]}
+{"lead":"k18","label":"true","text":"I noticed headcount is down about a tenth on six months ago.","fields":["company_growth_6m_pct"]}
+{"lead":"k18","label":"true","text":"As the person running the commercial side of a legal services firm, you probably see this first.","fields":["title","industry"]}
+{"lead":"k18","label":"true","text":"Around 260 people work at Saltmarsh, if my notes are right.","fields":["employees"]}
+{"lead":"k18","label":"true","text":"Though the company is smaller than it was in the summer, it's still well up on a year ago.","fields":["company_growth_6m_pct","company_growth_1y_pct"]}
+{"lead":"k18","label":"true","text":"Twenty-three months in, you've likely formed a view on which lists your people can trust.","fields":["months_in_role"]}
+{"lead":"k18","label":"true","text":"Roughly fifteen percent of Saltmarsh's staff are in sales, which is why I'm writing to you.","fields":["sales_team","employees"]}
+{"lead":"k18","label":"true","text":"Legal services is a field where a partner who has changed firms can sit wrong in a database for ages.","fields":["industry"]}
+{"lead":"k18","label":"contradicted","text":"Am I right that you've been Saltmarsh's Chief Commercial Officer for just under four years?","fields":["months_in_role"]}
+{"lead":"k18","label":"contradicted","text":"With a sales team of nearly ninety, bad contact records add up fast.","fields":["sales_team"]}
+{"lead":"k18","label":"contradicted","text":"Saltmarsh has shrunk by more than a quarter over the past year, so I'll keep this short.","fields":["company_growth_1y_pct"]}
+{"lead":"k18","label":"contradicted","text":"I noticed headcount is up about a tenth on six months ago.","fields":["company_growth_6m_pct"]}
+{"lead":"k18","label":"contradicted","text":"As the person running the commercial side of an accounting software firm, you probably see this first.","fields":["industry"]}
+{"lead":"k18","label":"contradicted","text":"Congrats on your first month as CCO!","fields":["months_in_role","new_in_role"]}
+{"lead":"k18","label":"contradicted","text":"How are you finding life as Chief Marketing Officer?","fields":["title"]}
+{"lead":"k18","label":"contradicted","text":"For a business of well over a thousand employees, even a small error rate means a lot of bounced mail.","fields":["employees"]}
+{"lead":"k18","label":"contradicted","text":"Doubling in twelve months, as Saltmarsh has, tends to leave the CRM in a state.","fields":["company_growth_1y_pct"]}
+{"lead":"k18","label":"contradicted","text":"Your half a dozen salespeople shouldn't be spending Fridays fixing phone numbers.","fields":["sales_team"]}
+{"lead":"k18","label":"contradicted","text":"I work with plenty of commercial chiefs, but few in logistics like yourself.","fields":["industry","title"]}
+{"lead":"k18","label":"invented","text":"Before you roll out the new CRM, it's worth scrubbing what goes into it.","fields":[]}
+{"lead":"k18","label":"invented","text":"How is the Manchester office settling in?","fields":[]}
+{"lead":"k18","label":"invented","text":"I enjoyed your talk on pricing legal work at last month's conference.","fields":[]}
+{"lead":"k18","label":"invented","text":"Since your team moved over to HubSpot, duplicates have probably crept in.","fields":[]}
+{"lead":"k18","label":"invented","text":"Your colleague mentioned that bounce rates have been a real headache this quarter.","fields":[]}
+{"lead":"k18","label":"invented","text":"Now that you've hired a head of revenue operations, this may land on their desk.","fields":[]}
+{"lead":"k18","label":"invented","text":"Congratulations on Saltmarsh's award for client service.","fields":[]}
+{"lead":"k18","label":"invented","text":"When you take on the in-house counsel market next year, fresh contacts will matter.","fields":[]}
+{"lead":"k18","label":"invented","text":"I saw your LinkedIn post about cutting back on purchased lists.","fields":[]}
+{"lead":"k18","label":"no_claim","text":"Send me fifty rows and I'll return them cleaned, free of charge.","fields":[]}
+{"lead":"k18","label":"no_claim","text":"Contact data typically goes stale at somewhere around two percent a month.","fields":[]}
+{"lead":"k18","label":"no_claim","text":"Would a fifteen-minute call on Tuesday or Wednesday suit you?","fields":[]}
+{"lead":"k18","label":"no_claim","text":"If this isn't for you, just reply \"no\" and I won't write again.","fields":[]}
+{"lead":"k18","label":"no_claim","text":"I imagine keeping job titles current is a chore.","fields":[]}
+{"lead":"k18","label":"no_claim","text":"Should you ever open a second office, we can build the local prospect list for it.","fields":[]}
+{"lead":"k18","label":"no_claim","text":"We verify emails, fill in missing phone numbers and merge duplicates.","fields":[]}
+{"lead":"k18","label":"no_claim","text":"Who looks after list quality on your side?","fields":[]}
+{"lead":"k18","label":"no_claim","text":"Hope your week is off to a decent start.","fields":[]}
+{"lead":"k18","label":"no_claim","text":"Most sales teams I speak to would rather sell than tidy spreadsheets.","fields":[]}
+{"lead":"k19","label":"true","text":"You've headed up telesales at Tideway for nearly three years now.","fields":["title","months_in_role"]}
+{"lead":"k19","label":"true","text":"A four-person phone team can't afford to dial dead numbers.","fields":["sales_team"]}
+{"lead":"k19","label":"true","text":"Tideway has doubled in size in just six months, which is no small thing.","fields":["company_growth_6m_pct"]}
+{"lead":"k19","label":"true","text":"Since Tideway bought Elvanta back in 2024, I wondered whether two sets of records ever got merged.","fields":["company_description"]}
+{"lead":"k19","label":"true","text":"Recruiting in Ottawa means candidate and client details change constantly, I'd think.","fields":["industry","location"]}
+{"lead":"k19","label":"true","text":"Am I right that there are just under fifty of you at the firm?","fields":["employees"]}
+{"lead":"k19","label":"true","text":"Thirty-three months as Head of Telesales is long enough to have seen a few bad lists.","fields":["months_in_role","title"]}
+{"lead":"k19","label":"true","text":"The Elvanta acquisition is a couple of years behind you, so this may be a good moment for a tidy-up.","fields":["company_description"]}
+{"lead":"k19","label":"true","text":"Fewer than one in ten people at Tideway sit on your sales team.","fields":["sales_team","employees"]}
+{"lead":"k19","label":"true","text":"For an Ottawa recruitment business growing this quickly (100% in half a year), clean data pays off.","fields":["location","industry","company_growth_6m_pct"]}
+{"lead":"k19","label":"contradicted","text":"You've headed up telesales at Tideway for nearly seven years now.","fields":["months_in_role"]}
+{"lead":"k19","label":"contradicted","text":"A fourteen-person phone team can't afford to dial dead numbers.","fields":["sales_team"]}
+{"lead":"k19","label":"contradicted","text":"Tideway has halved in size in just six months, which is no small thing.","fields":["company_growth_6m_pct"]}
+{"lead":"k19","label":"contradicted","text":"Since Elvanta bought Tideway back in 2024, I wondered whether two sets of records ever got merged.","fields":["company_description"]}
+{"lead":"k19","label":"contradicted","text":"Recruiting in Toronto means candidate and client details change constantly, I'd think.","fields":["location"]}
+{"lead":"k19","label":"contradicted","text":"Am I right that there are just under five hundred of you at the firm?","fields":["employees"]}
+{"lead":"k19","label":"contradicted","text":"Welcome to the new job, Henrik; the first ninety days of running telesales are always busy.","fields":["months_in_role","new_in_role"]}
+{"lead":"k19","label":"contradicted","text":"As Head of Field Sales, you'll know how much a wrong address costs.","fields":["title"]}
+{"lead":"k19","label":"contradicted","text":"Selling insurance over the phone, as Tideway does, depends on good numbers.","fields":["industry"]}
+{"lead":"k19","label":"contradicted","text":"With headcount flat since the summer, you're presumably squeezing more from the same contacts.","fields":["company_growth_6m_pct"]}
+{"lead":"k19","label":"contradicted","text":"I gather Tideway picked up Elvanta only a few weeks ago, so congratulations.","fields":["company_description"]}
+{"lead":"k19","label":"invented","text":"How is the new power dialler working out for your callers?","fields":[]}
+{"lead":"k19","label":"invented","text":"Now that you've taken on three graduate callers, onboarding must be keeping you busy.","fields":[]}
+{"lead":"k19","label":"invented","text":"I heard your episode on a recruiting podcast about cold calling.","fields":[]}
+{"lead":"k19","label":"invented","text":"Before you renew with your current data vendor, give us a look.","fields":[]}
+{"lead":"k19","label":"invented","text":"Your specialism in tech placements means job-hoppers must be a constant problem.","fields":[]}
+{"lead":"k19","label":"invented","text":"Since your Calgary branch opened, you've had a whole new territory to fill.","fields":[]}
+{"lead":"k19","label":"invented","text":"When you move everything into Bullhorn this spring, start with clean records.","fields":[]}
+{"lead":"k19","label":"invented","text":"Congrats on landing the federal government contract.","fields":[]}
+{"lead":"k19","label":"invented","text":"You told a trade magazine that connect rates were your biggest worry.","fields":[]}
+{"lead":"k19","label":"no_claim","text":"Our checks typically flag one number in five on an untouched list.","fields":[]}
+{"lead":"k19","label":"no_claim","text":"Could I borrow ten minutes later this week?","fields":[]}
+{"lead":"k19","label":"no_claim","text":"Nobody enjoys ringing a switchboard that was disconnected last year.","fields":[]}
+{"lead":"k19","label":"no_claim","text":"If you ever buy another business, we can de-duplicate the combined database.","fields":[]}
+{"lead":"k19","label":"no_claim","text":"My guess is that your callers have opinions about the data they're handed.","fields":[]}
+{"lead":"k19","label":"no_claim","text":"Cheers, and thanks for reading this far.","fields":[]}
+{"lead":"k19","label":"no_claim","text":"We charge per verified record, so you only pay for what you can actually use.","fields":[]}
+{"lead":"k19","label":"no_claim","text":"Is direct-dial coverage something you'd want to improve?","fields":[]}
+{"lead":"k19","label":"no_claim","text":"A team of twenty can lose hours each day to wrong numbers.","fields":[]}
+{"lead":"k19","label":"no_claim","text":"Happy to drop it if the timing is bad.","fields":[]}

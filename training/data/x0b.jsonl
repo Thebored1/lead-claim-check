@@ -1,0 +1,80 @@
+{"lead":"n2","label":"true","text":"Ostrava has grown a bit over the past year.","fields":["company_growth_1y_pct"]}
+{"lead":"n2","label":"true","text":"Up by about a tenth in twelve months: steady, manageable, and still enough to muddle a CRM.","fields":["company_growth_1y_pct"]}
+{"lead":"n2","label":"true","text":"You're somewhat bigger than you were this time last year.","fields":["company_growth_1y_pct"]}
+{"lead":"n2","label":"true","text":"Modest expansion over the year, nothing wild, gives you room to fix the plumbing.","fields":["company_growth_1y_pct"]}
+{"lead":"n2","label":"true","text":"Around two thousand staff means contacts get entered in every imaginable format.","fields":["employees"]}
+{"lead":"n2","label":"true","text":"A sales organisation of well over a hundred people, Dmitri, generates plenty of duplicates.","fields":["sales_team"]}
+{"lead":"n2","label":"true","text":"You've had the manager's chair for a little over two years.","fields":["months_in_role"]}
+{"lead":"n2","label":"true","text":"Austrian inboxes are unforgiving when the name is spelled wrong.","fields":["location"]}
+{"lead":"n2","label":"true","text":"If I'm ever over on the Danube where you're based, coffee is on me.","fields":["location"]}
+{"lead":"n2","label":"true","text":"Managing the SDR function, you live and die by the quality of the call list.","fields":["title"]}
+{"lead":"n2","label":"true","text":"You climbed up from the SDR seat, so you know the pain of dialling dead numbers.","fields":["summary"]}
+{"lead":"n2","label":"true","text":"An engineer by training will probably want to see the matching logic.","fields":["summary"]}
+{"lead":"n2","label":"contradicted","text":"As a sales operations manager, you likely own the routing rules.","fields":["title"]}
+{"lead":"n2","label":"contradicted","text":"As a field sales manager, you can't afford to drive out to someone who left last spring.","fields":["title"]}
+{"lead":"n2","label":"contradicted","text":"Running customer success at Ostrava must mean a lot of renewal chasing.","fields":["title"]}
+{"lead":"n2","label":"contradicted","text":"Ostrava has nearly doubled in a year, which is extraordinary.","fields":["company_growth_1y_pct"]}
+{"lead":"n2","label":"contradicted","text":"It's been a shrinking year for you, so every remaining lead counts.","fields":["company_growth_1y_pct"]}
+{"lead":"n2","label":"contradicted","text":"Headcount exactly where it was twelve months ago? Then your data has had time to go stale.","fields":["company_growth_1y_pct"]}
+{"lead":"n2","label":"contradicted","text":"In a tiny company like Ostrava, one bad list can sink the month.","fields":["employees"]}
+{"lead":"n2","label":"contradicted","text":"Your two or three reps deserve better than guesswork.","fields":["sales_team"]}
+{"lead":"n2","label":"contradicted","text":"How's business in Germany, where you're sitting?","fields":["location"]}
+{"lead":"n2","label":"contradicted","text":"Selling insurance products involves a mountain of contact data.","fields":["industry"]}
+{"lead":"n2","label":"contradicted","text":"Still settling in as a brand-new manager? A clean list is an easy early win.","fields":["months_in_role","new_in_role"]}
+{"lead":"n2","label":"invented","text":"You started as an SDR at Shopify and worked up, which I respect.","fields":[]}
+{"lead":"n2","label":"invented","text":"With the Outreach migration on your plate and 139 people in sales, timing may be tight.","fields":[]}
+{"lead":"n2","label":"invented","text":"Ostrava's ten percent growth this year came largely from the checkout plugin, I hear.","fields":[]}
+{"lead":"n2","label":"invented","text":"As Sales Development Manager in Vienna, you're presumably hiring six more SDRs this quarter.","fields":[]}
+{"lead":"n2","label":"invented","text":"Your mechanical engineering degree from TU Wien must help when judging tools.","fields":[]}
+{"lead":"n2","label":"invented","text":"I read that your board wants outbound doubled, a big ask for an e-commerce tools firm.","fields":[]}
+{"lead":"n2","label":"invented","text":"Since the Series D, an outfit of nearly 2000 people like yours needs tighter data rules.","fields":[]}
+{"lead":"n2","label":"invented","text":"Saw you speak at SaaStock about your 26 months in the job.","fields":[]}
+{"lead":"n2","label":"invented","text":"Dmitri, your SDRs book most meetings by phone, which is unusual in e-commerce tools.","fields":[]}
+{"lead":"n2","label":"no_claim","text":"Mopwell is our answer to the Friday afternoon spent fixing columns in Excel.","fields":[]}
+{"lead":"n2","label":"no_claim","text":"Contactsmith checks every email address before it reaches your sequencer.","fields":[]}
+{"lead":"n2","label":"no_claim","text":"Feed Netherby a LinkedIn list and it returns verified work emails.","fields":[]}
+{"lead":"n2","label":"no_claim","text":"At Sortilege we merge duplicate HubSpot records without losing the notes attached to them.","fields":[]}
+{"lead":"n2","label":"no_claim","text":"An idea for your next call list","fields":[]}
+{"lead":"n2","label":"no_claim","text":"No deck, no pressure, only a sample if you want one.","fields":[]}
+{"lead":"n2","label":"no_claim","text":"Nobody enjoys hearing \"she left ages ago\" on a cold call.","fields":[]}
+{"lead":"n2","label":"no_claim","text":"Best regards from a fellow spreadsheet sufferer.","fields":[]}
+{"lead":"n3","label":"true","text":"Fennick is twice the size it was a year ago.","fields":["company_growth_1y_pct"]}
+{"lead":"n3","label":"true","text":"Doubling in twelve months tends to leave contact records scattered everywhere.","fields":["company_growth_1y_pct"]}
+{"lead":"n3","label":"true","text":"You've taken on people at a remarkable rate this past year, Joao.","fields":["company_growth_1y_pct"]}
+{"lead":"n3","label":"true","text":"Massive growth since last year. Has the CRM kept up?","fields":["company_growth_1y_pct"]}
+{"lead":"n3","label":"true","text":"Fifty-odd people is the stage where informal list habits stop working.","fields":["employees"]}
+{"lead":"n3","label":"true","text":"A handful of sellers can't spare mornings for data cleanup.","fields":["sales_team"]}
+{"lead":"n3","label":"true","text":"You're about a year and a half into leading channel sales.","fields":["months_in_role","title"]}
+{"lead":"n3","label":"true","text":"Greetings to the Danish capital.","fields":["location"]}
+{"lead":"n3","label":"true","text":"Partners outside Denmark probably send you lists in all sorts of shapes, even if you sit there.","fields":["location"]}
+{"lead":"n3","label":"true","text":"Selling through partners, as you do, means inheriting other people's messy data.","fields":["title"]}
+{"lead":"n3","label":"true","text":"Gaming is a business where people hop studios often.","fields":["industry"]}
+{"lead":"n3","label":"true","text":"This year's new line aimed at smaller firms must mean a whole new set of prospects.","fields":["company_description"]}
+{"lead":"n3","label":"contradicted","text":"As your company's head of direct sales, you want reps talking, not typing.","fields":["title"]}
+{"lead":"n3","label":"contradicted","text":"Marketing lead at Fennick? Then campaign bounce rates are on you.","fields":["title"]}
+{"lead":"n3","label":"contradicted","text":"You head up channel marketing, so co-branded mailing lists are probably familiar.","fields":["title"]}
+{"lead":"n3","label":"contradicted","text":"Fennick's numbers have been flat for a year, so fresh leads could give it a push.","fields":["company_growth_1y_pct"]}
+{"lead":"n3","label":"contradicted","text":"Slimming down over the past year can't have been easy.","fields":["company_growth_1y_pct"]}
+{"lead":"n3","label":"contradicted","text":"You've crept up by five or so percent since last year.","fields":["company_growth_1y_pct"]}
+{"lead":"n3","label":"contradicted","text":"Your enormous partner sales division must be drowning in records.","fields":["sales_team"]}
+{"lead":"n3","label":"contradicted","text":"With thousands of employees, Fennick surely has a data team for this.","fields":["employees"]}
+{"lead":"n3","label":"contradicted","text":"Norwegian studios, yours among them, are having a moment.","fields":["location"]}
+{"lead":"n3","label":"contradicted","text":"Banking is a tough sector for keeping contacts current.","fields":["industry"]}
+{"lead":"n3","label":"contradicted","text":"Ten years at the helm of channel sales gives you a long view of bad data.","fields":["months_in_role"]}
+{"lead":"n3","label":"invented","text":"Your new product line for smaller businesses, a multiplayer server kit, caught my eye.","fields":[]}
+{"lead":"n3","label":"invented","text":"Fennick doubled this year on the back of one hit title.","fields":[]}
+{"lead":"n3","label":"invented","text":"As Head of Channel Sales, you've just signed a big distributor in Japan.","fields":[]}
+{"lead":"n3","label":"invented","text":"Before your year and a half at Fennick you were at Ubisoft, weren't you?","fields":[]}
+{"lead":"n3","label":"invented","text":"The office move must be keeping all 50 of you busy.","fields":[]}
+{"lead":"n3","label":"invented","text":"I hear your five sellers are switching to Pipedrive next month.","fields":[]}
+{"lead":"n3","label":"invented","text":"Copenhagen suits a games company backed by venture money like yours.","fields":[]}
+{"lead":"n3","label":"invented","text":"Congrats on hitting your revenue target while doubling headcount.","fields":[]}
+{"lead":"n3","label":"invented","text":"Joao, your reseller programme with 200 partners makes video game sales sound complicated.","fields":[]}
+{"lead":"n3","label":"no_claim","text":"Fieldmint turns a raw Sales Navigator export into something you'd actually want to import.","fields":[]}
+{"lead":"n3","label":"no_claim","text":"Rowsweep strips duplicates, fixes capitalisation and adds missing domains to any CSV.","fields":[]}
+{"lead":"n3","label":"no_claim","text":"We call it Larkspur: paste in names, get back emails and titles.","fields":[]}
+{"lead":"n3","label":"no_claim","text":"My product, Combhouse, syncs cleaned partner lists back to Excel or HubSpot.","fields":[]}
+{"lead":"n3","label":"no_claim","text":"Subject: partner lists without the mess","fields":[]}
+{"lead":"n3","label":"no_claim","text":"Shall I send over a short example?","fields":[]}
+{"lead":"n3","label":"no_claim","text":"Cleaning data is a bit like laundry; it never stays done.","fields":[]}
+{"lead":"n3","label":"no_claim","text":"Thanks for reading this far.","fields":[]}

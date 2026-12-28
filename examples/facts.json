@@ -1,0 +1,4 @@
+[
+ {"id": "1", "first_name": "Petra", "company": "Zlatna Optics", "title": "Export Sales Manager", "employees": 88, "sales_team": 6, "company_growth_1y_pct": -11, "months_in_role": 59, "new_in_role": false, "location": "Brno", "industry": "camera lenses"},
+ {"id": "2", "first_name": "Dario", "company": "Plenura", "title": "Sales Enablement Manager", "employees": 54, "sales_team": 13, "company_growth_6m_pct": -7, "months_in_role": 3, "new_in_role": true, "location": "Bologna", "industry": "restaurant software", "summary": "Dario ran a pizzeria for eight years before moving into software."}
+]

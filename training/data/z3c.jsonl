@@ -1,0 +1,80 @@
+{"lead":"k22","label":"true","text":"Two months into running an area at Westbrook, you're probably still sizing up the lists.","fields":["months_in_role","title"]}
+{"lead":"k22","label":"true","text":"You lead a team spanning nine markets, which can't be simple.","fields":["summary"]}
+{"lead":"k22","label":"true","text":"As someone who hosts a podcast on outbound, you'll have heard every pitch going.","fields":["summary"]}
+{"lead":"k22","label":"true","text":"Looking after roughly nine hundred customers in nine countries means a lot of contacts to keep straight.","fields":["company_description"]}
+{"lead":"k22","label":"true","text":"A wine importer in Lagos with about a dozen staff can't spare anyone for data entry.","fields":["industry","location","employees"]}
+{"lead":"k22","label":"true","text":"Westbrook is more than a quarter bigger than it was a year ago, nice going.","fields":["company_growth_1y_pct"]}
+{"lead":"k22","label":"true","text":"Am I right that there are just two people on the sales side?","fields":["sales_team"]}
+{"lead":"k22","label":"true","text":"Congrats on the recent move into the Area Sales Manager job!","fields":["title","new_in_role","months_in_role"]}
+{"lead":"k22","label":"true","text":"Headcount has crept up by under a tenth since six months back, so I'll be brief.","fields":["company_growth_6m_pct"]}
+{"lead":"k22","label":"true","text":"With customers spread over nine countries, wrong phone codes and old addresses must slip in.","fields":["company_description"]}
+{"lead":"k22","label":"contradicted","text":"Two years into running an area at Westbrook, you're probably still refining the lists.","fields":["months_in_role"]}
+{"lead":"k22","label":"contradicted","text":"You lead a team spanning three markets, which can't be simple.","fields":["summary"]}
+{"lead":"k22","label":"contradicted","text":"As someone who hosts a podcast on brand marketing, you'll have heard every pitch going.","fields":["summary"]}
+{"lead":"k22","label":"contradicted","text":"Looking after roughly nine thousand customers in nine countries means a lot of contacts to keep straight.","fields":["company_description"]}
+{"lead":"k22","label":"contradicted","text":"A wine importer in Nairobi with about a dozen staff can't spare anyone for data entry.","fields":["location"]}
+{"lead":"k22","label":"contradicted","text":"Westbrook is more than a quarter smaller than it was a year ago, tough going.","fields":["company_growth_1y_pct"]}
+{"lead":"k22","label":"contradicted","text":"Am I right that there are twenty people on the sales side?","fields":["sales_team"]}
+{"lead":"k22","label":"contradicted","text":"Since you brew beer for the local market, stockist details must matter.","fields":["industry"]}
+{"lead":"k22","label":"contradicted","text":"I saw Westbrook serves customers in just two countries.","fields":["company_description"]}
+{"lead":"k22","label":"contradicted","text":"You've been in the chair long enough to be an old hand, so you know the drill.","fields":["months_in_role","new_in_role"]}
+{"lead":"k22","label":"contradicted","text":"A sales director like you has bigger things to do than fix spreadsheets.","fields":["title"]}
+{"lead":"k22","label":"invented","text":"How are your South African suppliers treating you this season?","fields":[]}
+{"lead":"k22","label":"invented","text":"Your recent episode with a guest from Gong was great.","fields":[]}
+{"lead":"k22","label":"invented","text":"Before you exhibit at the Cape Town wine show, tidy up the invite list.","fields":[]}
+{"lead":"k22","label":"invented","text":"Since your hotel accounts make up most orders, buyer turnover must sting.","fields":[]}
+{"lead":"k22","label":"invented","text":"Now that you've adopted Pipedrive, syncing should be easy.","fields":[]}
+{"lead":"k22","label":"invented","text":"The third rep you're recruiting will want a clean patch from day one.","fields":[]}
+{"lead":"k22","label":"invented","text":"I understand your previous job was with a drinks distributor.","fields":[]}
+{"lead":"k22","label":"invented","text":"When you open the Abuja showroom, you'll need local contacts.","fields":[]}
+{"lead":"k22","label":"invented","text":"Someone on your team mentioned that late payments are a sore point.","fields":[]}
+{"lead":"k22","label":"no_claim","text":"A new contact list is a bit like wine: it doesn't improve just by sitting.","fields":[]}
+{"lead":"k22","label":"no_claim","text":"We'd happily tidy your first thirty records at no cost.","fields":[]}
+{"lead":"k22","label":"no_claim","text":"Anyone starting a new job tends to find odd things in the CRM.","fields":[]}
+{"lead":"k22","label":"no_claim","text":"Are you free for a coffee-length call on Friday?","fields":[]}
+{"lead":"k22","label":"no_claim","text":"If you ever want guests to talk about data quality, I'm game.","fields":[]}
+{"lead":"k22","label":"no_claim","text":"I can picture restaurant buyers changing jobs often.","fields":[]}
+{"lead":"k22","label":"no_claim","text":"Selling across several countries usually makes record-keeping harder.","fields":[]}
+{"lead":"k22","label":"no_claim","text":"Feel free to forward this to whoever handles your lists.","fields":[]}
+{"lead":"k22","label":"no_claim","text":"Our clients range from two-person teams to whole departments.","fields":[]}
+{"lead":"k22","label":"no_claim","text":"Cheers, and have a lovely weekend.","fields":[]}
+{"lead":"k23","label":"true","text":"You've been leading enterprise sales at Yarmouth for over four years.","fields":["title","months_in_role"]}
+{"lead":"k23","label":"true","text":"Working your way up from SDR, you've no doubt cleaned a list or two yourself.","fields":["summary"]}
+{"lead":"k23","label":"true","text":"Given your engineering training, I'll skip the fluff and show you the method.","fields":["summary"]}
+{"lead":"k23","label":"true","text":"Yarmouth has more than doubled over the past twelve months, hasn't it?","fields":["company_growth_1y_pct"]}
+{"lead":"k23","label":"true","text":"Some nine hundred customers across three countries is a healthy book to maintain.","fields":["company_description"]}
+{"lead":"k23","label":"true","text":"Industrial robotics buying committees are big, and at around forty-five people you can't chase every name by hand.","fields":["industry","employees"]}
+{"lead":"k23","label":"true","text":"From Mexico City you serve customers in three countries, so accuracy matters on several fronts.","fields":["location","company_description"]}
+{"lead":"k23","label":"true","text":"Fifty-two months as Head of Enterprise Sales is a solid stretch.","fields":["months_in_role","title"]}
+{"lead":"k23","label":"true","text":"An engineer who sells robots sounds like a good fit to me.","fields":["summary","industry"]}
+{"lead":"k23","label":"true","text":"With 140 percent growth in a year, new contacts must be piling up faster than anyone can check them.","fields":["company_growth_1y_pct"]}
+{"lead":"k23","label":"contradicted","text":"You've been leading enterprise sales at Yarmouth for under one year.","fields":["months_in_role"]}
+{"lead":"k23","label":"contradicted","text":"Working your way up from account management, you've no doubt cleaned a list or two yourself.","fields":["summary"]}
+{"lead":"k23","label":"contradicted","text":"Given your economics training, I'll skip the fluff and show you the method.","fields":["summary"]}
+{"lead":"k23","label":"contradicted","text":"Yarmouth has barely grown over the past twelve months, hasn't it?","fields":["company_growth_1y_pct"]}
+{"lead":"k23","label":"contradicted","text":"Some nine hundred customers across thirteen countries is a healthy book to maintain.","fields":["company_description"]}
+{"lead":"k23","label":"contradicted","text":"From Guadalajara you serve customers in three countries, so accuracy matters on several fronts.","fields":["location"]}
+{"lead":"k23","label":"contradicted","text":"Selling medical devices means your buyers sit in hospitals, I'd assume.","fields":["industry"]}
+{"lead":"k23","label":"contradicted","text":"At a firm of several hundred people like yours, data ownership gets blurry.","fields":["employees"]}
+{"lead":"k23","label":"contradicted","text":"Heading up SMB sales must mean a high volume of small accounts.","fields":["title"]}
+{"lead":"k23","label":"contradicted","text":"Your ninety or so customers each deserve an up-to-date record.","fields":["company_description"]}
+{"lead":"k23","label":"contradicted","text":"Since you joined enterprise sales straight from university, never having done SDR work, this may be new.","fields":["summary"]}
+{"lead":"k23","label":"invented","text":"How is your team of account executives coping with the demand?","fields":[]}
+{"lead":"k23","label":"invented","text":"Before you attend Hannover Messe, let us verify your meeting list.","fields":[]}
+{"lead":"k23","label":"invented","text":"Congratulations on the automotive plant deal in Monterrey.","fields":[]}
+{"lead":"k23","label":"invented","text":"Since your funding round, the targets have surely jumped.","fields":[]}
+{"lead":"k23","label":"invented","text":"Your new welding cell looks impressive.","fields":[]}
+{"lead":"k23","label":"invented","text":"Now that LinkedIn Sales Navigator is part of your stack, exports need checking.","fields":[]}
+{"lead":"k23","label":"invented","text":"I caught your post about long procurement cycles.","fields":[]}
+{"lead":"k23","label":"invented","text":"When you break into Brazil, you'll be starting your lists from zero.","fields":[]}
+{"lead":"k23","label":"invented","text":"The university you studied at turns out sharp people.","fields":[]}
+{"lead":"k23","label":"no_claim","text":"Enterprise deals often stall when the champion quietly leaves.","fields":[]}
+{"lead":"k23","label":"no_claim","text":"We match each contact against three independent sources before marking it verified.","fields":[]}
+{"lead":"k23","label":"no_claim","text":"Would you rather see a sample report first?","fields":[]}
+{"lead":"k23","label":"no_claim","text":"I'm guessing procurement contacts are the hardest to pin down.","fields":[]}
+{"lead":"k23","label":"no_claim","text":"If you should expand to a fourth country, we could map the buyers there.","fields":[]}
+{"lead":"k23","label":"no_claim","text":"Robots don't clean CRMs yet, sadly.","fields":[]}
+{"lead":"k23","label":"no_claim","text":"Pricing starts small, with a pilot of five hundred records.","fields":[]}
+{"lead":"k23","label":"no_claim","text":"Let me know either way and I'll close the loop.","fields":[]}
+{"lead":"k23","label":"no_claim","text":"Good SDRs learn early that a wrong number wastes the whole morning.","fields":[]}
+{"lead":"k23","label":"no_claim","text":"Thanks for your time.","fields":[]}

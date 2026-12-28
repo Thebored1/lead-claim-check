@@ -1,0 +1,80 @@
+{"lead":"t14","label":"true","text":"Does hosting a podcast on outbound sales make you pickier about where contact data comes from?","fields":["summary"]}
+{"lead":"t14","label":"true","text":"How different are the four markets your team covers when it comes to data quality?","fields":["summary"]}
+{"lead":"t14","label":"true","text":"With Larkhill selling mainly via resellers, who actually owns the end-customer contacts?","fields":["company_description"]}
+{"lead":"t14","label":"true","text":"Has the Series B from 2025 changed what marketing is asked to prove?","fields":["company_description","title"]}
+{"lead":"t14","label":"true","text":"Is it tough running marketing when headcount is down by about a seventh on last year?","fields":["company_growth_1y_pct","title"]}
+{"lead":"t14","label":"true","text":"Ada, after more than six years as VP Marketing, which list habit would you happily retire?","fields":["months_in_role","title","first_name"]}
+{"lead":"t14","label":"true","text":"Would a company of just under a hundred people, like yours, even have someone assigned to data cleanup?","fields":["employees"]}
+{"lead":"t14","label":"true","text":"Only three in sales at Larkhill, so does marketing end up lending them a hand?","fields":["sales_team"]}
+{"lead":"t14","label":"true","text":"I noticed things are roughly five percent smaller than six months back; is budget tighter as a result?","fields":["company_growth_6m_pct"]}
+{"lead":"t14","label":"true","text":"In automotive parts, where part buyers move around, how do you notice when a contact has left?","fields":["industry"]}
+{"lead":"t14","label":"contradicted","text":"Does hosting a podcast on inbound marketing make you pickier about where contact data comes from?","fields":["summary"]}
+{"lead":"t14","label":"contradicted","text":"How different are the nine markets your team covers when it comes to data quality?","fields":["summary"]}
+{"lead":"t14","label":"contradicted","text":"With Larkhill selling mainly direct to buyers, who actually owns the end-customer contacts?","fields":["company_description"]}
+{"lead":"t14","label":"contradicted","text":"Has the Series C from 2025 changed what marketing is asked to prove?","fields":["company_description"]}
+{"lead":"t14","label":"contradicted","text":"Is it exciting running marketing when headcount is up by about a seventh on last year?","fields":["company_growth_1y_pct"]}
+{"lead":"t14","label":"contradicted","text":"Ada, after barely one year as VP Marketing, which list habit would you happily retire?","fields":["months_in_role"]}
+{"lead":"t14","label":"contradicted","text":"Would a company of just under a thousand people, like yours, even have someone assigned to data cleanup?","fields":["employees"]}
+{"lead":"t14","label":"contradicted","text":"Thirty salespeople at Larkhill must generate plenty of records, so who checks them?","fields":["sales_team"]}
+{"lead":"t14","label":"contradicted","text":"As VP of Sales, how much of your week disappears into fixing spreadsheets?","fields":["title"]}
+{"lead":"t14","label":"contradicted","text":"Loved the idea of your podcast, but do aerospace suppliers like Larkhill really listen to cold pitches?","fields":["industry"]}
+{"lead":"t14","label":"contradicted","text":"Since the business has bounced back over the last six months, are you widening your outreach?","fields":["company_growth_6m_pct"]}
+{"lead":"t14","label":"invented","text":"Which episode of your show drew the biggest audience, the one on cold calling?","fields":[]}
+{"lead":"t14","label":"invented","text":"How are the Frankfurt trade fair leads holding up a few weeks on?","fields":[]}
+{"lead":"t14","label":"invented","text":"Now that Marketo is in place, are duplicates still slipping through?","fields":[]}
+{"lead":"t14","label":"invented","text":"Since your head of sales left, has follow-up landed on your desk?","fields":[]}
+{"lead":"t14","label":"invented","text":"Will the rebrand you're planning mean writing to every reseller again?","fields":[]}
+{"lead":"t14","label":"invented","text":"Did the investors ask for a cleaner pipeline report at the last board meeting?","fields":[]}
+{"lead":"t14","label":"invented","text":"Before your electric vehicle component line launches, do you know whom to email?","fields":[]}
+{"lead":"t14","label":"invented","text":"Is it still your biggest headache that resellers send back half-empty forms?","fields":[]}
+{"lead":"t14","label":"invented","text":"How did you find speaking at that B2B marketing summit in Lisbon?","fields":[]}
+{"lead":"t14","label":"no_claim","text":"Might a short before-and-after sample tell you more than my description?","fields":[]}
+{"lead":"t14","label":"no_claim","text":"Podcasts are a lovely way to learn about sales, don't you think?","fields":[]}
+{"lead":"t14","label":"no_claim","text":"We charge per verified contact, with no monthly minimum.","fields":[]}
+{"lead":"t14","label":"no_claim","text":"If a reseller list ever landed on your desk in five formats, we could merge it.","fields":[]}
+{"lead":"t14","label":"no_claim","text":"I suspect keeping four hundred spreadsheets aligned would test anyone's patience.","fields":[]}
+{"lead":"t14","label":"no_claim","text":"Are contact lists something you care about at all?","fields":[]}
+{"lead":"t14","label":"no_claim","text":"Send me twenty rows and I'll return them filled in by Friday.","fields":[]}
+{"lead":"t14","label":"no_claim","text":"A raise in funding often tempts companies to buy big, messy lists.","fields":[]}
+{"lead":"t14","label":"no_claim","text":"No worries if the timing's wrong; I can circle back in spring or not at all.","fields":[]}
+{"lead":"t14","label":"no_claim","text":"Warm regards from someone who genuinely enjoys tidy columns.","fields":[]}
+{"lead":"t15","label":"true","text":"Is leading account executives different after a little over two years at it?","fields":["title","months_in_role"]}
+{"lead":"t15","label":"true","text":"How do some seven hundred colleagues avoid treading on each other's accounts?","fields":["employees"]}
+{"lead":"t15","label":"true","text":"Around a hundred and forty people in sales is a lot of address books, isn't it?","fields":["sales_team"]}
+{"lead":"t15","label":"true","text":"Wanda, what's the hardest part of prospecting in telecoms from Cape Town?","fields":["industry","location","first_name"]}
+{"lead":"t15","label":"true","text":"With Zephyra more than a fifth smaller than six months ago, is every warm contact counting for more?","fields":["company_growth_6m_pct"]}
+{"lead":"t15","label":"true","text":"With Zephyra dating back to 1979, are there decades of stale entries lurking somewhere?","fields":["company_description"]}
+{"lead":"t15","label":"true","text":"Has the Helsinki office that opened last year brought a new batch of prospects to sort?","fields":["company_description"]}
+{"lead":"t15","label":"true","text":"Twenty-six months in, do you trust the CRM notes you inherit, or double-check them?","fields":["months_in_role"]}
+{"lead":"t15","label":"true","text":"As the person leading a team of account executives, where do bad numbers hurt you most?","fields":["title"]}
+{"lead":"t15","label":"true","text":"Zephyra has been around for well over forty years, so whose job is pruning the old records?","fields":["company_description"]}
+{"lead":"t15","label":"contradicted","text":"Is leading account executives different after a little over five years at it?","fields":["months_in_role"]}
+{"lead":"t15","label":"contradicted","text":"How do some seven thousand colleagues avoid treading on each other's accounts?","fields":["employees"]}
+{"lead":"t15","label":"contradicted","text":"Around forty people in sales is a lot of address books, isn't it?","fields":["sales_team"]}
+{"lead":"t15","label":"contradicted","text":"Wanda, what's the hardest part of prospecting in telecoms from Johannesburg?","fields":["location"]}
+{"lead":"t15","label":"contradicted","text":"With Zephyra more than a fifth bigger than six months ago, is every warm contact getting lost in the rush?","fields":["company_growth_6m_pct"]}
+{"lead":"t15","label":"contradicted","text":"With Zephyra dating back to 1997, are there decades of stale entries lurking somewhere?","fields":["company_description"]}
+{"lead":"t15","label":"contradicted","text":"Has the Stockholm office that opened last year brought a new batch of prospects to sort?","fields":["company_description"]}
+{"lead":"t15","label":"contradicted","text":"Congrats on just stepping into the team lead job; what's first on your list?","fields":["new_in_role","months_in_role"]}
+{"lead":"t15","label":"contradicted","text":"As an SDR Manager, how do you coach people to spot a dead email?","fields":["title"]}
+{"lead":"t15","label":"contradicted","text":"Selling broadcast software, which is Zephyra's trade, must mean long buying cycles, right?","fields":["industry"]}
+{"lead":"t15","label":"contradicted","text":"I hear Helsinki is lovely, so how has it been since Zephyra set up there five years ago?","fields":["company_description"]}
+{"lead":"t15","label":"invented","text":"How are your reps finding the new dialer?","fields":[]}
+{"lead":"t15","label":"invented","text":"Since the merger talks began, has anyone frozen your tooling budget?","fields":[]}
+{"lead":"t15","label":"invented","text":"Before you onboard those six graduate hires, would a clean territory list help?","fields":[]}
+{"lead":"t15","label":"invented","text":"Did your team really beat quota last quarter despite everything?","fields":[]}
+{"lead":"t15","label":"invented","text":"Is the fibre rollout for municipalities eating up most of your pipeline?","fields":[]}
+{"lead":"t15","label":"invented","text":"When you were at university in Durban, did you picture yourself running a sales team?","fields":[]}
+{"lead":"t15","label":"invented","text":"Your comment at the telecoms expo about lead scoring stuck with me; do you still hold that view?","fields":[]}
+{"lead":"t15","label":"invented","text":"How much grief has the Outreach subscription given you since renewal?","fields":[]}
+{"lead":"t15","label":"invented","text":"Now that you report to a new sales director, are the priorities shifting?","fields":[]}
+{"lead":"t15","label":"no_claim","text":"What if every account had one owner and one correct phone number?","fields":[]}
+{"lead":"t15","label":"no_claim","text":"We check emails in bulk, up to ten thousand in an afternoon.","fields":[]}
+{"lead":"t15","label":"no_claim","text":"Telecoms or not, nobody enjoys a bounced message, do they?","fields":[]}
+{"lead":"t15","label":"no_claim","text":"Could you spare twelve minutes sometime after the holidays?","fields":[]}
+{"lead":"t15","label":"no_claim","text":"I'm guessing your inbox is busy, so I'll be quick.","fields":[]}
+{"lead":"t15","label":"no_claim","text":"If you ever move into a new region, would ready-made contact lists help?","fields":[]}
+{"lead":"t15","label":"no_claim","text":"Our last demo started with three hundred messy rows and a lot of coffee.","fields":[]}
+{"lead":"t15","label":"no_claim","text":"Which matters more to you, fuller records or fewer wrong ones?","fields":[]}
+{"lead":"t15","label":"no_claim","text":"Feel free to forward this to whoever wrangles the data.","fields":[]}
+{"lead":"t15","label":"no_claim","text":"Hope December is treating you gently.","fields":[]}

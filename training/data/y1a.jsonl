@@ -1,0 +1,80 @@
+{"lead":"m6","label":"true","text":"As VP Marketing, you probably hear about it first when a campaign bounces, right?","fields":["title"]}
+{"lead":"m6","label":"true","text":"Running marketing at VP level sounds like a fun puzzle. What eats most of your week?","fields":["title"]}
+{"lead":"m6","label":"true","text":"Eight months in, I imagine you've already met a few mystery spreadsheets.","fields":["months_in_role"]}
+{"lead":"m6","label":"true","text":"You're past the settling-in stage now, so what would you change about your contact data?","fields":["new_in_role","months_in_role"]}
+{"lead":"m6","label":"true","text":"I love that the sales team is just nine people; does everyone clean their own lists?","fields":["sales_team"]}
+{"lead":"m6","label":"true","text":"With fewer than ten in sales, every dud email address must sting a bit.","fields":["sales_team"]}
+{"lead":"m6","label":"true","text":"Gantry is around 250 people, which I suspect is where data ownership starts getting blurry. Is it?","fields":["employees"]}
+{"lead":"m6","label":"true","text":"A company of 248 is a lovely size, honestly.","fields":["employees"]}
+{"lead":"m6","label":"true","text":"Growing 6% over the past year is steady going. Did your list keep pace?","fields":["company_growth_1y_pct"]}
+{"lead":"m6","label":"true","text":"Nice to see Gantry a little bigger than it was a year ago.","fields":["company_growth_1y_pct"]}
+{"lead":"m6","label":"true","text":"How's life in Lyon treating you this winter?","fields":["location"]}
+{"lead":"m6","label":"true","text":"I'd guess being based in Lyon means a fair bit of French-language data to tidy, or am I off?","fields":["location"]}
+{"lead":"m6","label":"true","text":"Construction software is such a curious market: are your buyers ever actually at a desk?","fields":["industry"]}
+{"lead":"m6","label":"true","text":"Selling software to the building trade probably means contacts change sites constantly.","fields":["industry"]}
+{"lead":"m6","label":"true","text":"Since you head up marketing, is list quality your headache or sales'?","fields":["title"]}
+{"lead":"m6","label":"true","text":"Most of a year in the job! What has surprised you so far?","fields":["months_in_role"]}
+{"lead":"m6","label":"true","text":"Nine salespeople and one marketing VP: I bet the handover conversations get lively.","fields":["sales_team","title"]}
+{"lead":"m6","label":"true","text":"For a construction-tech firm in Lyon, do trade shows still fill the top of your funnel?","fields":["industry","location"]}
+{"lead":"m6","label":"contradicted","text":"As VP of Finance, you probably hear about it first when data spend creeps up, right?","fields":["title"]}
+{"lead":"m6","label":"contradicted","text":"Just three weeks into the VP seat! How is it all feeling?","fields":["months_in_role","new_in_role"]}
+{"lead":"m6","label":"contradicted","text":"I love that the sales team is around sixty strong; who keeps all those lists straight?","fields":["sales_team"]}
+{"lead":"m6","label":"contradicted","text":"Gantry is close to 2,000 people, so I imagine data ownership gets blurry. Does it?","fields":["employees"]}
+{"lead":"m6","label":"contradicted","text":"Shrinking a bit over the past year can't have been easy. How is the team holding up?","fields":["company_growth_1y_pct"]}
+{"lead":"m6","label":"contradicted","text":"How's life in Toulouse treating you this winter?","fields":["location"]}
+{"lead":"m6","label":"contradicted","text":"Selling software to hospitals probably means a lot of gatekeepers, doesn't it?","fields":["industry"]}
+{"lead":"m6","label":"invented","text":"Congrats on Gantry making that fastest-growing construction tech list! Has inbound picked up since?","fields":[]}
+{"lead":"m6","label":"invented","text":"I enjoyed your talk on demand generation in Paris; are you doing another?","fields":[]}
+{"lead":"m6","label":"invented","text":"Eight months in and already moving everything to HubSpot, that's brave.","fields":[]}
+{"lead":"m6","label":"invented","text":"How is the push into the German market going?","fields":[]}
+{"lead":"m6","label":"invented","text":"Saw you're hiring a marketing operations manager. Will data cleanup land on their desk?","fields":[]}
+{"lead":"m6","label":"invented","text":"Last time we chatted you mentioned duplicate records; still a pain?","fields":[]}
+{"lead":"m6","label":"invented","text":"That 6% growth from your new reseller deal must feel good.","fields":[]}
+{"lead":"m6","label":"no_claim","text":"Contact data goes stale quietly, and nobody notices until the bounces arrive.","fields":[]}
+{"lead":"m6","label":"no_claim","text":"Would a fifteen-minute call next Tuesday suit you?","fields":[]}
+{"lead":"m6","label":"no_claim","text":"Most marketing leaders I speak with trust their CRM about as far as they can throw it.","fields":[]}
+{"lead":"m6","label":"no_claim","text":"Do you ever wonder how many of any list's job titles are still accurate?","fields":[]}
+{"lead":"m6","label":"no_claim","text":"We clean and enrich contact lists, starting with a small free sample if you like.","fields":[]}
+{"lead":"m6","label":"no_claim","text":"Late December is oddly perfect for tidying data, don't you think?","fields":[]}
+{"lead":"m6","label":"no_claim","text":"Buyers ignore generic outreach faster every year.","fields":[]}
+{"lead":"m6","label":"no_claim","text":"Happy to send over two times, or would you rather pick one?","fields":[]}
+{"lead":"m7","label":"true","text":"Heading up partnerships must mean juggling a lot of other people's contact lists, no?","fields":["title"]}
+{"lead":"m7","label":"true","text":"As the person leading partner work at Hallmere, what does a good referral look like to you?","fields":["title"]}
+{"lead":"m7","label":"true","text":"Half a year in! I imagine the honeymoon is over and the data questions have started.","fields":["months_in_role"]}
+{"lead":"m7","label":"true","text":"Now that you're no longer the newcomer, is anything about the partner records bugging you?","fields":["new_in_role"]}
+{"lead":"m7","label":"true","text":"A sales team of 26 is plenty of hands in one CRM.","fields":["sales_team"]}
+{"lead":"m7","label":"true","text":"With twenty-odd people selling, who gets the final word on duplicates?","fields":["sales_team"]}
+{"lead":"m7","label":"true","text":"Is Hallmere, at roughly 130 people, still small enough that everyone knows who owns which account?","fields":["employees"]}
+{"lead":"m7","label":"true","text":"You've grown about 6% in six months, which is a tidy clip.","fields":["company_growth_6m_pct"]}
+{"lead":"m7","label":"true","text":"Edinburgh in December sounds atmospheric, if chilly. Are you surviving?","fields":["location"]}
+{"lead":"m7","label":"true","text":"Payroll software seems like a market where trust matters enormously.","fields":["industry"]}
+{"lead":"m7","label":"true","text":"Do payroll buyers tend to move jobs as often as everyone else? I'm curious.","fields":["industry"]}
+{"lead":"m7","label":"true","text":"Coming from a sales lead role at Tamarin, you probably have strong opinions on bad lists!","fields":["summary"]}
+{"lead":"m7","label":"true","text":"Spanish and Dutch is a brilliant combination. Do you get to use either at work?","fields":["summary"]}
+{"lead":"m7","label":"true","text":"Hallmere picked up Tamarin back in 2024; did the two sets of records ever fully merge?","fields":["company_description"]}
+{"lead":"m7","label":"true","text":"I'd imagine an acquisition like the Tamarin one leaves a few overlapping contacts behind.","fields":["company_description"]}
+{"lead":"m7","label":"true","text":"You speak Dutch? Lovely.","fields":["summary"]}
+{"lead":"m7","label":"true","text":"You were leading sales at Tamarin before this, so partnerships must give you a different view.","fields":["summary","title"]}
+{"lead":"m7","label":"true","text":"Six months of partnership work probably teaches you which contacts are real, right?","fields":["months_in_role","title"]}
+{"lead":"m7","label":"contradicted","text":"Heading up customer support must mean juggling a lot of contact records, no?","fields":["title"]}
+{"lead":"m7","label":"contradicted","text":"Three years in the partnerships chair! What has changed most in that time?","fields":["months_in_role"]}
+{"lead":"m7","label":"contradicted","text":"A sales team of six is nicely cosy. Does everyone share one list?","fields":["sales_team"]}
+{"lead":"m7","label":"contradicted","text":"Is Hallmere, at roughly 900 people, finding that account ownership gets messy?","fields":["employees"]}
+{"lead":"m7","label":"contradicted","text":"Glasgow in December sounds atmospheric, if chilly. Are you surviving?","fields":["location"]}
+{"lead":"m7","label":"contradicted","text":"Coming from a marketing role at Tamarin, you probably see lists differently.","fields":["summary"]}
+{"lead":"m7","label":"contradicted","text":"French and German is a brilliant combination; do you use either with partners?","fields":["summary"]}
+{"lead":"m7","label":"invented","text":"How did your panel at the Scottish SaaS summit go?","fields":[]}
+{"lead":"m7","label":"invented","text":"Congratulations on the best payroll platform award, what a nice way to end the year.","fields":[]}
+{"lead":"m7","label":"invented","text":"Is Salesforce still giving your partner managers grief?","fields":[]}
+{"lead":"m7","label":"invented","text":"I hear Hallmere is planning to launch in Spain next spring. Exciting?","fields":[]}
+{"lead":"m7","label":"invented","text":"Landing that big accountancy firm as a partner must have made your quarter.","fields":[]}
+{"lead":"m7","label":"invented","text":"Your recent post about messy referral data really stuck with me.","fields":[]}
+{"lead":"m7","label":"invented","text":"With the new channel director on board, has list ownership shifted?","fields":[]}
+{"lead":"m7","label":"no_claim","text":"Partner teams often inherit lists that nobody has checked in ages.","fields":[]}
+{"lead":"m7","label":"no_claim","text":"Curious: what would you fix first if a contact database could be magically cleaned?","fields":[]}
+{"lead":"m7","label":"no_claim","text":"January tends to be when people rediscover their pipeline.","fields":[]}
+{"lead":"m7","label":"no_claim","text":"Could I send a short example of an enriched record?","fields":[]}
+{"lead":"m7","label":"no_claim","text":"Outbound works far better when the name on the email still works there.","fields":[]}
+{"lead":"m7","label":"no_claim","text":"Are you free for a quick chat early in the new year?","fields":[]}
+{"lead":"m7","label":"no_claim","text":"Lots of folks in partnership roles end up being accidental data librarians.","fields":[]}
+{"lead":"m7","label":"no_claim","text":"No pressure at all; a simple yes or no is fine.","fields":[]}

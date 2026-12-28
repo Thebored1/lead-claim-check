@@ -1,0 +1,80 @@
+{"lead":"n0","label":"true","text":"Bramley has more than doubled in six months, which is a lot to absorb on the ops side.","fields":["company_growth_6m_pct"]}
+{"lead":"n0","label":"true","text":"You've been putting on people very quickly lately, Nils.","fields":["company_growth_6m_pct"]}
+{"lead":"n0","label":"true","text":"Well over twice the size you were half a year ago. Nicely done.","fields":["company_growth_6m_pct"]}
+{"lead":"n0","label":"true","text":"Growth like yours over the past six months, far beyond a modest bump, usually leaves the CRM in a state.","fields":["company_growth_6m_pct"]}
+{"lead":"n0","label":"true","text":"With a couple of dozen people on board, every hour spent fixing records hurts.","fields":["employees"]}
+{"lead":"n0","label":"true","text":"Nearly two years running revenue ops there, so you've probably seen every flavour of bad data.","fields":["months_in_role","title"]}
+{"lead":"n0","label":"true","text":"Serving roughly three thousand customers means a lot of contact records to keep straight.","fields":["company_description"]}
+{"lead":"n0","label":"true","text":"Is anyone else in the Portuguese capital bothering you about list quality, or am I first?","fields":["location"]}
+{"lead":"n0","label":"true","text":"I work with a few teams in Portugal and thought of you.","fields":["location"]}
+{"lead":"n0","label":"true","text":"Since RevOps is your patch, duplicate accounts probably land on your desk.","fields":["title"]}
+{"lead":"n0","label":"true","text":"Solar fitters rarely get excited about spreadsheets, I know.","fields":["industry"]}
+{"lead":"n0","label":"true","text":"When the sales team is just a pair of people, neither of them should be cleaning lists.","fields":["sales_team"]}
+{"lead":"n0","label":"contradicted","text":"As the person heading marketing operations at Bramley, you'll know how messy campaign lists get.","fields":["title"]}
+{"lead":"n0","label":"contradicted","text":"You run customer success there, so renewals data is presumably your headache.","fields":["title"]}
+{"lead":"n0","label":"contradicted","text":"Quick one for a VP of field sales: who tidies your reps' contacts?","fields":["title"]}
+{"lead":"n0","label":"contradicted","text":"Headcount at Bramley has barely moved these past six months, so maybe now is the time to tidy up.","fields":["company_growth_6m_pct"]}
+{"lead":"n0","label":"contradicted","text":"Sorry to see the company has shrunk since the first half of the year.","fields":["company_growth_6m_pct"]}
+{"lead":"n0","label":"contradicted","text":"You've added a few percent to the team over six months, nothing dramatic.","fields":["company_growth_6m_pct"]}
+{"lead":"n0","label":"contradicted","text":"Keeping a huge sales force fed with good contacts is no small job.","fields":["sales_team"]}
+{"lead":"n0","label":"contradicted","text":"At a corporate giant like Bramley, data requests must queue for weeks.","fields":["employees"]}
+{"lead":"n0","label":"contradicted","text":"How is the Spanish market treating you from your Madrid base?","fields":["location"]}
+{"lead":"n0","label":"contradicted","text":"Software firms like yours tend to collect stale leads fast.","fields":["industry"]}
+{"lead":"n0","label":"contradicted","text":"Only a few weeks into the job, you're likely still finding where the bad data hides.","fields":["months_in_role","new_in_role"]}
+{"lead":"n0","label":"invented","text":"As VP Revenue Operations in Lisbon, you're busy with the CRM migration.","fields":[]}
+{"lead":"n0","label":"invented","text":"Your new battery storage line must be part of why Bramley has more than doubled.","fields":[]}
+{"lead":"n0","label":"invented","text":"I saw your podcast interview about the seven years at Orlando-Tek.","fields":[]}
+{"lead":"n0","label":"invented","text":"After closing that Series A, a 26-person company like yours will want cleaner pipeline data.","fields":[]}
+{"lead":"n0","label":"invented","text":"With two salespeople and a 40k budget for tools, every purchase counts, right?","fields":[]}
+{"lead":"n0","label":"invented","text":"Bramley's 3000 customers, most of them farms, must make for an unusual database.","fields":[]}
+{"lead":"n0","label":"invented","text":"Congratulations on the industry award, and on nearly two years in the role.","fields":[]}
+{"lead":"n0","label":"invented","text":"Since you moved off Salesforce, has keeping records across 7 countries got easier?","fields":[]}
+{"lead":"n0","label":"invented","text":"You led the sales function at Orlando-Tek before coming to Bramley.","fields":[]}
+{"lead":"n0","label":"no_claim","text":"Listwright exports Sales Navigator searches and cleans them.","fields":[]}
+{"lead":"n0","label":"no_claim","text":"We built Pruno so nobody scrubs a CSV by hand.","fields":[]}
+{"lead":"n0","label":"no_claim","text":"Our tool, Sievely, takes an Excel sheet of contacts and returns it deduplicated with job titles filled in.","fields":[]}
+{"lead":"n0","label":"no_claim","text":"Quillrow pushes verified emails straight into HubSpot.","fields":[]}
+{"lead":"n0","label":"no_claim","text":"Quick question about list building","fields":[]}
+{"lead":"n0","label":"no_claim","text":"Happy to clean fifty records for free so you can judge the result yourself.","fields":[]}
+{"lead":"n0","label":"no_claim","text":"Bad data is one of those chores nobody volunteers for.","fields":[]}
+{"lead":"n0","label":"no_claim","text":"Cheers, and have a good rest of the week.","fields":[]}
+{"lead":"n1","label":"true","text":"Cordant has doubled in half a year. That's a sprint.","fields":["company_growth_6m_pct"]}
+{"lead":"n1","label":"true","text":"Twice as many people as six months ago must strain whatever process you had for contact data.","fields":["company_growth_6m_pct"]}
+{"lead":"n1","label":"true","text":"Dario, you're staffing up at a serious pace.","fields":["company_growth_6m_pct","company_description"]}
+{"lead":"n1","label":"true","text":"The last six months have seen the company grow enormously, roughly two for one.","fields":["company_growth_6m_pct"]}
+{"lead":"n1","label":"true","text":"Somewhere north of a hundred colleagues now rely on those records.","fields":["employees"]}
+{"lead":"n1","label":"true","text":"Just under twenty people in sales can burn through a list quickly.","fields":["sales_team"]}
+{"lead":"n1","label":"true","text":"Family hands on the business for almost fifty years is rare these days.","fields":["company_description"]}
+{"lead":"n1","label":"true","text":"Do Swedish companies get more bounced emails than most? Yours needn't.","fields":["location"]}
+{"lead":"n1","label":"true","text":"Writing to you up in Sweden with a small offer.","fields":["location"]}
+{"lead":"n1","label":"true","text":"Marketing ops is usually where the messy imports end up.","fields":["title"]}
+{"lead":"n1","label":"true","text":"Life sciences contacts change labs constantly, and biotech sellers feel it.","fields":["industry"]}
+{"lead":"n1","label":"true","text":"I noticed you're looking for more salespeople.","fields":["company_description"]}
+{"lead":"n1","label":"contradicted","text":"Heading revenue operations, you must get blamed for every forecast miss.","fields":["title"]}
+{"lead":"n1","label":"contradicted","text":"Since you lead the sales team at Cordant, I'll get straight to pipeline.","fields":["title"]}
+{"lead":"n1","label":"contradicted","text":"Your role as product marketing chief probably leaves little time for list hygiene.","fields":["title"]}
+{"lead":"n1","label":"contradicted","text":"Things look pretty stable at Cordant, with headcount holding steady over the last six months.","fields":["company_growth_6m_pct"]}
+{"lead":"n1","label":"contradicted","text":"A tough half-year of cuts often leaves orphaned contacts behind, as yours no doubt has.","fields":["company_growth_6m_pct"]}
+{"lead":"n1","label":"contradicted","text":"Growing by a tenth or so in six months is healthy.","fields":["company_growth_6m_pct"]}
+{"lead":"n1","label":"contradicted","text":"With only a handful of people in the whole company, you probably do the data entry yourself.","fields":["employees"]}
+{"lead":"n1","label":"contradicted","text":"Coordinating a sales army of several hundred takes clean territories.","fields":["sales_team"]}
+{"lead":"n1","label":"contradicted","text":"Greetings to everyone at the Helsinki office, your home base.","fields":["location"]}
+{"lead":"n1","label":"contradicted","text":"Logistics firms like Cordant often sit on years of duplicate contacts.","fields":["industry"]}
+{"lead":"n1","label":"contradicted","text":"For a startup only a couple of years old, you've built quite a database.","fields":["company_description"]}
+{"lead":"n1","label":"invented","text":"Your doubling in six months, driven by the new diagnostics kit, is impressive.","fields":[]}
+{"lead":"n1","label":"invented","text":"Now that the Marketo rollout is done, a marketing ops head like you can look at data quality.","fields":[]}
+{"lead":"n1","label":"invented","text":"Cordant has been family-owned since 1976, and I gather the founder's daughter now runs it.","fields":[]}
+{"lead":"n1","label":"invented","text":"You're hiring sales staff to break into the American market.","fields":[]}
+{"lead":"n1","label":"invented","text":"After three years as Head of Marketing Operations, what still annoys you most?","fields":[]}
+{"lead":"n1","label":"invented","text":"Eighteen salespeople in Stockholm, all selling into hospitals, need precise lists.","fields":[]}
+{"lead":"n1","label":"invented","text":"Loved your webinar on lead scoring, especially coming from a biotech.","fields":[]}
+{"lead":"n1","label":"invented","text":"Between the fresh funding round and 123 employees to support, your plate looks full.","fields":[]}
+{"lead":"n1","label":"invented","text":"Since Cordant sells lab equipment, Dario, biotech buyers must be your bread and butter.","fields":[]}
+{"lead":"n1","label":"no_claim","text":"Tidemark matches each row of your CSV against current LinkedIn details and flags leavers.","fields":[]}
+{"lead":"n1","label":"no_claim","text":"I make Burrfile, a small service that fills the blank phone and title columns in a contact export.","fields":[]}
+{"lead":"n1","label":"no_claim","text":"Gleanpost works with HubSpot, so there's nothing new to learn.","fields":[]}
+{"lead":"n1","label":"no_claim","text":"Drop a Sales Navigator search into Rosterly; get a tidy spreadsheet back.","fields":[]}
+{"lead":"n1","label":"no_claim","text":"Re: those bounced emails","fields":[]}
+{"lead":"n1","label":"no_claim","text":"If now's a bad moment, just say and I'll leave you be.","fields":[]}
+{"lead":"n1","label":"no_claim","text":"Most contact lists age faster than people expect.","fields":[]}
+{"lead":"n1","label":"no_claim","text":"Would a ten-minute call on Thursday suit?","fields":[]}

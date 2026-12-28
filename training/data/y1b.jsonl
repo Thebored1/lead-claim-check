@@ -1,0 +1,80 @@
+{"lead":"m8","label":"true","text":"As CEO, you likely don't scrub lists yourself, but do you feel it when they're wrong?","fields":["title"]}
+{"lead":"m8","label":"true","text":"Being chief executive of a wine importer sounds like a job with decent perks.","fields":["title","industry"]}
+{"lead":"m8","label":"true","text":"Fourteen months at the top: has the to-do list got any shorter?","fields":["months_in_role"]}
+{"lead":"m8","label":"true","text":"You've had over a year in the role, so I imagine the early surprises are behind you.","fields":["months_in_role"]}
+{"lead":"m8","label":"true","text":"Not exactly the new face any more, are you?","fields":["new_in_role"]}
+{"lead":"m8","label":"true","text":"A hundred-strong sales team must generate an awful lot of contact notes. Where do they all go?","fields":["sales_team"]}
+{"lead":"m8","label":"true","text":"With 103 people selling, even small data errors probably add up quickly.","fields":["sales_team"]}
+{"lead":"m8","label":"true","text":"Isolde has passed the thousand-employee mark, which I find impressive for an importer.","fields":["employees","industry"]}
+{"lead":"m8","label":"true","text":"How do you keep a business of about 1,000 people singing from one customer record?","fields":["employees"]}
+{"lead":"m8","label":"true","text":"Up 3% in half a year is quiet, respectable progress.","fields":["company_growth_6m_pct"]}
+{"lead":"m8","label":"true","text":"Has the modest growth since summer changed what you ask of your sales data?","fields":["company_growth_6m_pct"]}
+{"lead":"m8","label":"true","text":"Is Malmö as windy as people say this time of year?","fields":["location"]}
+{"lead":"m8","label":"true","text":"Wine importing must involve a charming mix of restaurants, shops and distributors, I'd guess.","fields":["industry"]}
+{"lead":"m8","label":"true","text":"Your Windmere days running sales probably taught you to distrust an old list.","fields":["summary"]}
+{"lead":"m8","label":"true","text":"Do you miss anything about being a sales lead at Windmere?","fields":["summary"]}
+{"lead":"m8","label":"true","text":"Someone with Spanish must be handy when talking to vineyards, surely?","fields":["summary","industry"]}
+{"lead":"m8","label":"true","text":"Dutch and Spanish! Which came first?","fields":["summary"]}
+{"lead":"m8","label":"true","text":"Running a Malmö company of this size, how close do you still get to individual customers?","fields":["location","title"]}
+{"lead":"m8","label":"contradicted","text":"As CFO, you likely watch what bad data costs more closely than anyone, don't you?","fields":["title"]}
+{"lead":"m8","label":"contradicted","text":"Only your second month as chief executive: how are you finding it?","fields":["months_in_role","new_in_role"]}
+{"lead":"m8","label":"contradicted","text":"A sales team of a dozen must make list reviews fairly painless.","fields":["sales_team"]}
+{"lead":"m8","label":"contradicted","text":"How do you keep a business of about 150 people on one customer record?","fields":["employees"]}
+{"lead":"m8","label":"contradicted","text":"Up 30% in half a year is a wild ride. How are you coping?","fields":["company_growth_6m_pct"]}
+{"lead":"m8","label":"contradicted","text":"Is Gothenburg as windy as people say this time of year?","fields":["location"]}
+{"lead":"m8","label":"contradicted","text":"Coffee importing must involve a charming mix of roasters and cafés, I'd guess.","fields":["industry"]}
+{"lead":"m8","label":"invented","text":"I read the trade press piece about Isolde's cellar expansion; how is it coming along?","fields":[]}
+{"lead":"m8","label":"invented","text":"Congrats on winning importer of the year!","fields":[]}
+{"lead":"m8","label":"invented","text":"Are you still planning to open a Copenhagen office?","fields":[]}
+{"lead":"m8","label":"invented","text":"Signing that hotel chain as a customer must have kept everyone busy.","fields":[]}
+{"lead":"m8","label":"invented","text":"You mentioned on a podcast that your CRM drives you mad. Still true?","fields":[]}
+{"lead":"m8","label":"invented","text":"That 3% bump from the new organic range is a nice sign.","fields":[]}
+{"lead":"m8","label":"invented","text":"How is your newly hired sales director settling in?","fields":[]}
+{"lead":"m8","label":"no_claim","text":"Chief executives rarely ask about data hygiene until a forecast goes sideways.","fields":[]}
+{"lead":"m8","label":"no_claim","text":"Is there someone on your side who'd enjoy a conversation about list cleanup?","fields":[]}
+{"lead":"m8","label":"no_claim","text":"Holiday closures make the last week of December a strange one for email.","fields":[]}
+{"lead":"m8","label":"no_claim","text":"We fill in missing roles, emails and phone numbers.","fields":[]}
+{"lead":"m8","label":"no_claim","text":"Would the second week of January work for twenty minutes?","fields":[]}
+{"lead":"m8","label":"no_claim","text":"Every list I've seen hides at least one person who retired ages ago.","fields":[]}
+{"lead":"m8","label":"no_claim","text":"What makes a buyer open one email and bin the next?","fields":[]}
+{"lead":"m8","label":"no_claim","text":"If now is a bad moment, I completely understand.","fields":[]}
+{"lead":"m9","label":"true","text":"Leading sales development probably means you're the first to notice a wrong number, yes?","fields":["title"]}
+{"lead":"m9","label":"true","text":"Your SDR leadership role sounds like equal parts coaching and detective work.","fields":["title"]}
+{"lead":"m9","label":"true","text":"Nearly two years in! What would you tell your month-one self about list building?","fields":["months_in_role"]}
+{"lead":"m9","label":"true","text":"After 23 months, I imagine you know exactly which data source lets you down.","fields":["months_in_role"]}
+{"lead":"m9","label":"true","text":"You're well settled by now, so is there a list chore you still dread?","fields":["new_in_role","months_in_role"]}
+{"lead":"m9","label":"true","text":"Thirteen people in sales is small enough that one bad import probably hits everyone.","fields":["sales_team"]}
+{"lead":"m9","label":"true","text":"Does your sales team, a baker's dozen, research prospects by hand?","fields":["sales_team"]}
+{"lead":"m9","label":"true","text":"Jettison sits just under 200 people, right? Lovely scale for fixing habits early.","fields":["employees"]}
+{"lead":"m9","label":"true","text":"Growth of 17% in only six months is lively. Are your lists keeping up?","fields":["company_growth_6m_pct"]}
+{"lead":"m9","label":"true","text":"You've been expanding quickly of late, and I bet onboarding has been busy.","fields":["company_growth_6m_pct"]}
+{"lead":"m9","label":"true","text":"Greetings to Graz! Snowy yet?","fields":["location"]}
+{"lead":"m9","label":"true","text":"Legal services strikes me as a field where one clumsy email can close a door.","fields":["industry"]}
+{"lead":"m9","label":"true","text":"Are law-related buyers as hard to reach as their reputation suggests?","fields":["industry"]}
+{"lead":"m9","label":"true","text":"Jettison bought Juniper Lane in 2025; did their contacts come across cleanly?","fields":["company_description"]}
+{"lead":"m9","label":"true","text":"Folding in Juniper Lane likely left some records wearing two names.","fields":["company_description"]}
+{"lead":"m9","label":"true","text":"What has the Juniper Lane acquisition meant for your prospecting, if anything?","fields":["company_description"]}
+{"lead":"m9","label":"true","text":"Running sales development from Graz, do you mostly target Austria or further afield?","fields":["title","location"]}
+{"lead":"m9","label":"true","text":"A firm of 188 with 13 in sales: does marketing pitch in on research?","fields":["employees","sales_team"]}
+{"lead":"m9","label":"contradicted","text":"Leading product development probably means you hear every complaint about the tooling, yes?","fields":["title"]}
+{"lead":"m9","label":"contradicted","text":"Barely two months in! What has struck you first about the lists?","fields":["months_in_role","new_in_role"]}
+{"lead":"m9","label":"contradicted","text":"Does your sales team of seventy research prospects by hand?","fields":["sales_team"]}
+{"lead":"m9","label":"contradicted","text":"Jettison is closing in on a thousand people, so habits are probably hard to shift now.","fields":["employees"]}
+{"lead":"m9","label":"contradicted","text":"The last six months look flat for headcount growth. Is outbound carrying more weight?","fields":["company_growth_6m_pct"]}
+{"lead":"m9","label":"contradicted","text":"Greetings to Vienna! Snowy yet?","fields":["location"]}
+{"lead":"m9","label":"contradicted","text":"Juniper Lane acquiring Jettison in 2025 must have shaken up your prospecting, did it?","fields":["company_description"]}
+{"lead":"m9","label":"invented","text":"Your webinar on cold calling was great fun; will there be a sequel?","fields":[]}
+{"lead":"m9","label":"invented","text":"How is the team getting on with Outreach?","fields":[]}
+{"lead":"m9","label":"invented","text":"That 17% surge after the funding round must be thrilling.","fields":[]}
+{"lead":"m9","label":"invented","text":"I noticed you're recruiting three more SDRs. Who trains them on the data?","fields":[]}
+{"lead":"m9","label":"invented","text":"Congratulations on the workplace award Jettison picked up this autumn.","fields":[]}
+{"lead":"m9","label":"invented","text":"Is the German expansion still pencilled in for spring?","fields":[]}
+{"lead":"m9","label":"invented","text":"When we spoke in October you said bounce rates were the headache.","fields":[]}
+{"lead":"m9","label":"no_claim","text":"Reps tend to lose a surprising chunk of the morning hunting for the right contact.","fields":[]}
+{"lead":"m9","label":"no_claim","text":"Which matters more to you, fresher emails or better phone numbers?","fields":[]}
+{"lead":"m9","label":"no_claim","text":"Most SDR managers would happily never dedupe anything again.","fields":[]}
+{"lead":"m9","label":"no_claim","text":"Shall I pencil something in for after the holidays?","fields":[]}
+{"lead":"m9","label":"no_claim","text":"The new year is a natural moment to retire stale prospects.","fields":[]}
+{"lead":"m9","label":"no_claim","text":"I can enrich fifty records as a trial, no strings.","fields":[]}
+{"lead":"m9","label":"no_claim","text":"Good data won't write the email for you, but it gets it delivered.","fields":[]}
+{"lead":"m9","label":"no_claim","text":"How do people decide when a lead is truly dead?","fields":[]}

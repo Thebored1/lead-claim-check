@@ -1,0 +1,80 @@
+{"lead": "t24", "label": "true", "text": "With a dozen people on the payroll and only two of them selling, I doubt anyone at Windmere has spare afternoons for scrubbing spreadsheets.", "fields": ["employees", "sales_team"]}
+{"lead": "t24", "label": "true", "text": "I was reading about Windmere, which has been in family hands since 2004, and thought a short note might be worth your while.", "fields": ["company_description"]}
+{"lead": "t24", "label": "true", "text": "You've been Chief Commercial Officer for just over a year now, which is usually when the old contact list starts to grate.", "fields": ["title", "months_in_role"]}
+{"lead": "t24", "label": "true", "text": "Growth of three quarters in half a year is no small thing, and it tends to leave the records trailing behind, so I'll keep this short.", "fields": ["company_growth_6m_pct"]}
+{"lead": "t24", "label": "true", "text": "Am I right that Windmere is taking on sales staff at the moment?", "fields": ["company_description"]}
+{"lead": "t24", "label": "true", "text": "Since you speak Dutch as well as Spanish, you've probably seen how badly some tools mangle names with unfamiliar spellings.", "fields": ["summary"]}
+{"lead": "t24", "label": "true", "text": "Someone who led sales at Foxmoor before this will, I suspect, have strong views on what a clean lead record ought to hold.", "fields": ["summary"]}
+{"lead": "t24", "label": "true", "text": "Running the commercial side of a facility management firm from Milan, you likely juggle plenty of site contacts.", "fields": ["title", "industry", "location"]}
+{"lead": "t24", "label": "true", "text": "Fourteen months in already.", "fields": ["months_in_role"]}
+{"lead": "t24", "label": "true", "text": "A two-person sales team, growing company or not, can only chase so many dead email addresses before the week is gone.", "fields": ["sales_team"]}
+{"lead": "t24", "label": "contradicted", "text": "With a hundred and twenty people on the payroll and only two of them selling, I doubt anyone at Windmere has spare afternoons for scrubbing spreadsheets.", "fields": ["employees"]}
+{"lead": "t24", "label": "contradicted", "text": "I was reading about Windmere, which has been in family hands since 1984, and thought a short note might be worth your while.", "fields": ["company_description"]}
+{"lead": "t24", "label": "contradicted", "text": "You've been Chief Commercial Officer for just over four years now, which is usually when the old contact list starts to grate.", "fields": ["months_in_role"]}
+{"lead": "t24", "label": "contradicted", "text": "A fall of three quarters in half a year is no small thing, and it tends to leave the records trailing behind, so I'll keep this short.", "fields": ["company_growth_6m_pct"]}
+{"lead": "t24", "label": "contradicted", "text": "Coming to this from a marketing post at Foxmoor, rather than a sales one, you may see the lead records with fresh eyes.", "fields": ["summary"]}
+{"lead": "t24", "label": "contradicted", "text": "Running the commercial side of a solar installation firm from Milan, you likely juggle plenty of site contacts.", "fields": ["industry"]}
+{"lead": "t24", "label": "contradicted", "text": "Hope the week in Rome, where I gather you're based, is treating you kindly.", "fields": ["location"]}
+{"lead": "t24", "label": "contradicted", "text": "As the new kid in the job, barely a month into it, you may not yet have had the dubious pleasure of auditing the contact list.", "fields": ["months_in_role", "new_in_role"]}
+{"lead": "t24", "label": "contradicted", "text": "Your twenty-strong sales team must be busy.", "fields": ["sales_team"]}
+{"lead": "t24", "label": "contradicted", "text": "Given that you, as Head of Finance, probably see the cost of every wasted hour, I wanted to put a small idea in front of you.", "fields": ["title"]}
+{"lead": "t24", "label": "contradicted", "text": "I know Dutch isn't one of your languages, so I've written this in plain English and kept the jargon out.", "fields": ["summary"]}
+{"lead": "t24", "label": "invented", "text": "Before you finish moving everything over to HubSpot, it might be worth having the old records checked, because duplicates have a way of travelling with you.", "fields": []}
+{"lead": "t24", "label": "invented", "text": "How is the new Turin office settling in?", "fields": []}
+{"lead": "t24", "label": "invented", "text": "I enjoyed your talk in Barcelona last spring, especially the part about follow-ups, and it got me thinking about where the contact details come from.", "fields": []}
+{"lead": "t24", "label": "invented", "text": "Now that the hospital cleaning contract is yours, the list of people to keep track of has surely grown.", "fields": []}
+{"lead": "t24", "label": "invented", "text": "Since your bounce rates started climbing this autumn, I expect the two sellers have been doing a fair bit of detective work.", "fields": []}
+{"lead": "t24", "label": "invented", "text": "A colleague of yours mentioned over coffee that the CRM is a sore point, which is partly why I'm writing.", "fields": []}
+{"lead": "t24", "label": "invented", "text": "Congratulations on the regional service award.", "fields": []}
+{"lead": "t24", "label": "invented", "text": "When you brought in that outside agency to build prospect lists, did anyone check whether the phone numbers they handed over still rang?", "fields": []}
+{"lead": "t24", "label": "invented", "text": "With your plan to enter the Swiss market next year, getting German-speaking contacts in order will matter more than it used to.", "fields": []}
+{"lead": "t24", "label": "no_claim", "text": "Send me fifty rows, any fifty you like, and I'll return them cleaned within two working days at no charge.", "fields": []}
+{"lead": "t24", "label": "no_claim", "text": "Contact data goes stale quietly, with people changing jobs and firms changing names while the spreadsheet sits there looking perfectly confident.", "fields": []}
+{"lead": "t24", "label": "no_claim", "text": "Worth a quick look?", "fields": []}
+{"lead": "t24", "label": "no_claim", "text": "I imagine that keeping prospect details current is a chore nobody volunteers for, though you may well have it better sorted than most.", "fields": []}
+{"lead": "t24", "label": "no_claim", "text": "If you ever open an office abroad, we can check addresses and job titles for that market too.", "fields": []}
+{"lead": "t24", "label": "no_claim", "text": "If this isn't for you, just say so and I won't write again.", "fields": []}
+{"lead": "t24", "label": "no_claim", "text": "Would a quarter of an hour on Thursday or Friday suit, or is there a better week altogether?", "fields": []}
+{"lead": "t24", "label": "no_claim", "text": "Our clients usually start with one segment, see what changes, and only then decide whether the rest of the database is worth doing.", "fields": []}
+{"lead": "t24", "label": "no_claim", "text": "Some studies suggest a sizeable share of business contacts change within a year, though the figure varies a lot depending on whom you ask.", "fields": []}
+{"lead": "t24", "label": "no_claim", "text": "All the best, and thanks for reading this far.", "fields": []}
+{"lead": "t25", "label": "true", "text": "A legal services company of nearly nineteen hundred people, such as yours, must have contact records arriving from every direction at once.", "fields": ["industry", "employees"]}
+{"lead": "t25", "label": "true", "text": "I gather Kolvane has grown by about a third over the last six months, which is lovely news and also, as a rule, untidy for databases.", "fields": ["company_growth_6m_pct"]}
+{"lead": "t25", "label": "true", "text": "As CEO you may not touch the CRM yourself, but the seventy-odd people who sell for you surely do.", "fields": ["title", "sales_team"]}
+{"lead": "t25", "label": "true", "text": "Your guide to discovery calls made me wonder how much of a first call gets spent confirming details that should already be right.", "fields": ["summary"]}
+{"lead": "t25", "label": "true", "text": "Having launched a product line aimed at smaller businesses in 2026, you're presumably gathering a different sort of contact than before.", "fields": ["company_description"]}
+{"lead": "t25", "label": "true", "text": "Am I right in thinking your attention is mostly on mid-market accounts?", "fields": ["summary"]}
+{"lead": "t25", "label": "true", "text": "Warm greetings to Bergen.", "fields": ["location"]}
+{"lead": "t25", "label": "true", "text": "With just under 1,900 staff, even a small rate of duplicate entries adds up to a great deal of wasted typing, so here is one idea.", "fields": ["employees"]}
+{"lead": "t25", "label": "true", "text": "Seventy-four sellers is a lot of hands entering data in a lot of slightly different ways.", "fields": ["sales_team"]}
+{"lead": "t25", "label": "true", "text": "I'm writing to you in Norway, rather than to someone further down the chain, because list quality tends to get fixed only when the boss cares.", "fields": ["location", "title"]}
+{"lead": "t25", "label": "contradicted", "text": "A legal services company of nearly two hundred people, such as yours, must have contact records arriving from every direction at once.", "fields": ["employees"]}
+{"lead": "t25", "label": "contradicted", "text": "I gather Kolvane has shrunk by about a third over the last six months, which is difficult news and also, as a rule, untidy for databases.", "fields": ["company_growth_6m_pct"]}
+{"lead": "t25", "label": "contradicted", "text": "As CEO you may not touch the CRM yourself, but the seven people who sell for you surely do.", "fields": ["sales_team"]}
+{"lead": "t25", "label": "contradicted", "text": "Since you've never written anything on discovery calls, you may not have counted how much of one goes on confirming details that should be right.", "fields": ["summary"]}
+{"lead": "t25", "label": "contradicted", "text": "Having launched a product line aimed at large enterprises in 2026, you're presumably gathering a different sort of contact than before.", "fields": ["company_description"]}
+{"lead": "t25", "label": "contradicted", "text": "Warm greetings to Oslo.", "fields": ["location"]}
+{"lead": "t25", "label": "contradicted", "text": "Since logistics is your trade, and lorries don't wait for anyone, I'll get to the point about your contact lists straight away.", "fields": ["industry"]}
+{"lead": "t25", "label": "contradicted", "text": "You sit in the Chief Marketing Officer's chair, so the state of the mailing list presumably lands on your desk sooner or later.", "fields": ["title"]}
+{"lead": "t25", "label": "contradicted", "text": "With your focus squarely on consumers and one-off walk-ins rather than mid-sized firms, the records probably look quite particular.", "fields": ["summary"]}
+{"lead": "t25", "label": "contradicted", "text": "It can't be easy when growth has been completely flat since the summer, yet the list still needs looking after.", "fields": ["company_growth_6m_pct"]}
+{"lead": "t25", "label": "contradicted", "text": "That new line you rolled out back in 2021 has presumably filled the CRM with names by now.", "fields": ["company_description"]}
+{"lead": "t25", "label": "invented", "text": "Before you renew the Salesforce licence, it may be worth finding out how many of the records inside it are duplicates.", "fields": []}
+{"lead": "t25", "label": "invented", "text": "How are the new hires in Stockholm getting on?", "fields": []}
+{"lead": "t25", "label": "invented", "text": "After four years at the helm you have no doubt watched the database pile up layer upon layer, like old paint.", "fields": []}
+{"lead": "t25", "label": "invented", "text": "I saw the post you wrote last week about pipeline hygiene, and I agreed with more of it than I expected to.", "fields": []}
+{"lead": "t25", "label": "invented", "text": "Since the merger with that smaller practice, I assume two sets of client records have been rubbing awkwardly against each other.", "fields": []}
+{"lead": "t25", "label": "invented", "text": "Your head of sales told me at a conference that reps were losing hours to bad phone numbers.", "fields": []}
+{"lead": "t25", "label": "invented", "text": "Now that the investors want quarterly forecasts, the quality of what sits in the CRM matters rather more.", "fields": []}
+{"lead": "t25", "label": "invented", "text": "When you dropped your previous data vendor, did the enrichment simply stop, or did someone in-house pick it up?", "fields": []}
+{"lead": "t25", "label": "invented", "text": "Congratulations on winning the shipping insurer as a client.", "fields": []}
+{"lead": "t25", "label": "no_claim", "text": "We take a messy export, remove the duplicates, fill in missing job titles and send it back, usually within a week for ten thousand rows.", "fields": []}
+{"lead": "t25", "label": "no_claim", "text": "Bad data is rarely dramatic.", "fields": []}
+{"lead": "t25", "label": "no_claim", "text": "I would guess that somewhere in any large sales organisation there is a spreadsheet that everyone distrusts and nobody dares delete.", "fields": []}
+{"lead": "t25", "label": "no_claim", "text": "Is there someone on your side who looks after this sort of thing, and if so, would you mind pointing me their way?", "fields": []}
+{"lead": "t25", "label": "no_claim", "text": "Should you ever launch something in a new country, we could help check the prospect list before the first email goes out.", "fields": []}
+{"lead": "t25", "label": "no_claim", "text": "Happy to work around your diary.", "fields": []}
+{"lead": "t25", "label": "no_claim", "text": "Reply with the word stop and you'll hear no more from me, with no hard feelings at all.", "fields": []}
+{"lead": "t25", "label": "no_claim", "text": "In our experience the first pass through a database turns up more surprises than the second, and the third is mostly tidying.", "fields": []}
+{"lead": "t25", "label": "no_claim", "text": "Perhaps this is already well in hand, in which case please forgive the interruption and enjoy the rest of your day.", "fields": []}
+{"lead": "t25", "label": "no_claim", "text": "A free sample of one hundred records is on offer to anyone who asks before the end of the month.", "fields": []}

@@ -1,0 +1,80 @@
+{"lead":"t38","label":"true","text":"Dear Liam, it is nearly three years now that you are managing inside sales at Umbrio.","fields":["title","months_in_role"]}
+{"lead":"t38","label":"true","text":"Umbrio has grown by half in one year, which is really remarkable.","fields":["company_growth_1y_pct"]}
+{"lead":"t38","label":"true","text":"Looking after nine salespeople, you probably have little time for checking addresses yourself.","fields":["sales_team"]}
+{"lead":"t38","label":"true","text":"I gather the company counts somewhat fewer than one hundred and forty employees.","fields":["employees"]}
+{"lead":"t38","label":"true","text":"Before Umbrio you were sales lead at Juniper Lane, correct?","fields":["summary"]}
+{"lead":"t38","label":"true","text":"As a Dutch and Spanish speaker, you might also want contacts checked in those markets.","fields":["summary"]}
+{"lead":"t38","label":"true","text":"Your Series A dates from 2024, so by now the expectations are presumably high.","fields":["company_description"]}
+{"lead":"t38","label":"true","text":"Resellers bring in most of the business at Umbrio, as far as I have read.","fields":["company_description"]}
+{"lead":"t38","label":"true","text":"In e-commerce tooling, where buyers move quickly, a stale list costs dearly.","fields":["industry"]}
+{"lead":"t38","label":"true","text":"A team of nine inside a firm of about 140 people is a serious sales effort.","fields":["sales_team","employees"]}
+{"lead":"t38","label":"contradicted","text":"Dear Liam, it is nearly eight years now that you are managing inside sales at Umbrio.","fields":["months_in_role"]}
+{"lead":"t38","label":"contradicted","text":"Umbrio has grown by a tenth in one year, which is a steady pace.","fields":["company_growth_1y_pct"]}
+{"lead":"t38","label":"contradicted","text":"Looking after nineteen salespeople, you probably have little time for checking addresses yourself.","fields":["sales_team"]}
+{"lead":"t38","label":"contradicted","text":"Before Umbrio you were sales lead at Juniper Networks, correct?","fields":["summary"]}
+{"lead":"t38","label":"contradicted","text":"As a French and Italian speaker, you might also want contacts checked in those markets.","fields":["summary"]}
+{"lead":"t38","label":"contradicted","text":"Your Series A dates from 2021, so it is already some time ago.","fields":["company_description"]}
+{"lead":"t38","label":"contradicted","text":"Running field sales at Umbrio surely means many visits and many business cards.","fields":["title"]}
+{"lead":"t38","label":"contradicted","text":"With only a few dozen colleagues in the whole company, you likely wear several hats.","fields":["employees"]}
+{"lead":"t38","label":"contradicted","text":"After the company became smaller over the last twelve months, I expect every deal is precious.","fields":["company_growth_1y_pct"]}
+{"lead":"t38","label":"contradicted","text":"How do logistics software buyers, your main crowd at Umbrio, like to be contacted?","fields":["industry"]}
+{"lead":"t38","label":"contradicted","text":"You speak Dutch and Spanish, and you sell without any resellers, a rare combination.","fields":["summary","company_description"]}
+{"lead":"t38","label":"invented","text":"Greetings to you over there in Dublin, I hope the weather is kind.","fields":[]}
+{"lead":"t38","label":"invented","text":"Is the Outreach sequence you set up this quarter performing as you wished?","fields":[]}
+{"lead":"t38","label":"invented","text":"Since your team missed its Q3 target, better data could help to recover.","fields":[]}
+{"lead":"t38","label":"invented","text":"I was glad to see that Umbrio has signed its five hundredth customer.","fields":[]}
+{"lead":"t38","label":"invented","text":"When you take on the Latin American region in spring, will the Spanish contacts be ready?","fields":[]}
+{"lead":"t38","label":"invented","text":"Your webinar on phone outreach gave me several good ideas.","fields":[]}
+{"lead":"t38","label":"invented","text":"Now that the integration with Shopify is live, many new shops will be on your radar.","fields":[]}
+{"lead":"t38","label":"invented","text":"I understand from your recruiter that four more reps are joining in January.","fields":[]}
+{"lead":"t38","label":"invented","text":"How did the move into your new office go?","fields":[]}
+{"lead":"t38","label":"no_claim","text":"We are a small service that tidies up prospect lists, nothing more complicated.","fields":[]}
+{"lead":"t38","label":"no_claim","text":"Could I offer you a free sample of thirty enriched records?","fields":[]}
+{"lead":"t38","label":"no_claim","text":"Reps everywhere lose hours each week searching for correct phone numbers.","fields":[]}
+{"lead":"t38","label":"no_claim","text":"Wishing you a relaxed end of the year.","fields":[]}
+{"lead":"t38","label":"no_claim","text":"If Tuesday morning is inconvenient, please propose any other time.","fields":[]}
+{"lead":"t38","label":"no_claim","text":"I would guess that chasing bounced mails is nobody's favourite task.","fields":[]}
+{"lead":"t38","label":"no_claim","text":"Who would be the right person to speak with about list quality?","fields":[]}
+{"lead":"t38","label":"no_claim","text":"Suppose you one day changed your CRM; clean records would make it much easier.","fields":[]}
+{"lead":"t38","label":"no_claim","text":"Our turnaround for two thousand rows is normally under a week.","fields":[]}
+{"lead":"t38","label":"no_claim","text":"No reply is needed if the timing is simply wrong.","fields":[]}
+{"lead":"t39","label":"true","text":"Dear Xavier, you have headed demand generation at Bluefin Works for more than nine years, which is a long stretch.","fields":["title","months_in_role"]}
+{"lead":"t39","label":"true","text":"Bluefin more than doubled in the last six months, if my information is right.","fields":["company_growth_6m_pct"]}
+{"lead":"t39","label":"true","text":"Still under fifty employees and already growing so fast, chapeau!","fields":["employees","company_growth_6m_pct"]}
+{"lead":"t39","label":"true","text":"I understand that just two people make up the sales team.","fields":["sales_team"]}
+{"lead":"t39","label":"true","text":"Greetings to Bergen, where I suppose the solar panels must work hard in December.","fields":["location","industry"]}
+{"lead":"t39","label":"true","text":"Installing solar systems is your company's trade, so I looked at how installers find buyers.","fields":["industry"]}
+{"lead":"t39","label":"true","text":"In 2024 you brought out a new product line aimed at smaller businesses.","fields":["company_description"]}
+{"lead":"t39","label":"true","text":"A half-year jump of about 140 percent must put your pipeline under real pressure.","fields":["company_growth_6m_pct"]}
+{"lead":"t39","label":"true","text":"Almost a decade in the same director role means you have seen many lists come and go.","fields":["months_in_role","title"]}
+{"lead":"t39","label":"true","text":"With some fifty staff in Norway, Bluefin Works is at an interesting size.","fields":["employees","location"]}
+{"lead":"t39","label":"contradicted","text":"Dear Xavier, you have headed demand generation at Bluefin Works for not quite two years, which is still fresh.","fields":["months_in_role"]}
+{"lead":"t39","label":"contradicted","text":"Bluefin lost more than half of its size in the last six months, if my information is right.","fields":["company_growth_6m_pct"]}
+{"lead":"t39","label":"contradicted","text":"I understand that twenty people make up the sales team.","fields":["sales_team"]}
+{"lead":"t39","label":"contradicted","text":"Greetings to Oslo, where I suppose the solar panels must work hard in December.","fields":["location"]}
+{"lead":"t39","label":"contradicted","text":"In 2024 you brought out a new product line aimed at large corporations.","fields":["company_description"]}
+{"lead":"t39","label":"contradicted","text":"Installing heat pumps is your company's trade, so I studied that market a little.","fields":["industry"]}
+{"lead":"t39","label":"contradicted","text":"Over four hundred colleagues is a big crew for one demand generation director to support.","fields":["employees"]}
+{"lead":"t39","label":"contradicted","text":"Since you are Director of Product at Bluefin, the new line was surely close to your heart.","fields":["title"]}
+{"lead":"t39","label":"contradicted","text":"Being quite new in your position, you may still be discovering where the contact data lives.","fields":["new_in_role","months_in_role"]}
+{"lead":"t39","label":"contradicted","text":"Your Swedish base gives you a good view on the whole Nordic market.","fields":["location"]}
+{"lead":"t39","label":"contradicted","text":"Growth has been rather flat at Bluefin since summer, so new channels may be welcome.","fields":["company_growth_6m_pct"]}
+{"lead":"t39","label":"invented","text":"Now that your Series A is closed, will the marketing budget become larger?","fields":[]}
+{"lead":"t39","label":"invented","text":"Your stand at the Oslo energy fair looked very inviting.","fields":[]}
+{"lead":"t39","label":"invented","text":"Since you moved your campaigns into Marketo, have the duplicates multiplied?","fields":[]}
+{"lead":"t39","label":"invented","text":"Before joining Bluefin you worked in wind power, so renewables are nothing new for you.","fields":[]}
+{"lead":"t39","label":"invented","text":"I noticed you are recruiting a third salesperson for the Trondheim area.","fields":[]}
+{"lead":"t39","label":"invented","text":"How is the partnership with the local utility company coming along?","fields":[]}
+{"lead":"t39","label":"invented","text":"The article in which you described your lead scoring model was very instructive.","fields":[]}
+{"lead":"t39","label":"invented","text":"When you expand into Denmark this spring, you will need Danish contacts.","fields":[]}
+{"lead":"t39","label":"invented","text":"I am sorry to hear that your last email campaign landed mostly in spam folders.","fields":[]}
+{"lead":"t39","label":"no_claim","text":"My offer is simple: you send the list, we send it back cleaner.","fields":[]}
+{"lead":"t39","label":"no_claim","text":"Might a test with two hundred contacts be of use to you?","fields":[]}
+{"lead":"t39","label":"no_claim","text":"Marketing and sales often disagree about lead quality, in my observation.","fields":[]}
+{"lead":"t39","label":"no_claim","text":"Allow me to introduce myself in two sentences only.","fields":[]}
+{"lead":"t39","label":"no_claim","text":"In case solar demand ever slows, a well-sorted database will still be worth having.","fields":[]}
+{"lead":"t39","label":"no_claim","text":"Possibly you already have somebody for this, and that is perfectly fine.","fields":[]}
+{"lead":"t39","label":"no_claim","text":"Which day of the week is usually the calmest for you?","fields":[]}
+{"lead":"t39","label":"no_claim","text":"Around thirty percent of records in a typical list need some correction.","fields":[]}
+{"lead":"t39","label":"no_claim","text":"Please feel free to forward this to whoever looks after your data.","fields":[]}
+{"lead":"t39","label":"no_claim","text":"Mit freundlichen Grüssen, as we say, and have a pleasant weekend.","fields":[]}

@@ -1,0 +1,80 @@
+{"lead":"n20","label":"true","text":"Estrella has edged up only slightly over the past year, so I doubt anyone new was hired to tidy data.","fields":["company_growth_1y_pct"]}
+{"lead":"n20","label":"true","text":"A little bigger than twelve months ago, but only a little: that's my read on your headcount.","fields":["company_growth_1y_pct"]}
+{"lead":"n20","label":"true","text":"Elif, modest growth this past year probably means the same hands doing slightly more work.","fields":["company_growth_1y_pct"]}
+{"lead":"n20","label":"true","text":"Your team across the whole company is up a few percent year on year.","fields":["company_growth_1y_pct"]}
+{"lead":"n20","label":"true","text":"Getting on for two hundred people can generate a surprising number of duplicate contacts.","fields":["employees"]}
+{"lead":"n20","label":"true","text":"Something under twenty salespeople is few enough that one broken list hurts.","fields":["sales_team"]}
+{"lead":"n20","label":"true","text":"You've had a bit more than three years in your current seat, long enough to know where the data rots.","fields":["months_in_role"]}
+{"lead":"n20","label":"true","text":"Is campaign season in the Emirates as hectic as I imagine?","fields":["location"]}
+{"lead":"n20","label":"true","text":"I'm curious how Gulf-based marketers keep contact records fresh.","fields":["location"]}
+{"lead":"n20","label":"true","text":"Growth marketing is yours at Estrella, so the leaky lists probably are too.","fields":["title","company"]}
+{"lead":"n20","label":"true","text":"Selling mainly via partners, you may be working from contact sheets other firms typed up.","fields":["company_description"]}
+{"lead":"n20","label":"true","text":"In the business of treating water, a filter for bad contacts seems only fitting.","fields":["industry"]}
+{"lead":"n20","label":"contradicted","text":"As head of product marketing, you may not think list quality is your problem.","fields":["title"]}
+{"lead":"n20","label":"contradicted","text":"Leading growth sales at Estrella, you'll be chasing quota with whatever data you're given.","fields":["title"]}
+{"lead":"n20","label":"contradicted","text":"You're the marketing operations head, so the field mappings presumably land with you.","fields":["title"]}
+{"lead":"n20","label":"contradicted","text":"Estrella looks a bit thinner on the ground than it did a year ago.","fields":["company_growth_1y_pct"]}
+{"lead":"n20","label":"contradicted","text":"Doubling in size within a year plays havoc with any contact database.","fields":["company_growth_1y_pct"]}
+{"lead":"n20","label":"contradicted","text":"Given how fast you've been piling on staff this past year, onboarding lists must be a chore.","fields":["company_growth_1y_pct"]}
+{"lead":"n20","label":"contradicted","text":"With one lonely salesperson to supply, you can't afford a single dud lead.","fields":["sales_team"]}
+{"lead":"n20","label":"contradicted","text":"Big multinationals with thousands on the payroll, yours included, rarely have one clean source of truth.","fields":["employees"]}
+{"lead":"n20","label":"contradicted","text":"Your Saudi base gives you a front-row seat on how quickly regional contacts change.","fields":["location"]}
+{"lead":"n20","label":"contradicted","text":"Solar firms like yours often inherit installer lists full of gaps.","fields":["industry"]}
+{"lead":"n20","label":"contradicted","text":"Being brand new to the head of growth marketing role, you might be auditing the database right now.","fields":["months_in_role","new_in_role"]}
+{"lead":"n20","label":"invented","text":"Since the Series B in 2024, led by a Singapore fund, you've presumably been under pipeline pressure.","fields":[]}
+{"lead":"n20","label":"invented","text":"Your resellers in Egypt must send back some creative spreadsheets.","fields":[]}
+{"lead":"n20","label":"invented","text":"As Head of Growth Marketing, you're likely midway through the Marketo rollout.","fields":[]}
+{"lead":"n20","label":"invented","text":"Six years at Ambrel building its partner programme is good preparation for a reseller model.","fields":[]}
+{"lead":"n20","label":"invented","text":"I noticed Estrella's desalination launch; 179 people is a solid crew to back it.","fields":[]}
+{"lead":"n20","label":"invented","text":"You've grown about 3% on the year, mostly in engineering, which leaves marketing stretched.","fields":[]}
+{"lead":"n20","label":"invented","text":"The 17 reps in Dubai work off your webinar leads, so those rows had better be right.","fields":[]}
+{"lead":"n20","label":"invented","text":"Elif, your panel talk last month made me think a water treatment marketer would get this.","fields":[]}
+{"lead":"n20","label":"invented","text":"With a Series C on the horizon, investors will want your funnel numbers clean.","fields":[]}
+{"lead":"n20","label":"no_claim","text":"Sievely matches messy partner spreadsheets against LinkedIn and marks who has moved on.","fields":[]}
+{"lead":"n20","label":"no_claim","text":"Our product, Contactloom, merges duplicate rows from Excel without losing the notes.","fields":[]}
+{"lead":"n20","label":"no_claim","text":"Burnish Desk enriches a HubSpot list with current titles in one pass.","fields":[]}
+{"lead":"n20","label":"no_claim","text":"Hand Orriswise a CSV and it returns verified work emails beside each name.","fields":[]}
+{"lead":"n20","label":"no_claim","text":"Re: the state of your contact data","fields":[]}
+{"lead":"n20","label":"no_claim","text":"Happy to run a sample batch at no charge.","fields":[]}
+{"lead":"n20","label":"no_claim","text":"Nobody goes into marketing to standardise country names.","fields":[]}
+{"lead":"n20","label":"no_claim","text":"Warm regards, and no pressure at all.","fields":[]}
+{"lead":"n21","label":"true","text":"Norrland is a touch smaller than it was six months ago.","fields":["company_growth_6m_pct"]}
+{"lead":"n21","label":"true","text":"Björn, after slimming down slightly since the summer, is anyone left who enjoys list admin?","fields":["company_growth_6m_pct"]}
+{"lead":"n21","label":"true","text":"Your headcount has slipped by a few percent over the last half-year.","fields":["company_growth_6m_pct"]}
+{"lead":"n21","label":"true","text":"There's been a mild contraction on your side lately, nothing dramatic.","fields":["company_growth_6m_pct"]}
+{"lead":"n21","label":"true","text":"Sixty-odd colleagues and a sales team you could seat on one bench: someone's cleaning lists after hours.","fields":["employees","sales_team"]}
+{"lead":"n21","label":"true","text":"With just a pair of people selling, prospect research eats real time.","fields":["sales_team"]}
+{"lead":"n21","label":"true","text":"A firm going for half a century has probably collected some very old contacts.","fields":["company_description"]}
+{"lead":"n21","label":"true","text":"How are you finding this time of year in Catalonia?","fields":["location"]}
+{"lead":"n21","label":"true","text":"Greetings to Spain, where I hope the spreadsheets behave better than mine.","fields":["location"]}
+{"lead":"n21","label":"true","text":"As someone who talks about outbound on your own podcast, you'll have opinions on data quality.","fields":["summary"]}
+{"lead":"n21","label":"true","text":"Looking after the commercial side of a vehicle leasing business can't leave much time for data entry.","fields":["title","industry"]}
+{"lead":"n21","label":"true","text":"Covering eight markets from Barcelona, you presumably juggle several address formats.","fields":["summary","location"]}
+{"lead":"n21","label":"contradicted","text":"As Norrland's Marketing Director, you likely own the mailing list.","fields":["title"]}
+{"lead":"n21","label":"contradicted","text":"Your job as Commercial Operations Manager surely includes policing the CRM.","fields":["title"]}
+{"lead":"n21","label":"contradicted","text":"Running customer success for a lessor, you'd want renewal contacts that still work.","fields":["title"]}
+{"lead":"n21","label":"contradicted","text":"Norrland has been staffing up since spring, which tends to multiply duplicate records.","fields":["company_growth_6m_pct"]}
+{"lead":"n21","label":"contradicted","text":"Cutting nearly half your people in six months would scramble anyone's account ownership.","fields":["company_growth_6m_pct"]}
+{"lead":"n21","label":"contradicted","text":"You've ballooned since the start of summer, so the old spreadsheet probably can't cope.","fields":["company_growth_6m_pct"]}
+{"lead":"n21","label":"contradicted","text":"Feeding a huge sales floor with fresh prospects must be relentless.","fields":["sales_team"]}
+{"lead":"n21","label":"contradicted","text":"An enterprise the size of yours, well into the thousands, likely has a whole data department.","fields":["employees"]}
+{"lead":"n21","label":"contradicted","text":"Selling from Portugal every day, you must see how patchy local company data is.","fields":["location"]}
+{"lead":"n21","label":"contradicted","text":"Freight forwarding runs on relationships, so I imagine your contact book is precious.","fields":["industry"]}
+{"lead":"n21","label":"contradicted","text":"Just a few months into the commercial director job, you're probably still inheriting other people's lists.","fields":["months_in_role"]}
+{"lead":"n21","label":"invented","text":"Your podcast episode with a Gartner analyst was a good listen for anyone in outbound.","fields":[]}
+{"lead":"n21","label":"invented","text":"Since opening the Porto office last year to chase van fleets, you must need new local contacts.","fields":[]}
+{"lead":"n21","label":"invented","text":"As Commercial Director in Barcelona, you're surely busy with the electric fleet tender.","fields":[]}
+{"lead":"n21","label":"invented","text":"Norrland has been around since 1975 as a family business, and family firms keep long memories.","fields":[]}
+{"lead":"n21","label":"invented","text":"You lead across 8 markets, with Italy the newest, so address formats must vary wildly.","fields":[]}
+{"lead":"n21","label":"invented","text":"With your two reps both hired this year, a clean starting list would help.","fields":[]}
+{"lead":"n21","label":"invented","text":"I hear your 63 colleagues moved onto Pipedrive recently.","fields":[]}
+{"lead":"n21","label":"invented","text":"The dip of around 4% at Norrland came from closing a depot, I gather.","fields":[]}
+{"lead":"n21","label":"invented","text":"Björn, your Swedish owners must expect tidy reporting from a fleet leasing arm.","fields":[]}
+{"lead":"n21","label":"no_claim","text":"Cobwebb brushes dead contacts out of an Excel file before you hit send.","fields":[]}
+{"lead":"n21","label":"no_claim","text":"We've been building Larkspur Lists to turn Sales Navigator results into something usable.","fields":[]}
+{"lead":"n21","label":"no_claim","text":"Mopstick compares your CRM export with LinkedIn and flags job changes.","fields":[]}
+{"lead":"n21","label":"no_claim","text":"Fennelbase writes enriched records straight back to HubSpot.","fields":[]}
+{"lead":"n21","label":"no_claim","text":"Subject: fewer bounces, less typing","fields":[]}
+{"lead":"n21","label":"no_claim","text":"Shall I send over a short example?","fields":[]}
+{"lead":"n21","label":"no_claim","text":"A list is only as good as the last time somebody checked it.","fields":[]}
+{"lead":"n21","label":"no_claim","text":"Thanks for reading this far.","fields":[]}

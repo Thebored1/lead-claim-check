@@ -1,0 +1,80 @@
+{"lead":"u0","label":"no_claim","text":"Verified lead lists for Ashdown","fields":[]}
+{"lead":"u0","label":"no_claim","text":"Fewer dead numbers, more conversations","fields":[]}
+{"lead":"u0","label":"no_claim","text":"Paula, an idea for your SDRs' call lists","fields":[]}
+{"lead":"u0","label":"no_claim","text":"Clean contacts from Sales Navigator in one click","fields":[]}
+{"lead":"u0","label":"no_claim","text":"Worth fifteen minutes next week to see if Listpath fits Ashdown?","fields":[]}
+{"lead":"u0","label":"no_claim","text":"Shall I send over a sample of 50 checked contacts, Paula?","fields":[]}
+{"lead":"u0","label":"no_claim","text":"If it sounds useful, answer this email and I'll set up a trial login for you.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"Could I show you a short demo on Thursday or Friday?","fields":[]}
+{"lead":"u0","label":"no_claim","text":"Listpath checks every phone number and email address before it reaches your SDRs.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"You paste in a Sales Navigator search, and we hand back a verified list within the hour.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"Your reps would only ever dial numbers that have been tested in the last 30 days.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"There is nothing to install, and the enriched records go straight into your CRM.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"We remove duplicates, correct job titles and fill in missing direct dials.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"The idea is simple: your team would spend its mornings talking to people, and Listpath would do the looking up, the checking and the typing in the background.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"Each contact comes with a confidence score, so your SDRs know who to call first.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"Our match rate on direct dials is 78 percent, and you only pay for the ones that work.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"With Listpath, a list of 500 names takes about ten minutes to check.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"HubSpot, Salesforce or a plain Excel file, the export works the same way.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"That would leave your SDRs more time for actual calls and give you cleaner reporting.","fields":[]}
+{"lead":"u0","label":"no_claim","text":"A bounced email costs you nothing, because we refund any address that fails.","fields":[]}
+{"lead":"u0","label":"invented","text":"Your SDRs lose half of every morning to numbers that no longer work.","fields":[]}
+{"lead":"u0","label":"invented","text":"Since your CRM is full of duplicates, every campaign at Ashdown starts with a clean-up.","fields":[]}
+{"lead":"u0","label":"invented","text":"Now that your team has outgrown Excel, a proper enrichment tool is the next step.","fields":[]}
+{"lead":"u0","label":"invented","text":"Ashdown's bounce rate has crept above 8 percent, and we can bring it down.","fields":[]}
+{"lead":"u0","label":"invented","text":"Your reps still build their lists by hand from Sales Navigator.","fields":[]}
+{"lead":"u0","label":"invented","text":"I know you're paying two data providers and still missing direct dials.","fields":[]}
+{"lead":"u0","label":"invented","text":"Last quarter you made data quality the top priority for your SDRs, and Listpath would help you deliver on it.","fields":[]}
+{"lead":"u0","label":"invented","text":"With your move to HubSpot under way, this is a good time to clean the records.","fields":[]}
+{"lead":"u0","label":"invented","text":"A third of the contacts in your pipeline have changed jobs, and Listpath would flag them.","fields":[]}
+{"lead":"u0","label":"invented","text":"Your SDRs are behind on their meeting targets because the lists are poor.","fields":[]}
+{"lead":"u0","label":"true","text":"With 126 people in sales, even ten minutes saved per person each day adds up quickly.","fields":["sales_team"]}
+{"lead":"u0","label":"true","text":"You've been SDR Manager for more than nine years, so I'll skip the introduction to list building and just send you a sample.","fields":["months_in_role","title"]}
+{"lead":"u0","label":"true","text":"Ashdown is up 9 percent over the past six months, which makes this a good moment to get contact data in order.","fields":["company_growth_6m_pct"]}
+{"lead":"u0","label":"true","text":"You manage SDRs, so you're the person I'd like to show our number checker to.","fields":["title"]}
+{"lead":"u0","label":"true","text":"We verify contacts for recruitment firms like Ashdown before anyone picks up the phone.","fields":["industry"]}
+{"lead":"u0","label":"true","text":"For a company of around 840 people, we'd suggest one shared account instead of separate logins.","fields":["employees"]}
+{"lead":"u0","label":"contradicted","text":"Ashdown's 45 salespeople would each get a clean list from Listpath every Monday.","fields":["sales_team"]}
+{"lead":"u0","label":"contradicted","text":"Since you only stepped into the SDR Manager role two months ago, a clean contact base would be a quick early win.","fields":["months_in_role","new_in_role"]}
+{"lead":"u0","label":"contradicted","text":"Ashdown has grown 30 percent over the last year, and Listpath keeps contact data in step with that.","fields":["company_growth_1y_pct"]}
+{"lead":"u0","label":"contradicted","text":"As you're based in Lisbon, I'd pair you with our Portuguese support team for the trial.","fields":["location"]}
+{"lead":"u1","label":"no_claim","text":"Contact data for the Boxgrove sales team","fields":[]}
+{"lead":"u1","label":"no_claim","text":"Björn, quick question about list building","fields":[]}
+{"lead":"u1","label":"no_claim","text":"A shorter route from Sales Navigator to a call list","fields":[]}
+{"lead":"u1","label":"no_claim","text":"Direct dials that get answered","fields":[]}
+{"lead":"u1","label":"no_claim","text":"Are you open to a 20-minute call on Tuesday?","fields":[]}
+{"lead":"u1","label":"no_claim","text":"Send me any list of 100 names and I'll return it cleaned, free of charge.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"Would it make sense to run a small test with two of your reps?","fields":[]}
+{"lead":"u1","label":"no_claim","text":"If you're not the right person for this, who at Boxgrove should I write to?","fields":[]}
+{"lead":"u1","label":"no_claim","text":"Dialwell takes a raw export and gives your reps back names, titles and numbers they can trust.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"Every record is checked against three sources before it counts as verified.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"Your SDRs would open their list in the morning and start calling straight away.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"It runs quietly in the background of your CRM and updates a contact when that person changes jobs.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"No long contract: Dialwell is billed monthly and you can stop whenever you like.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"We add mobile numbers, work emails and company size to any LinkedIn search you give us.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"The gain for your team would be fewer wrong numbers and more first conversations.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"Setting it up takes about half an hour, and our support staff do most of it.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"Dialwell marks old records in red so that nobody on your team wastes a call on them.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"All data is stored in the EU and handled in line with GDPR.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"On average, our clients reach 40 percent more decision makers in the first month, mainly because the calls go to a mobile and not to a switchboard.","fields":[]}
+{"lead":"u1","label":"no_claim","text":"I'd like to help feed your pipeline with contacts that are right the first time.","fields":[]}
+{"lead":"u1","label":"invented","text":"Your reps at Boxgrove spend their Mondays fixing spreadsheets instead of calling.","fields":[]}
+{"lead":"u1","label":"invented","text":"Ever since you moved to Salesforce, your contact records have been a mess.","fields":[]}
+{"lead":"u1","label":"invented","text":"Your SDRs reach fewer than one in ten of the people they dial.","fields":[]}
+{"lead":"u1","label":"invented","text":"You're hiring six more SDRs this spring, so the lists need to be ready.","fields":[]}
+{"lead":"u1","label":"invented","text":"Boxgrove's current data provider doesn't cover mobile numbers well, and we do.","fields":[]}
+{"lead":"u1","label":"invented","text":"Half of the emails your team sends bounce.","fields":[]}
+{"lead":"u1","label":"invented","text":"As your team already works in Sales Navigator all day, Dialwell will feel familiar.","fields":[]}
+{"lead":"u1","label":"invented","text":"Your pipeline has slowed down because the contact lists behind it are out of date.","fields":[]}
+{"lead":"u1","label":"invented","text":"You said on your podcast that bad data is your biggest headache, and that's the problem we solve.","fields":[]}
+{"lead":"u1","label":"invented","text":"Boxgrove has just closed a funding round, and part of it should go into better contact data.","fields":[]}
+{"lead":"u1","label":"true","text":"Boxgrove has doubled in six months, and contact lists rarely keep up with that kind of pace.","fields":["company_growth_6m_pct"]}
+{"lead":"u1","label":"true","text":"Keeping 27 salespeople supplied with good numbers is exactly the job Dialwell was built for.","fields":["sales_team"]}
+{"lead":"u1","label":"true","text":"You lead a team across 4 markets, so our coverage in more than 30 countries may come in handy.","fields":["summary"]}
+{"lead":"u1","label":"true","text":"Because you host a podcast about outbound sales, I thought our figures on pickup rates might interest you.","fields":["summary"]}
+{"lead":"u1","label":"true","text":"Four months into the VP Sales Development job, you might want a data tool that's running within a day.","fields":["months_in_role","title"]}
+{"lead":"u1","label":"true","text":"Our database covers roofers, electricians and property owners, which should suit a solar installation company like Boxgrove.","fields":["industry"]}
+{"lead":"u1","label":"contradicted","text":"A sales team of 90 like yours would notice cleaner lists within a week.","fields":["sales_team"]}
+{"lead":"u1","label":"contradicted","text":"Boxgrove has shrunk by a quarter in the last six months, so each remaining rep needs numbers that work.","fields":["company_growth_6m_pct"]}
+{"lead":"u1","label":"contradicted","text":"You cover 11 markets with your team, and Dialwell has verified contacts in all of them.","fields":["summary"]}
+{"lead":"u1","label":"contradicted","text":"After six years as VP Sales Development at Boxgrove, you don't need me to explain what a bad list costs.","fields":["months_in_role"]}
