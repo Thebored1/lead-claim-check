@@ -35,12 +35,12 @@ Small models are poor at arithmetic, so the code does the arithmetic and the mod
 
 Exam 3: 120 sentences about 4 leads, written by separate AI writers who saw neither the code nor the training data. None of it was used for training.
 
-| | this repo | [rule-based checker](https://github.com/carrickkv2/outbound-claim-check) |
+| | this repo | [outbound-claim-check](https://github.com/carrickkv2/outbound-claim-check), rules only |
 |---|---|---|
 | lies caught | **64 of 64** | 14 of 64 |
 | honest lines wrongly flagged | 2 of 56 | **0 of 56** |
 
-The rule checker was built for templated drafts and catches all 40 lies in its own trap set; this one does too, and passes its 20 clean drafts. It also gets all 9 example leads from the issue thread right, though one of them was fixed after I saw it fail.
+Only the rules in outbound-claim-check were tested. It also has an optional second opinion from Claude, which was not run here and could do much better. On its own trap set the two tie: both catch all 40 lies and pass all 20 clean drafts. It also gets all 9 example leads from the issue thread right, though one of them was fixed after I saw it fail.
 
 `python3 exam.py 3` reproduces the first column.
 
@@ -48,7 +48,7 @@ The rule checker was built for templated drafts and catches all 40 lies in its o
 
 - 64 of 64 does not mean it never misses. With this few examples the true miss rate could be up to about 5%.
 - Exam 3 also helped choose the model size, and the final model had one short extra training run after it was first scored. Exams 1 and 2 were used while building, so they are not independent.
-- All sentences are English, invented, and written by AI models. It has not been tried on real outbound email.
+- All sentences are English, invented, and written by AI models. The training sentences came from similar briefs, which favours this checker. It has not been tried on real outbound email.
 - It only knows what is in the record. A true fact that is missing from the record is flagged.
 - Known misses: "More than thirty years with one family as the owner..." (owned since 1991) and "Single-digit growth over twelve months..." (5%) are wrongly rejected.
 - About a quarter of a second per email on a laptop CPU, and about 400 MB of memory.
