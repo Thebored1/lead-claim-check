@@ -40,7 +40,7 @@ Exam 3: 120 sentences about 4 leads, written by separate AI writers who saw neit
 | lies caught | **64 of 64** | 14 of 64 |
 | honest lines wrongly flagged | 2 of 56 | **0 of 56** |
 
-Only the rules in outbound-claim-check were tested. It also has an optional second opinion from Claude, which was not run here and could do much better. On its own trap set the two tie: both catch all 40 lies and pass all 20 clean drafts. It also gets all 9 example leads from the issue thread right, though one of them was fixed after I saw it fail.
+Only the rules in outbound-claim-check were tested. It also has an optional second opinion from Claude, which was not run here and could do much better. On its own trap set the two tie: both catch all 40 lies and pass all 20 clean drafts. This repo also gets all 9 example leads from the issue thread right, though one of them was fixed after I saw it fail.
 
 `python3 exam.py 3` reproduces the first column.
 
